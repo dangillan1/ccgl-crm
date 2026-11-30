@@ -5103,5 +5103,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $8,775 · Nov 10, 26",
   "date": "2026-11-10"
+ },
+ {
+  "id": "Xmx3le1rvzvp6",
+  "ts": "2026-11-30T18:19:13.147Z",
+  "account_id": "A0250",
+  "type": "Note",
+  "note": "Contacts confirmed — 3 people (Buyer, Finance / AP, Intake)",
+  "date": "2026-11-30"
  }
 ]
