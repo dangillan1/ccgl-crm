@@ -1,164 +1,91 @@
 [
- {
-  "account": "Firehouse",
-  "town": "Hyde Park",
-  "priority": "critical",
-  "kind": "risk",
-  "headline": "Firehouse Hyde Park — $42,152 account is 54 days quiet on a ~31-day cycle and $6,880 past due",
-  "assessment": "Firehouse is the #9 account of 2026 at $42,152 over 7 orders and normally reorders every ~31 days; it is now 54 days since the last order, making it the single largest line in the $181,686 revenue-at-risk list. Its rating has slipped to 4 stars (65). The 2026-11-10 Planned placeholder never converted, and the whole $6,880 balance is now past due (oldest 8 days), so the silence and the slow payment are arriving together.",
-  "action": "Joey: call the Firehouse buyer Monday, find out whether they are buying elsewhere, and log the answer; convert or delete the 11/10 placeholder. Dan: confirm the $6,880 is in before Charley loads the next delivery. Matt: if there is no confirmed order by Thursday, call the owner yourself."
- },
- {
-  "account": "Harbor House",
-  "town": "Chelsea",
-  "priority": "critical",
-  "kind": "risk",
-  "headline": "Harbor House Chelsea — $34,042 account 82 days quiet on a ~49-day cycle, and it was our fastest riser",
-  "assessment": "Harbor House did $34,042 in 2026 and shows up on the rising list at $29,916 vs $4,125 the period before — then stopped: 82 days since the last order against a ~49-day rhythm, nearly two cycles late. It is the #2 line of revenue at risk and still rates 4 stars. It also has no Finance/AP or Intake contact on file and the confirm-contacts step has been overdue since 11/16, so we are flying blind on an account that was about to be top-15.",
-  "action": "Charley: you own this one — call the buyer this week, ask straight out what happened after the big run, and add the Finance/AP and Intake contacts. Matt: decide by Friday whether Joey should take over day-to-day coverage so Charley is not carrying a $34k account alongside deliveries."
- },
- {
-  "account": "Ascend Wellness",
-  "town": "Newton",
-  "priority": "high",
-  "kind": "risk",
-  "headline": "Ascend Wellness Newton + New Bedford — $24,875 of 2026 revenue, both 84 days quiet, Roger Williamson follow-up 18 days overdue",
-  "assessment": "Newton ($17,641, ~50-day cycle, 4 stars) and New Bedford ($7,234, ~18-day cycle, 2 stars) have both gone 84 days without an order — New Bedford is more than four cycles late. The next step on all three Ascend locations, 'Contact Roger Williamson about reorder and onboarding docs', was due 11/05 and is still open, and the 11/10 Planned placeholders for both stores never converted. This is a chain account; losing the rhythm at one store usually means the buyer has moved the whole group.",
-  "action": "Joey: get Roger Williamson on the phone Monday, log the call, and close or re-date the three Ascend next steps the same day; clean up the two 11/10 placeholders. Matt: if Roger has not responded by Wednesday, escalate to his manager."
- },
- {
-  "account": "Kush Groove",
-  "town": "Cambridge",
-  "priority": "high",
-  "kind": "risk",
-  "headline": "Kush Groove Cambridge — $18,512 account is 159 days quiet on a ~58-day cycle, almost three cycles late",
-  "assessment": "Kush Groove Cambridge bought $18,512 in 2026 and used to reorder every ~58 days; it is now 159 days since the last order and rates 3 stars. At this gap the realistic question is whether they switched suppliers, not whether they forgot. There is no Intake contact on file, and the confirm-contacts step is due today.",
-  "action": "Joey: one direct call this week — are they still carrying us, and if not, who replaced us and at what price; log the answer. Matt: if the answer is no, move the account to Dormant so it stops inflating the at-risk number and put a 90-day win-back reminder on it."
- },
- {
-  "account": "Bud Barn",
-  "town": "Winchendon",
-  "priority": "high",
-  "kind": "risk",
-  "headline": "Bud Barn Winchendon — $17,966 account fading ($4,292 vs $13,674) and 84 days quiet on a ~32-day cycle",
-  "assessment": "Bud Barn is on both the at-risk and the fading lists: $17,966 for the year, but the recent window is $4,292 against $13,674 the period before, and it is 84 days since the last order on a ~32-day cadence. Healing Center Fitchburg is in the same shape further along — $0 vs $8,830 and 98 days quiet. Both are Joey's accounts in the north-central corridor and both can be hit on one drive.",
-  "action": "Joey: call Bud Barn Monday and book an in-store visit this week; stop at Healing Center Fitchburg on the same trip and find out whether they are still buying flower from anyone. Matt: review both after the visit and decide whether to re-tier them."
- },
- {
-  "account": "Great Barrington Dispensary",
-  "town": "Great Barrington",
-  "priority": "medium",
-  "kind": "risk",
-  "headline": "Great Barrington Dispensary — $13,505 account 84 days quiet on a ~36-day cycle; the whole western swing needs a day",
-  "assessment": "Great Barrington Dispensary did $13,505 in 2026 on a ~36-day rhythm and is now 84 days out, more than two cycles. In the same corner of the state, J-Bam Pittsfield placed one $12,152 order 54 days ago and has been silent since, and Peak Cannabis Great Barrington has had 'Send onboarding form with estimate' open since 11/05. That is $25,657 of quiet revenue plus a stalled new account within a few miles of each other.",
-  "action": "Joey: block one day this week for the Berkshires — Great Barrington Dispensary and J-Bam in person, and bring Peak the onboarding form and estimate so that next step can finally close. Matt: confirm the route with Joey Monday so it actually happens."
- },
- {
-  "account": "Resinate",
-  "town": "Douglas",
-  "priority": "critical",
-  "kind": "due",
-  "headline": "Resinate Douglas — our #1 account ($92,779) is due Wednesday, and its recent window is $5,104 vs $71,377",
-  "assessment": "Resinate Douglas is the top account of 2026 at $92,779 over 8 orders and reorders every ~30 days; it is 27 days since the last order, so it is due in 3 days. But it is also the first line on the fading list — $5,104 in the recent window against $71,377 before — which means the last couple of orders were a fraction of what they used to be. The confirm-contacts step is due today. Whether this week's order lands at the old size is the single biggest swing in the month.",
-  "action": "Joey: call Monday to lock in Wednesday's order and ask directly why the order size dropped — pricing, menu, a new vendor; log the answer in detail. Matt: join that call or follow up with the owner yourself; this is not one to leave to a text. Charley: hold a truck slot Wednesday for Douglas."
- },
- {
-  "account": "Ember Gardens",
-  "town": "Orleans",
-  "priority": "high",
-  "kind": "due",
-  "headline": "$229,542 of 2026 revenue is due for reorder on Wednesday — Ember Gardens, Resinate Douglas, Reverie 73 Beverly, House Premium",
-  "assessment": "Four accounts hit their reorder date in 3 days: Ember Gardens Orleans ($53,692, 16 orders, ~28-day cycle, 25 days since last), Resinate Douglas ($92,779), Reverie 73 Beverly ($47,916) and House Premium Tyngsboro ($35,155, ~35-day cycle). Resinate Northampton is due today ($3,878, ~13-day cycle) and GreenSoul Organics tomorrow. Last week we booked only 12 orders for $56,882 against 17 for $79,260 the week before, so these calls are what gets the week back on pace.",
-  "action": "Charley: Ember Gardens is yours — call Monday, confirm Wednesday's order, and add the Buyer/Finance/Intake contacts while you have them (step due today). Joey: House Premium and Resinate Northampton on Monday, Reverie Beverly by Tuesday. Matt: check Tuesday night that all five are confirmed in the tracker."
- },
- {
-  "account": "Reverie 73",
-  "town": "Beverly",
-  "priority": "high",
-  "kind": "due",
-  "headline": "Reverie 73 — $114,198 across three stores, three 11/10 placeholders still unconverted, Beverly due Wednesday",
-  "assessment": "Reverie 73 Beverly ($47,916, 11 orders, ~29-day cycle, 26 days since last) is due in 3 days, and Lowell ($37,045) and Gloucester ($29,237) make the group $114,198 for the year — all three rate 5 stars. All three stores have a 2026-11-10 Planned placeholder in the tracker that never became an order, so either the orders were missed or the rows are stale. Beverly has no Intake contact, Lowell and Gloucester have no Finance/AP or Intake contact, and all three confirm-contacts steps are due today.",
-  "action": "Joey: one call to the Reverie buyer Monday — confirm Beverly's order for Wednesday and ask about Lowell and Gloucester in the same breath; then convert or delete the three 11/10 placeholders and add the Intake contacts. Charley: get the Intake name and phone at each store on the next drop."
- },
- {
-  "account": "GreenSoul Organics",
-  "town": "Cambridge",
-  "priority": "high",
-  "kind": "ar",
-  "headline": "GreenSoul Organics — due tomorrow on make-up terms (50/50), owes $3,425; collect on delivery",
-  "assessment": "GreenSoul is due for its ~26-day reorder in 1 day ($7,760 in 2026) and has been on 'Make-up 2/3 · 50/50' terms since 11/02 with $3,425 still owed. The terms note says this order should be 50% COD and that the team was emailed to check on the 50% — nothing in the fact sheet shows it was collected. This is the one delivery this week where the money has to move with the product.",
-  "action": "Charley: do not leave product at GreenSoul without the 50% COD in hand; call Dan from the lot if there is any pushback. Dan: confirm whether the prior 50% was applied against the $3,425 before the truck goes. Joey: call Monday to confirm the order and remind them of the terms so there is no surprise at the door."
- },
- {
-  "account": "Apex Noire",
-  "town": "Boston",
-  "priority": "high",
-  "kind": "ar",
-  "headline": "Apex Noire — owes $8,830 with $4,250 past due (22 days), terms TBD, due to reorder in 7 days",
-  "assessment": "Apex Noire ($36,413 in 2026, ~33-day cycle) owes $8,830 of which $4,250 is 22 days past due, and its terms have been 'TBD' since 11/02 with a note to keep an eye on them. Joey's 'follow up 2 weeks after order' step was due 11/16 and is still open, and the 11/10 Planned placeholder never converted. They are due to reorder in 7 days, which is exactly when a credit decision has to be made.",
-  "action": "Dan: decide this week whether the next Apex Noire order ships on terms or against the $4,250, and tell Joey before he takes the order. Joey: make the overdue follow-up call Monday, ask for the past-due payment, and close the 11/16 step and the 11/10 placeholder."
- },
- {
-  "account": "Cannabis Healing LLC",
-  "town": "East Boston",
-  "priority": "high",
-  "kind": "ar",
-  "headline": "$35,003 past due in QuickBooks — Cannabis Healing ($4,400, 24 days, COD account), Local Cannabis, Prolific, and Native Sun x3",
-  "assessment": "Past due is $35,003 across nine accounts. Cannabis Healing East Boston owes $4,400, all of it 24 days past due, on an account that permanently lost terms and went COD on 11/05 — so an invoice this old should not exist. Local Cannabis Co. Swampscott is $3,640 past due at 22 days and has a Pending order dated 11/19 sitting in the tracker; Prolific Allston is $3,000 at 24 days. The three Native Sun stores (North Attleboro $3,793, Hudson $2,749, South Boston $1,862 — $8,404) tipped past due yesterday and just need a nudge.",
-  "action": "Dan: before Charley loads anything for Local Cannabis Co., confirm the $3,640 is paid; chase Cannabis Healing and Prolific by phone this week, not email. Joey: ask the Native Sun buyer for all three payments on one call and confirm whether the Local Cannabis 11/19 Pending order is real. Charley: Cannabis Healing is cash-on-delivery, no exceptions."
- },
- {
-  "account": "LowKey",
-  "town": "West Roxbury",
-  "priority": "high",
-  "kind": "ar",
-  "headline": "LowKey West Roxbury — owes $5,712, 38 days late, 6 emails and multiple calls unanswered, yet still a rising 5-star account",
-  "assessment": "LowKey is on the rising list at $9,488 vs $4,255 and rates 5 stars (80), but the terms note says the $5,712 balance is 38 days late after calls to multiple people and six emails with no response, and terms have been 'TBD' since 11/02. Growth that does not pay is not growth. This needs an owner-to-owner conversation, not a seventh email.",
-  "action": "Matt: call the LowKey owner directly this week and get a payment date. Dan: no further product on terms until the $5,712 clears — COD only. Joey: make sure the buyer knows the hold is coming from finance, not from you, so the relationship survives it."
- },
- {
-  "account": "Botera",
-  "town": "Franklin",
-  "priority": "medium",
-  "kind": "protect",
-  "headline": "Rising accounts to lock in — Botera Franklin ($13,428 vs $2,025) and Elysian Quincy ($18,688 vs $5,200) lead eight that are growing",
-  "assessment": "Eight accounts are up sharply window over window: Harbor House Chelsea $29,916 vs $4,125, Elysian Quincy $18,688 vs $5,200, Botera Franklin $13,428 vs $2,025, Fyre Ants Easthampton $12,385 vs $2,425, Capeway Bourne $11,478 vs $5,125, Botera Brockton $11,418 vs $3,000, Resinate Worcester $10,731 vs $4,635 and LowKey $9,488 vs $4,255. Botera Franklin is 5 stars (85) but $4,430 of its $9,699 balance is 22 days past due, so the growth is running ahead of the payments. Elysian is 5 stars (90) with a clean balance and is the cleanest expansion candidate on the list.",
-  "action": "Joey: book the next order date with Elysian, Capeway Bourne, Botera Brockton and Resinate Worcester this week so the rhythm is on the calendar, not in your head. Dan: check Botera Franklin's $4,430 before the next delivery and call their AP if it has not landed. Matt: bring Elysian a sample of whatever is new before they fill the slot with someone else's."
- },
- {
-  "account": "Firebrand",
-  "town": "Boston",
-  "priority": "medium",
-  "kind": "winback",
-  "headline": "Win-back — Firebrand Boston ($66,576 lifetime, 10 orders) silent 269 days; CNA Haverhill ($49,243) has a Pending 11/10 row",
-  "assessment": "Sixty-four accounts have gone 180+ days without an order. The biggest still marked Active is Firebrand Boston, $66,576 lifetime over 10 orders, last order 2026-02-27 — 269 days. CNA Stores Haverhill ($49,243 lifetime, 6 orders, 273 days) has a 2026-11-10 Pending placeholder in the tracker, which suggests a reorder is already in motion and just needs closing. Both are Joey's; Haven Center Brewster ($49,755, 376 days) is Matt's.",
-  "action": "Joey: call Firebrand this week with a specific reason to come back — a new strain or a price — and log it; close the CNA Haverhill 11/10 Pending row into a real order or delete it. Matt: one call to Haven Center Brewster; if there is no path back, move it off Active."
- },
- {
-  "account": "The Vault",
-  "town": "Webster",
-  "priority": "high",
-  "kind": "coverage",
-  "headline": "$68,747 of 2026 revenue has no rep — The Vault Webster ($20,862) and Worcester ($17,903), Pioneer Valley Trading ($17,712), Quincy Cannabis ($12,270)",
-  "assessment": "Twenty-seven active accounts are unassigned, ten of them with 2026 orders. The Vault's two stores alone are $38,765 for the year with nobody responsible for the reorder call; Pioneer Valley Trading Westfield ($17,712) and Quincy Cannabis ($12,270) round out $68,747 that is being served by whoever happens to pick up the phone. Quincy Cannabis also has a confirm-contacts step due today with no owner to do it.",
-  "action": "Matt: assign The Vault (both stores), Pioneer Valley Trading and Quincy Cannabis by Friday — Joey or yourself — and put a next step with a date on each. Joey: once assigned, call The Vault Webster and Worcester the same day; they are our two biggest unowned accounts."
- },
- {
-  "account": "Bliss Cannabis",
-  "town": "Lunenburg",
-  "priority": "medium",
-  "kind": "coverage",
-  "headline": "Eleven real next steps are overdue — Bliss onboarding (due 11/06) with the account due to reorder in 5 days leads the list",
-  "assessment": "Beyond the confirm-contacts tasks, eleven substantive next steps are past due: Bliss Cannabis onboarding (Matt, 11/06; Bliss is due to reorder in 5 days, $10,268 in 2026), UMA Flowers onboarding (Matt, 11/06), Stories Cannabis onboarding docs (Joey, 11/06), Chief Cannabis first-order follow-up with Hardik (Joey, 11/06), Peak Cannabis onboarding form (Joey, 11/05), HAVN Oxford still-operating check (Joey, 11/13), Cannabis Connection West Springfield samples (Joey, 11/16), Cannabarn Abington in-store visit (Joey, 11/20), Webster Lake samples (unassigned, 11/20) plus the Apex Noire and Ascend items above. Last week's activity log shows Joey with 18 orders and 4 notes but no calls, emails or texts logged, so either the outreach is not happening or it is not being recorded.",
-  "action": "Matt: clear Bliss and UMA onboarding by Wednesday, then assign the Webster Lake sample drop. Joey: work the Stories, Chief, Peak, HAVN, Cannabis Connection and Cannabarn steps this week and log every call as a Call activity, not a note — the brief and the ratings read from the log."
- },
- {
-  "account": null,
-  "town": null,
-  "priority": "low",
-  "kind": "hygiene",
-  "headline": "Hygiene — 12 placeholder order rows, 3 Joint Operations orders flagged 'no invoice' because 3 QuickBooks customers are unmapped",
-  "assessment": "QuickBooks reconciliation is clean on amounts: 394 orders paired with an invoice, 0 invoices without an order, 0 amounts differ. The 12 orders without an invoice include the three Joint Operations orders from 11/02 (Rowley $1,721, Mendon $2,359, Gardner $3,421), which were flagged 'no invoice' only because their invoices sit under new QuickBooks customers 'Joint Ops Gardner', 'Joint Ops Mendon' and 'Joint Ops Rowley' that are not in the customer map. Twelve placeholder rows remain in the tracker — nine dated 11/10 (Ascend New Bedford and Newton, Apex Noire, Firehouse, Reverie 73 Beverly/Gloucester/Lowell, Resinate Worcester and Merrimac) plus CNA Haverhill 11/10 Pending, Lazy River Tewksbury 11/16 Planned and Local Cannabis Swampscott 11/19 Pending. Fifty active accounts are missing a Buyer, Finance/AP or Intake contact and 58 confirm-contacts steps are open.",
-  "action": "Dan: map the three 'Joint Ops' QuickBooks customers to Joint Operations Gardner/Mendon/Rowley in the customer map and the three flags clear on the next refresh. Joey and Matt: convert or delete your 11/10 placeholders by Wednesday; a Planned row two weeks old is noise. Charley: collect an Intake name and phone at every stop this week."
- }
+ {"account": "Firehouse", "town": "Hyde Park", "priority": "critical", "kind": "risk",
+  "headline": "Firehouse Hyde Park — $42,152 account now 61 days quiet on a ~31-day cycle, $6,880 past due",
+  "assessment": "Firehouse is still the #9 account of 2026 at $42,152 over 7 orders, but it is now 61 days since the last order against a ~31-day rhythm — two full cycles missed — and it heads the $199,909 revenue-at-risk list. It is on the fading list at $6,880 vs $16,458 the period before, its rating has dropped to 3 stars (55), and the entire $6,880 balance is past due (oldest 15 days). The 11/24 Planned placeholder never converted, which is the second placeholder in a row that went nowhere.",
+  "action": "Joey: get the Firehouse buyer on the phone Monday, find out if they moved to another supplier, and log the answer; convert or delete the 11/24 placeholder. Dan: the $6,880 needs to land before Charley loads anything for them. Matt: if there is no confirmed order by Thursday, call the owner yourself — this is a $40k account slipping."},
+
+ {"account": "Harbor House", "town": "Chelsea", "priority": "critical", "kind": "risk",
+  "headline": "Harbor House Chelsea — $34,042 account 89 days quiet on a ~49-day cycle",
+  "assessment": "Harbor House did $34,042 in 2026 and is now 89 days since its last order against a ~49-day rhythm, almost two cycles late and the #2 line of revenue at risk. It still rates 4 stars, so the history says this is a buyer who went quiet, not a bad account. There is still no Finance/AP or Intake contact on file and the confirm-contacts step has been overdue since 11/16, so nobody has a second number to call.",
+  "action": "Charley: this is yours — call the buyer this week, ask directly what changed after the big run, and add the Finance/AP and Intake contacts while you have them. Matt: decide by Friday whether Joey takes day-to-day coverage so a $34k account is not riding on delivery runs."},
+
+ {"account": "Apex Noire", "town": "Boston", "priority": "critical", "kind": "due",
+  "headline": "Apex Noire Boston — due today for a ~33-day reorder ($36,413 in 2026) with $8,830 past due, oldest 29 days",
+  "assessment": "Apex Noire is due today on its ~33-day cycle and has done $36,413 this year, so this is the biggest reorder call of the week. But the whole $8,830 balance is past due with the oldest invoice at 29 days, terms are still 'TBD' since 11/02 with a note to keep an eye on them, the 'follow up 2 weeks after order' step has been overdue since 11/16, and the 11/24 Planned placeholder is still sitting empty.",
+  "action": "Joey: call for the reorder Monday and ask for the $8,830 in the same conversation — do not leave it to the email. Dan: hold the next delivery until the 29-day invoice is paid or you have a date; settle the 'Terms TBD' one way or the other this week. Joey: convert or delete the 11/24 placeholder."},
+
+ {"account": "Kush Groove", "town": "Cambridge", "priority": "high", "kind": "risk",
+  "headline": "Kush Groove Cambridge — $18,512 account 166 days quiet on a ~58-day cycle",
+  "assessment": "Kush Groove Cambridge is 166 days since its last order against a ~58-day rhythm — nearly three cycles — on $18,512 of 2026 revenue, the #3 line of revenue at risk. It still rates 3 stars. There is no Intake contact with an email or phone on file and the confirm-contacts step has been overdue since 11/23, so the account has been drifting with a single thread of contact.",
+  "action": "Joey: treat this as a win-back, not a reorder — visit or call the buyer this week, find out who is supplying them now, and log an Intake contact. Matt: if Joey cannot reach anyone by Friday, decide whether it goes to the lapsed list so the risk number stops carrying it."},
+
+ {"account": "Botera", "town": "Taunton", "priority": "high", "kind": "risk",
+  "headline": "Botera Taunton — $18,223 and 61 days quiet on a ~37-day cycle while Brockton and Franklin come due Friday",
+  "assessment": "Botera Taunton is 61 days since its last order against a ~37-day rhythm on $18,223 of 2026 revenue and still rates 4 stars, so this is a location that fell off the route, not a lost chain. The other two Botera stores are due in 5 days — Brockton ($26,462, ~37d) and Franklin ($28,596, ~37d, rising at $9,798 vs $5,655) — and Franklin has $4,430 past due with the oldest invoice at 29 days.",
+  "action": "Joey: one call to the Botera buyer covers all three — book Brockton and Franklin for the Friday cycle and ask why Taunton has gone two cycles without an order. Dan: confirm Franklin's $4,430 (29 days) is paid or scheduled before Charley loads the Friday deliveries."},
+
+ {"account": "Bud Barn", "town": "Winchendon", "priority": "high", "kind": "risk",
+  "headline": "Bud Barn Winchendon — $17,966 account 91 days quiet on a ~32-day cycle, $0 this period vs $14,598",
+  "assessment": "Bud Barn is 91 days since its last order against a ~32-day rhythm — nearly three cycles — on $17,966 of 2026 revenue, and it is on the fading list at $0 this period vs $14,598 the period before. It still rates 3 stars. Great Barrington Dispensary ($13,505, 91 days vs a ~36-day cycle) and New Dia Boston ($8,890, 63 days vs ~33) are on the same slide, so the western and Boston routes both have accounts that quietly stopped.",
+  "action": "Joey: call Bud Barn and Great Barrington this week with a reason to reorder — fresh samples or a current menu — and log what the buyer says. Matt: these three together are $40k of 2026 revenue with nothing on the books since August/September; put them on the Monday call agenda until each has an answer."},
+
+ {"account": "Ascend Wellness", "town": "Newton", "priority": "high", "kind": "risk",
+  "headline": "Ascend Wellness — Newton ($17,641) and New Bedford ($7,234) both 91 days quiet; the Roger Williamson follow-up is 25 days overdue",
+  "assessment": "Ascend Newton is 91 days since its last order on a ~50-day cycle ($17,641 in 2026, fading at $0 vs $9,380), and Ascend New Bedford is 91 days quiet on an ~18-day cycle ($7,234). The three Ascend next steps — contact Roger Williamson about reorder and onboarding docs for Boston, New Bedford and Newton — have all been overdue since 11/05, and the 11/10 Planned placeholders for Newton and New Bedford never converted. This looks like one chain-level conversation that has not happened.",
+  "action": "Joey: reach Roger Williamson this week, get the onboarding docs question answered, and ask for a reorder for all three stores on one call; close the three overdue steps and the two placeholders. Matt: if Roger is unreachable by Thursday, find the second contact at Ascend corporate."},
+
+ {"account": "Bountiful Farms", "town": "Framingham", "priority": "medium", "kind": "due",
+  "headline": "Bountiful Farms Framingham due today (~61-day cycle, $13,878); Flower & Soul Halifax due Thursday ($10,648)",
+  "assessment": "Two reorders are due this week that are not tangled up in collections: Bountiful Farms Framingham is due today on a ~61-day cycle with $13,878 of 2026 revenue, and Flower & Soul Halifax is due in 4 days on a ~92-day cycle at $10,648. Neither has a past-due balance, so these are clean calls.",
+  "action": "Joey: call Bountiful Framingham Monday and Flower & Soul by Wednesday, and get both onto Charley's route for the week — these are the easiest $24k on the sheet."},
+
+ {"account": "Pioneer Valley Trading Co", "town": "Westfield", "priority": "high", "kind": "ar",
+  "headline": "Pioneer Valley Trading Westfield — $24,393 this year, nobody owns it, $6,681 past due and the 11/27 invoice had no tracker order",
+  "assessment": "Pioneer Valley Trading Westfield has done $24,393 in 2026 and is the largest unassigned account with orders. Its 11/27 invoice ($6,681) was not logged in the tracker — qbo_sync created the order from QuickBooks this morning — and the 11/24 Pending placeholder is still open alongside it. The $6,681 is already showing past due (oldest 3 days), which on a 3-day-old invoice means the terms in QuickBooks are not what the account expects.",
+  "action": "Matt: assign an owner this week — it is a $24k account with no name on it. Dan: check the terms on invoice 1855; if it is really past due at 3 days, fix the terms or chase it. Whoever takes it: delete the 11/24 Pending placeholder and log orders as they ship."},
+
+ {"account": "The Vault", "town": "Worcester", "priority": "high", "kind": "coverage",
+  "headline": "The Vault — Worcester ($17,903) and Webster ($20,862) unassigned, $12,426 showing past due at 3–4 days",
+  "assessment": "The Vault's two stores have done $38,765 together in 2026 and neither has an owner. Both just ordered — Worcester has $6,438 and Webster $5,988 open, flagged past due at 3 and 4 days — which, like Pioneer Valley, points to QuickBooks terms that do not match the account. With Quincy Cannabis Co ($12,270) also unassigned, there is $75,000-plus of 2026 revenue across four accounts that nobody is accountable for, out of 27 unassigned active accounts.",
+  "action": "Matt: assign The Vault (both stores), Pioneer Valley Westfield and Quincy Cannabis this week — four names, one decision. Dan: confirm the terms on the two Vault invoices before anyone calls them about money."},
+
+ {"account": "LowKey", "town": "West Roxbury", "priority": "high", "kind": "ar",
+  "headline": "LowKey West Roxbury — owes $5,712, 38 days late, six emails and multiple calls unanswered",
+  "assessment": "LowKey West Roxbury owes $5,712 on 'Terms TBD' set 11/02; the note says 38 days late, multiple people called, six emails sent, and no response from anyone. Silence on a balance this old is the pattern that ends in a write-off. Cannabis Healing East Boston is the comparison case: it is now permanently COD after the same thing, and still has $4,400 past due at 31 days.",
+  "action": "Joey: go in person this week — a buyer who will not answer six emails will usually answer at the counter. Dan: no further product to LowKey until the $5,712 is paid; if there is no contact by Friday, move them to COD the way Cannabis Healing was. Charley: nothing loads for LowKey or Cannabis Healing without Dan's OK."},
+
+ {"account": null, "town": null, "priority": "high", "kind": "ar",
+  "headline": "Past due is $61,368 across 12 accounts — check these before Charley loads this week's deliveries",
+  "assessment": "QuickBooks shows $252,510 open and $61,368 past due as of today. Beyond Apex Noire, Firehouse and Botera Franklin, the ones to clear before delivery are: Elysian Quincy $5,678 past due of $12,263 owed (oldest 3 days — they are due to reorder soon), Local Cannabis Swampscott $3,640 past due of $8,585 owed (oldest 29 days), and the three Native Sun stores — North Attleboro $3,793, Hudson $2,749, South Boston $1,862 — all 8 days past due, $8,404 together, which reads like one AP desk that missed a cycle. Cannabis Healing East Boston is $4,400 at 31 days on COD terms.",
+  "action": "Dan: run the past-due list against this week's route Monday morning and give Charley a go/no-go per stop; one call to Native Sun's AP covers $8,404. Joey: mention Local Cannabis's 29-day invoice on your next call — they are a rising account and will want to keep terms clean."},
+
+ {"account": "Sublime Cannabis", "town": "Mashpee", "priority": "medium", "kind": "protect",
+  "headline": "Sublime Cannabis Mashpee — $82,241 and 15 orders this year, nearly doubling at $29,223 vs $15,421",
+  "assessment": "Sublime is the #3 account of 2026 at $82,241 over 15 orders on a ~14-day rhythm, rates 5 stars (100), and is the biggest riser on the book at $29,223 vs $15,421 the period before. They ordered again 11/24 ($4,950) with no past-due balance. This is the account the rest of the Cape route should look like.",
+  "action": "Joey: keep the 14-day cadence locked and ask the buyer what is driving the step-up — if it is a specific SKU, use that story at Seaside and Ember Gardens. Matt: worth a thank-you visit before the holidays."},
+
+ {"account": "Elysian", "town": "Quincy", "priority": "medium", "kind": "rising",
+  "headline": "Elysian Quincy — rising to $18,688 vs $5,200 and 5 stars, but $5,678 of its $12,263 balance is past due",
+  "assessment": "Elysian has jumped to $18,688 vs $5,200 the period before, ordered 11/23 ($6,585), and rates 5 stars (85). The growth is real, but it is running ahead of collections: $12,263 is owed and $5,678 of it is past due (oldest 3 days). A fast riser that stretches terms early is worth a polite word now rather than a hard one in January.",
+  "action": "Joey: on the next call thank them for the volume and confirm the AP contact — Surf's Up and Elysian are both missing Finance/AP contacts on file. Dan: send the statement this week and watch the 3-day item; if it clears, no further action."},
+
+ {"account": "Resinate", "town": "Douglas", "priority": "medium", "kind": "protect",
+  "headline": "Resinate Douglas — our #1 account at $100,226 is on the fading list at $12,552 vs $35,590",
+  "assessment": "Resinate Douglas is the top account of 2026 at $100,226 over 9 orders and ordered 3 days ago ($7,448 — adjusted to the invoice from a $7,526 tracker total), so it is not going quiet. But period-over-period it is at $12,552 vs $35,590, a third of its prior run rate, and its rating has slipped to 5 stars at 85. Worcester, by contrast, is rising ($11,802 vs $7,364). The two Resinate placeholders — Merrimac and Northampton, 11/20 Pending — are still open, and Douglas's confirm-contacts step has been overdue since 11/23.",
+  "action": "Joey: ask the Douglas buyer straight out whether order sizes are shrinking by design or because something is not selling through, and whether Merrimac and Northampton are real orders or should come off the sheet. Matt: a $100k account dropping to a third of its run rate deserves a visit from you this month."},
+
+ {"account": "J-Bam, Inc.", "town": "Pittsfield", "priority": "medium", "kind": "winback",
+  "headline": "J-Bam Pittsfield — one $12,152 order, then 61 days of silence",
+  "assessment": "J-Bam placed a single $12,152 order and has not reordered in 61 days — the largest of the three one-and-done accounts (Cape Cod Cannabis Wellfleet $3,570 at 111 days, Sunny Dayz Deerfield $3,272 at 68 days). A first order that size with no follow-up usually means either the product did not move or nobody called. There is no overdue balance, so the conversation is purely about the reorder.",
+  "action": "Joey: call J-Bam this week — ask how the first order sold through, what they would change, and book a second order or a sample drop. Matt: Sunny Dayz is still owned by 'Team'; give it to Joey or take it yourself."},
+
+ {"account": "Firebrand", "town": "Boston", "priority": "low", "kind": "winback",
+  "headline": "Firebrand Boston — $66,576 lifetime over 10 orders, nothing since 2/27 (276 days)",
+  "assessment": "Firebrand is the largest lapsed account on the book: $66,576 lifetime, 10 orders, last order 2026-02-27, still marked Active and assigned to Joey. CNA Stores Haverhill ($49,243, 6 orders, last 2/23) and the three Silver Therapeutics stores ($72,450 lifetime between them, all last ordered 2/27) went quiet in the same month, which points to a pricing or menu change last winter rather than five separate problems. 63 accounts have gone 180+ days without an order.",
+  "action": "Matt: pick Firebrand and CNA Haverhill as the two win-backs for December and go with Joey — the ask is one trial order at current pricing. Joey: convert or delete the 11/10 CNA Haverhill Pending placeholder so the sheet reflects reality."},
+
+ {"account": null, "town": null, "priority": "medium", "kind": "hygiene",
+  "headline": "Hygiene: '1 Connection' invoice landed on the wrong account, 3 Joint Ops invoices unmapped, 13 placeholder rows, 57 open contact steps",
+  "assessment": "This morning's QuickBooks sync paired 9 orders, adjusted 6 totals to their invoices, and created 3 orders from invoices nobody logged. One of those is wrong: the new QuickBooks customer '1 Connection' (invoice 1858, $4,135.37) is not in the map, so it was matched to Cannabis Connection West Springfield — a duplicate of Matt's 11/24 1Connection Dighton order, which now shows as 'no invoice' and inflates last week's count by one. The three Joint Ops customers (Gardner $3,421, Mendon $2,359, Rowley $1,721) are unmapped, so Joey's three 11/02 Joint Operations orders also sit 'without invoice'. Haven Southwick's 11/17 order ($2,873) has no invoice after 13 days. 13 placeholder rows are open, seven of them from 11/10, and 57 'confirm contacts' steps are open with 48 accounts missing a Buyer, Finance/AP or Intake contact.",
+  "action": "Dan: add '1 Connection' → 1Connection Dighton and the three Joint Ops locations to qbo_map.json, delete the duplicate Oqbo8250 row under Cannabis Connection, and check whether Haven Southwick's 11/17 order was invoiced. Joey and Matt: close or convert your 11/10 placeholders this week (Ascend ×2, Reverie 73 ×3, CNA Haverhill). Everyone: the top-ten accounts missing contacts — Reverie 73 Beverly, Surf's Up, Reverie 73 Lowell, Harbor House — get a Finance/AP and Intake contact logged by Friday."}
 ]

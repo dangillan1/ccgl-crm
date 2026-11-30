@@ -3720,7 +3720,8 @@
     "Michael|michael.hunnewell@eskarma.com||AR / Accounting",
     "Spencer|inventory.northbridge@eskarma.com||Intake, Inventory"
    ]
-  }
+  },
+  "in_qbo": true
  },
  {
   "id": "A0110",
@@ -8399,7 +8400,7 @@
   "sheet_key": "potency|pittsfield",
   "source": "Master",
   "parent": "",
-  "stage": "",
+  "stage": "Customer",
   "stage_entered": "",
   "delivery_notes": "",
   "standing_requests": "",
@@ -8413,7 +8414,7 @@
   "town": "Pittsfield",
   "address": "1450 East St #1",
   "license_type": "Dispensary",
-  "status": "Prospect",
+  "status": "Current",
   "grade": "C",
   "owner": "Unassigned",
   "last_contact": "2026-07-27",
@@ -8421,9 +8422,9 @@
   "notes": "",
   "sheet_row": 254,
   "in_qbo": true,
-  "next_step": "",
-  "next_step_due": "",
-  "next_step_owner": "",
+  "next_step": "Confirm contacts — first add: Intake",
+  "next_step_due": "2026-12-07",
+  "next_step_owner": "matt",
   "crm_edits": {
    "status": "2026-11-24"
   },
@@ -10169,7 +10170,7 @@
   "sheet_key": "theagriculturalist|fallriver",
   "source": "Master",
   "parent": "",
-  "stage": "",
+  "stage": "Customer",
   "stage_entered": "",
   "delivery_notes": "",
   "standing_requests": "",
@@ -10183,7 +10184,7 @@
   "town": "Fall River",
   "address": "1 Lewiston St",
   "license_type": "Dispensary",
-  "status": "Prospect",
+  "status": "Current",
   "grade": "B",
   "owner": "Unassigned",
   "last_contact": "2026-07-27",
@@ -10192,9 +10193,9 @@
   "sheet_row": 310,
   "in_customer_tracker": true,
   "in_qbo": true,
-  "next_step": "",
-  "next_step_due": "",
-  "next_step_owner": "",
+  "next_step": "Confirm contacts — first add: Intake",
+  "next_step_due": "2026-12-07",
+  "next_step_owner": "matt",
   "crm_edits": {
    "status": "2026-11-24"
   },
@@ -10383,7 +10384,8 @@
     "Chris Vining|chris@thegoodscannabisco.com||Finance / AP, Owner",
     "Max Myers|maxmyers@thegoodscannabisco.com||Intake, General Manager, Inventory"
    ]
-  }
+  },
+  "in_qbo": true
  },
  {
   "id": "A0316",
@@ -11256,7 +11258,10 @@
   "notes": "",
   "sheet_row": 344,
   "in_customer_tracker": true,
-  "crm_edits": {}
+  "crm_edits": {},
+  "next_step": "Confirm contacts — first add: Finance / AP, Intake",
+  "next_step_due": "2026-12-07",
+  "next_step_owner": "matt"
  },
  {
   "id": "A0344",
@@ -12310,7 +12315,8 @@
   "claimed_at": "2026-11-18",
   "next_step": "Confirm contacts — first add: Finance / AP",
   "next_step_due": "2026-11-30",
-  "next_step_owner": "matt"
+  "next_step_owner": "matt",
+  "in_qbo": true
  },
  {
   "id": "Amwv4ow18hcaq",
@@ -12348,6 +12354,7 @@
     "Max Myers|inventory.arlington@eskarma.com|781.777.2879|Buyer, Intake, Inventory",
     "Spencer|inventory.northbridge@eskarma.com||Finance / AP, Intake, Inventory"
    ]
-  }
+  },
+  "in_qbo": true
  }
 ]

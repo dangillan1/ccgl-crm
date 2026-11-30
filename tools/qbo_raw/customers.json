@@ -1,5 +1,10 @@
 [
  {
+  "id": "100000161",
+  "name": "1 Connection",
+  "balance": 4135.37
+ },
+ {
   "id": "400",
   "name": "27 Broom Street, LLC",
   "balance": 0.0
@@ -202,17 +207,17 @@
  {
   "id": "469",
   "name": "EMBR (Kur Retail)",
-  "balance": -1077.97
+  "balance": 6227.03
  },
  {
   "id": "479",
   "name": "EMBR (Northampton)",
-  "balance": -398.42
+  "balance": 3291.58
  },
  {
   "id": "358",
   "name": "Eastern Cannabis Co.",
-  "balance": 0.0
+  "balance": 8375.24
  },
  {
   "id": "100000071",
@@ -222,12 +227,12 @@
  {
   "id": "484",
   "name": "Elysian",
-  "balance": 5677.75
+  "balance": 12262.75
  },
  {
   "id": "272",
   "name": "Ember Gardens Cape Cod LLC",
-  "balance": 0.0
+  "balance": 5142.49
  },
  {
   "id": "304",
@@ -247,12 +252,12 @@
  {
   "id": "500",
   "name": "Eskar Arlington",
-  "balance": 0.0
+  "balance": 2515.0
  },
  {
   "id": "499",
   "name": "Eskar Northbridge",
-  "balance": 0.0
+  "balance": 2515.0
  },
  {
   "id": "318",
@@ -312,7 +317,7 @@
  {
   "id": "460",
   "name": "Fyre Ants (Apical)",
-  "balance": -451.06
+  "balance": 6193.94
  },
  {
   "id": "368",
@@ -502,7 +507,7 @@
  {
   "id": "515",
   "name": "Lazy River Dracut",
-  "balance": 3293.8
+  "balance": 0.0
  },
  {
   "id": "516",
@@ -512,7 +517,7 @@
  {
   "id": "402",
   "name": "Local Cannabis Company",
-  "balance": 3640.0
+  "balance": 8585.0
  },
  {
   "id": "478",
@@ -527,7 +532,7 @@
  {
   "id": "100000141",
   "name": "Lowell Cannabis Co",
-  "balance": 0.0
+  "balance": 2997.75
  },
  {
   "id": "477",
@@ -647,7 +652,7 @@
  {
   "id": "316",
   "name": "Pioneer Valley Trading Co.",
-  "balance": 0.0
+  "balance": 6681.0
  },
  {
   "id": "411",
@@ -662,7 +667,7 @@
  {
   "id": "437",
   "name": "Prolific",
-  "balance": 3000.0
+  "balance": 0.0
  },
  {
   "id": "492",
@@ -702,22 +707,22 @@
  {
   "id": "413",
   "name": "Resinate Worcester",
-  "balance": 0.0
+  "balance": 3800.0
  },
  {
   "id": "385",
   "name": "Resinate, Inc.",
-  "balance": 0.0
+  "balance": 7447.5
  },
  {
   "id": "376",
   "name": "Reverie 73 Beverly",
-  "balance": 4212.5
+  "balance": 0.0
  },
  {
   "id": "375",
   "name": "Reverie 73 Gloucester",
-  "balance": 2237.5
+  "balance": 0.0
  },
  {
   "id": "359",
@@ -727,7 +732,7 @@
  {
   "id": "354",
   "name": "Reverie 73 Lowell",
-  "balance": 4227.5
+  "balance": 0.0
  },
  {
   "id": "494",
@@ -797,7 +802,7 @@
  {
   "id": "491",
   "name": "Surfs Up",
-  "balance": -53.1
+  "balance": 5631.9
  },
  {
   "id": "407",
@@ -827,7 +832,7 @@
  {
   "id": "280",
   "name": "The Goods",
-  "balance": 0.0
+  "balance": 4570.12
  },
  {
   "id": "403",
