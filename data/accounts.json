@@ -1326,13 +1326,13 @@
   "in_customer_tracker": true,
   "in_qbo": true,
   "contacts_confirmed": {
-   "at": "2026-11-05",
+   "at": "2026-12-02",
    "by": "joey",
    "n": 4,
    "people": [
-    "|accounting@boterama.com||Finance / AP",
     "Ckrause|ckrause@boterama.com||",
     "Dwebster|dwebster@boterama.com||Intake",
+    "Jemin Patel|accounting@boterama.com|(617) 201-6079|Finance / AP",
     "Matthew B|mbehymer@boterama.com||Purchasing Manager / Buyer / Intake"
    ]
   }
