@@ -5247,5 +5247,13 @@
   "type": "Order",
   "note": "Order updated: Planned · Dec 2, 26",
   "date": "2026-12-02"
+ },
+ {
+  "id": "Xmx6jhkmw84qm",
+  "ts": "2026-12-02T19:49:16.856Z",
+  "account_id": "A0040",
+  "type": "Note",
+  "note": "Contacts confirmed — 4 people (Buyer, Finance / AP, Intake)",
+  "date": "2026-12-02"
  }
 ]
