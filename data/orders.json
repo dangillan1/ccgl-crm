@@ -21249,5 +21249,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omx6j0psoq9yj",
+  "date": "2026-12-02",
+  "account_id": "A0195",
+  "account_raw": "Lazy River - Dracut",
+  "license": "MR282562",
+  "status": "Planned",
+  "contact_name": "Jayce Bauer",
+  "contact_email": "jbauer@lazyriverproducts.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
