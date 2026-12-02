@@ -20819,7 +20819,7 @@
  },
  {
   "id": "Omwjgz93wtakg",
-  "date": "2026-11-16",
+  "date": "2026-12-02",
   "account_id": "A0196",
   "account_raw": "Lazy River - Tewksbury",
   "license": "",
@@ -20833,7 +20833,10 @@
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-02"
  },
  {
   "id": "Omwjlgbr1jc0c",
