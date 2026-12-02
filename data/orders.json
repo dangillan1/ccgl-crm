@@ -20596,7 +20596,7 @@
  },
  {
   "id": "Omwauxzwy73i9",
-  "date": "2026-11-10",
+  "date": "2026-12-02",
   "account_id": "A0270",
   "account_raw": "Reverie 73",
   "license": "MR283066",
@@ -20610,7 +20610,10 @@
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-02"
  },
  {
   "id": "Omwav2yt5ddcx",
