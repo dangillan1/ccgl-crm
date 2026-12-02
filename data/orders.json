@@ -21267,5 +21267,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omx6k8hv5y3gq",
+  "date": "2026-12-02",
+  "account_id": "A0061",
+  "account_raw": "Cannabarn",
+  "license": "MR281304",
+  "status": "Planned",
+  "contact_name": "Valerie Tarr",
+  "contact_email": "vtarr@cannabarnma.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
