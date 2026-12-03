@@ -15504,5 +15504,16 @@
   "source": "CRM (Matt)",
   "primary": false,
   "created": "2026-12-03"
+ },
+ {
+  "id": "Cmx7xho5afzsq",
+  "account_id": "Amx7xhm7v5dze",
+  "name": "Geoff Rose",
+  "email": "geoff@islandtimemv.com",
+  "phone": "",
+  "role": "Buyer",
+  "source": "CRM (Matt)",
+  "primary": true,
+  "created": "2026-12-03"
  }
 ]
