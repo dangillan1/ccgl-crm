@@ -15493,5 +15493,16 @@
   "source": "CRM (Joey)",
   "primary": false,
   "created": "2026-12-02"
+ },
+ {
+  "id": "Cmx7s7qhtrqob",
+  "account_id": "A0052",
+  "name": "Kristen",
+  "role": "General Manager",
+  "email": "kristen@calverdenaturals.com",
+  "phone": "",
+  "source": "CRM (Matt)",
+  "primary": false,
+  "created": "2026-12-03"
  }
 ]
