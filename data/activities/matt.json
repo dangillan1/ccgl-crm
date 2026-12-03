@@ -968,5 +968,14 @@
   "note": "Unable to connect - try again Monday 12/7",
   "date": "2026-12-03",
   "contact_id": "C83fb5e9d"
+ },
+ {
+  "id": "Xmx7sv3sj27g5",
+  "ts": "2026-12-03T16:59:30.931Z",
+  "account_id": "A0002",
+  "type": "Email",
+  "note": "Followed up on 11/19 call - setting up next steps",
+  "date": "2026-12-03",
+  "contact_id": "C5684f4ca"
  }
 ]
