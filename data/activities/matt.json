@@ -959,5 +959,14 @@
   "type": "Note",
   "note": "Contacts confirmed — 4 people (Buyer, Finance / AP, Intake)",
   "date": "2026-12-03"
+ },
+ {
+  "id": "Xmx7snr5heja0",
+  "ts": "2026-12-03T16:53:47.957Z",
+  "account_id": "A0233",
+  "type": "Call",
+  "note": "Unable to connect - try again Monday 12/7",
+  "date": "2026-12-03",
+  "contact_id": "C83fb5e9d"
  }
 ]
