@@ -863,9 +863,7 @@
   "standing_requests": "",
   "license_number": "",
   "tags": [],
-  "flags": [
-   "unassigned"
-  ],
+  "flags": [],
   "created": "2026-09-25",
   "name": "B'Leaf",
   "town": "Ware",
@@ -873,11 +871,12 @@
   "license_type": "Dispensary",
   "status": "Prospect",
   "grade": "C",
-  "owner": "Unassigned",
+  "owner": "Matt",
   "last_contact": "2026-07-27",
   "next_contact": "2026-08-10",
   "notes": "",
-  "sheet_row": 28
+  "sheet_row": 28,
+  "crm_edits": {}
  },
  {
   "id": "A0028",
