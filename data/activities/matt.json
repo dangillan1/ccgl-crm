@@ -985,5 +985,14 @@
   "type": "Note",
   "note": "Created as prospect",
   "date": "2026-12-03"
+ },
+ {
+  "id": "Xmx98qeq8sg4y",
+  "ts": "2026-12-04T17:11:31.856Z",
+  "account_id": "A0066",
+  "type": "Email",
+  "note": "sent menu to info@cannabishuts.com",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
