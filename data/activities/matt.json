@@ -1039,5 +1039,14 @@
   "note": "Spoke w/ Maddison - leaving message with buyer to return call",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmx9hnnw8uohm",
+  "ts": "2026-12-04T21:21:20.312Z",
+  "account_id": "A0093",
+  "type": "Call",
+  "note": "Sent email to sales email",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
