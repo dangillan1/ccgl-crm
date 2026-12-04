@@ -1030,5 +1030,14 @@
   "note": "Sent menu",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmx9hem33crof",
+  "ts": "2026-12-04T21:14:18.063Z",
+  "account_id": "A0092",
+  "type": "Call",
+  "note": "Spoke w/ Maddison - leaving message with buyer to return call",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
