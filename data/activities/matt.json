@@ -1021,5 +1021,14 @@
   "note": "Spoke w/ Akim - sample drop off best Mon/Tues",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmx9e78i5a8hm",
+  "ts": "2026-12-04T19:44:35.021Z",
+  "account_id": "A0178",
+  "type": "Call",
+  "note": "Sent menu",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
