@@ -1012,5 +1012,14 @@
   "note": "Spoke w/ Mike @ the store - sent menu and email to buyer",
   "date": "2026-12-04",
   "contact_id": "C8f70328c"
+ },
+ {
+  "id": "Xmx99ms3r5h64",
+  "ts": "2026-12-04T17:36:42.183Z",
+  "account_id": "Amw3n6fp4wz7v",
+  "type": "Call",
+  "note": "Spoke w/ Akim - sample drop off best Mon/Tues",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
