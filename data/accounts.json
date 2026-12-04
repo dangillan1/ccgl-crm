@@ -3095,9 +3095,7 @@
   "standing_requests": "",
   "license_number": "",
   "tags": [],
-  "flags": [
-   "unassigned"
-  ],
+  "flags": [],
   "created": "2026-09-25",
   "name": "Devine Cannabis Berkshires",
   "town": "Egremont",
@@ -3105,11 +3103,12 @@
   "license_type": "Dispensary",
   "status": "Prospect",
   "grade": "B",
-  "owner": "Unassigned",
+  "owner": "Matt",
   "last_contact": "",
   "next_contact": "1900-01-14",
   "notes": "",
-  "sheet_row": 94
+  "sheet_row": 94,
+  "crm_edits": {}
  },
  {
   "id": "A0094",
