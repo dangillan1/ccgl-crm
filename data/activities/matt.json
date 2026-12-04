@@ -1030,5 +1030,14 @@
   "note": "Sent menu",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmx9e7d0cskqu",
+  "ts": "2026-12-04T19:44:40.860Z",
+  "account_id": "A0178",
+  "type": "Call",
+  "note": "",
+  "date": "2026-12-04",
+  "contact_id": null
  }
 ]
