@@ -21327,5 +21327,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omx9gmukecm8l",
+  "date": "2026-12-04",
+  "account_id": "A0275",
+  "account_raw": "Roadtrip Dispensary",
+  "license": "MR282740",
+  "status": "Planned",
+  "contact_name": "Torre Cioffi",
+  "contact_email": "tcioffi@roadtripdispensary.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "$6k December offer",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
