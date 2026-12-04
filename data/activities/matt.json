@@ -1003,5 +1003,14 @@
   "note": "Called store, spoke w/ Sam, John will be calling me back",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmx99d2x96xs0",
+  "ts": "2026-12-04T17:29:09.645Z",
+  "account_id": "A0027",
+  "type": "Email",
+  "note": "Spoke w/ Mike @ the store - sent menu and email to buyer",
+  "date": "2026-12-04",
+  "contact_id": "C8f70328c"
  }
 ]
