@@ -1091,5 +1091,14 @@
   "type": "Stage",
   "note": "Active → Prospect — Dormant — stopped ordering",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxdncyocjvd7",
+  "ts": "2026-12-07T19:12:03.468Z",
+  "account_id": "A0342",
+  "type": "Text",
+  "note": "Followed up with Chris - sent menu over",
+  "date": "2026-12-07",
+  "contact_id": "C438578a9"
  }
 ]
