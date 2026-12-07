@@ -21363,5 +21363,23 @@
   "edited_in_crm": true,
   "edited_by": "joey",
   "edited_at": "2026-12-07"
+ },
+ {
+  "id": "Omxdr7wtuobtd",
+  "date": "2026-12-07",
+  "account_id": "A0320",
+  "account_raw": "The Vault",
+  "license": "MR282814",
+  "status": "Pending",
+  "contact_name": "Stephen Rice",
+  "contact_email": "steve.rice@thevaultma.com",
+  "delivery_date": "",
+  "total": 5950,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "$5k December offer",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
