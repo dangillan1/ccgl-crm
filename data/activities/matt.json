@@ -1181,5 +1181,14 @@
   "note": "Called Mike to connect and get old product off the shelves",
   "date": "2026-12-07",
   "contact_id": "C9efbe7e7"
+ },
+ {
+  "id": "Xmxdr45w7hok1",
+  "ts": "2026-12-07T20:57:11.383Z",
+  "account_id": "A0193",
+  "type": "Call",
+  "note": "Sent Mike text - new samples, move older product",
+  "date": "2026-12-07",
+  "contact_id": "C9efbe7e7"
  }
 ]
