@@ -1146,5 +1146,14 @@
   "note": "Met buyer at Resinate after party - gave samples",
   "date": "2026-11-13",
   "contact_id": null
+ },
+ {
+  "id": "Xmxdorq2cjavc",
+  "ts": "2026-12-07T19:51:31.764Z",
+  "account_id": "A0254",
+  "type": "Visit",
+  "note": "Ran into buyer (Adam Freed), @ SunnyDaze Opening",
+  "date": "2026-11-21",
+  "contact_id": null
  }
 ]
