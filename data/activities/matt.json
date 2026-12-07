@@ -1196,9 +1196,11 @@
   "ts": "2026-12-07T21:17:09.713Z",
   "account_id": "A0076",
   "type": "Call",
-  "note": "Sent menu and promo info to info@clearskycannabis.com",
+  "note": "Spoke to team member in Belchertown - Worcester location does all purchasing",
   "date": "2026-12-07",
-  "contact_id": null
+  "contact_id": "",
+  "edited_at": "2026-12-07",
+  "edited_by": "matt"
  },
  {
   "id": "Xmxdru27uvyni",
