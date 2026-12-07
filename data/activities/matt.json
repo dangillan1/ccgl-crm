@@ -1244,5 +1244,14 @@
   "note": "Sent menu",
   "date": "2026-12-07",
   "contact_id": "C42a52cf4"
+ },
+ {
+  "id": "Xmxdsqjmdyqp3",
+  "ts": "2026-12-07T21:42:35.221Z",
+  "account_id": "A0184",
+  "type": "Call",
+  "note": "Called shop - no answer",
+  "date": "2026-12-07",
+  "contact_id": null
  }
 ]
