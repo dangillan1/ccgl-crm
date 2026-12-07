@@ -21324,7 +21324,7 @@
  },
  {
   "id": "Omx7l1e44kota",
-  "date": "2026-12-03",
+  "date": "2026-12-07",
   "account_id": "A0044",
   "account_raw": "Bountiful Farms",
   "license": "MR282588",
@@ -21332,13 +21332,16 @@
   "contact_name": "Sara Dukeshire",
   "contact_email": "sdukeshire@bountifulfarms.care",
   "delivery_date": "",
-  "total": 4380,
+  "total": 6270,
   "owner": "Joey",
   "mix": "Finished Goods",
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-07"
  },
  {
   "id": "Omx934m3w3ua9",
