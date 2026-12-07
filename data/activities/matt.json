@@ -1048,5 +1048,14 @@
   "note": "Sent email to sales email",
   "date": "2026-12-04",
   "contact_id": null
+ },
+ {
+  "id": "Xmxdlsd6302kk",
+  "ts": "2026-12-07T18:28:02.859Z",
+  "account_id": "A0178",
+  "type": "Email",
+  "note": "Sent December promos and Menu",
+  "date": "2026-12-07",
+  "contact_id": null
  }
 ]
