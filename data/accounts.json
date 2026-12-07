@@ -8481,7 +8481,8 @@
   "last_contact": "",
   "next_contact": "1900-01-14",
   "notes": "",
-  "sheet_row": 255
+  "sheet_row": 255,
+  "crm_edits": {}
  },
  {
   "id": "A0255",
