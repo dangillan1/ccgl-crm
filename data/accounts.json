@@ -1527,13 +1527,14 @@
   "in_qbo": true,
   "crm_edits": {},
   "contacts_confirmed": {
-   "at": "2026-11-05",
+   "at": "2026-12-07",
    "by": "joey",
-   "n": 3,
+   "n": 4,
    "people": [
     "|apboutiq@primetimecap.com||Finance / AP",
     "Jess|jesso@primetimecap.com||Buyer / Manager / Intake / Inventory Manager",
-    "Sinead|sinead@primetimecap.com||Buyer / Assistant Manager / Intake"
+    "Sinead|sinead@primetimecap.com||Buyer / Assistant Manager / Intake",
+    "Zachary|zachary@primetimecap.com||Intake, Inventory"
    ]
   }
  },
