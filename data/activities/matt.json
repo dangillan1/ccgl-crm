@@ -1105,9 +1105,11 @@
   "id": "Xmxdngbusjes6",
   "ts": "2026-12-07T19:14:40.516Z",
   "account_id": "A0122",
-  "type": "Text",
+  "type": "Email",
   "note": "Sent email and menu - info@gagecannabis.com",
   "date": "2026-12-04",
-  "contact_id": null
+  "contact_id": "",
+  "edited_at": "2026-12-07",
+  "edited_by": "matt"
  }
 ]
