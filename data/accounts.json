@@ -5734,7 +5734,10 @@
    "last_order": "2025-04-04",
    "orders": 1,
    "lifetime": 1301
-  }
+  },
+  "next_step": "Call Weds",
+  "next_step_due": "2026-12-09",
+  "next_step_owner": "matt"
  },
  {
   "id": "A0170",
