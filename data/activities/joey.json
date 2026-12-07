@@ -5351,5 +5351,13 @@
   "type": "Note",
   "note": "Contacts confirmed — 4 people (Buyer, Finance / AP, Intake)",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxdizsa3mhmn",
+  "ts": "2026-12-07T17:09:50.187Z",
+  "account_id": "A0116",
+  "type": "Order",
+  "note": "Order updated: Planned · Dec 7, 26",
+  "date": "2026-12-07"
  }
 ]
