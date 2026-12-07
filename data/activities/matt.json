@@ -1190,5 +1190,14 @@
   "note": "Sent Mike text - new samples, move older product",
   "date": "2026-12-07",
   "contact_id": "C9efbe7e7"
+ },
+ {
+  "id": "Xmxdrtuj58926",
+  "ts": "2026-12-07T21:17:09.713Z",
+  "account_id": "A0076",
+  "type": "Call",
+  "note": "Sent menu and promo info to info@clearskycannabis.com",
+  "date": "2026-12-07",
+  "contact_id": null
  }
 ]
