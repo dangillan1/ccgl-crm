@@ -9,14 +9,1616 @@
       "AllowOnlineAffirmPayment": false,
       "domain": "QBO",
       "sparse": false,
-      "Id": "8253",
+      "Id": "8311",
       "SyncToken": "0",
+      "MetaData": {
+        "CreateTime": "2026-12-03T12:23:50-08:00",
+        "LastModifiedByRef": {
+          "value": "9341453343535402"
+        },
+        "LastUpdatedTime": "2026-12-03T12:23:50-08:00"
+      },
+      "CustomField": [],
+      "DocNumber": "1866",
+      "TxnDate": "2026-12-03",
+      "CurrencyRef": {
+        "value": "USD",
+        "name": "United States Dollar"
+      },
+      "LinkedTxn": [
+        {
+          "TxnId": "8142",
+          "TxnType": "Estimate"
+        }
+      ],
+      "Line": [
+        {
+          "Id": "1",
+          "LineNum": 1,
+          "Description": "Purple Push Pop 3.5g (25 per case) (15% Off First Order Promo)",
+          "Amount": 361.25,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "1"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "159",
+              "name": "Packaged Goods:3.5g Flower:Purple Push Pop - 3.5g"
+            },
+            "UnitPrice": 361.25,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "164",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "2",
+          "LineNum": 2,
+          "Description": "Swampwater Fumez 3.5g (25 per case) (15% Off First Order Promo)",
+          "Amount": 361.25,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "2"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "208",
+              "name": "Packaged Goods:3.5g Flower:Swampwater Fumez - 3.5g"
+            },
+            "UnitPrice": 361.25,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "164",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "3",
+          "LineNum": 3,
+          "Description": "Lions Breath 1g Preroll (50 per case) (15% Off First Order Promo)",
+          "Amount": 212.5,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "3"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000521",
+              "name": "Packaged Goods:1g PreRoll:Lions Breath - Preroll"
+            },
+            "UnitPrice": 212.5,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "4",
+          "LineNum": 4,
+          "Description": "Black Maple 1g Preroll (50 per case) (15% Off First Order Promo)",
+          "Amount": 212.5,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "4"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "204",
+              "name": "Packaged Goods:1g PreRoll:Black Maple - Preroll"
+            },
+            "UnitPrice": 212.5,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "5",
+          "LineNum": 5,
+          "Description": "Blue Andeze 1g Preroll (50 per case) (15% Off First Order Promo)",
+          "Amount": 212.5,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "5"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "147",
+              "name": "Packaged Goods:1g PreRoll:Blue Andeze - Preroll"
+            },
+            "UnitPrice": 212.5,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "6",
+          "LineNum": 6,
+          "Description": "Alchemy - Purple Push Pop Smalls 14g (20 Per Case) (15% Off First Order Promo)",
+          "Amount": 595.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "6"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "165",
+              "name": "Packaged Goods:14g Flower:Alchemy - Purple Push Pop Smalls 14g"
+            },
+            "UnitPrice": 595,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040001",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "7",
+          "LineNum": 7,
+          "Description": "Alchemy - Swampwater Fumez Preground 7g (25 Per Case) (15% Off First Order Promo)",
+          "Amount": 255.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "7"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "206",
+              "name": "Packaged Goods:7g Preground Flower:Alchemy - Lions Breath Preground 7g"
+            },
+            "UnitPrice": 255,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040004",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 7g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "8",
+          "LineNum": 8,
+          "Description": "Alchemy - Lions Breath Preground 7g (25 Per Case) (15% Off First Order Promo)",
+          "Amount": 255.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "8"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "206",
+              "name": "Packaged Goods:7g Preground Flower:Alchemy - Lions Breath Preground 7g"
+            },
+            "UnitPrice": 255,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040004",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 7g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "9",
+          "LineNum": 9,
+          "Description": "*EXT - Black Maple - 1g (8 Per Case)",
+          "Amount": 204.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "9"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "198",
+              "name": "Packaged Goods:Rosin:Black Maple & Swampwater Fumez Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 204,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "10",
+          "LineNum": 10,
+          "Description": "*EXT - Rainbow Guava Live Rosin - 1g (8 Per Case)",
+          "Amount": 204.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8142",
+              "TxnType": "Estimate",
+              "TxnLineId": "10"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "197",
+              "name": "Packaged Goods:Rosin:Rainbow Guava Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 204,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Amount": 2873.0,
+          "DetailType": "SubTotalLineDetail",
+          "SubTotalLineDetail": {}
+        }
+      ],
+      "CustomerRef": {
+        "value": "100000151",
+        "name": "Haven Southwick"
+      },
+      "BillAddr": {
+        "Id": "3924",
+        "Line1": "681 College Hwy",
+        "City": "Southwick",
+        "CountrySubDivisionCode": "MA",
+        "PostalCode": "01077"
+      },
+      "ShipAddr": {
+        "Id": "3979",
+        "Line1": "Haven Southwick",
+        "Line2": "681 College Hwy",
+        "Line3": "Southwick, MA  01077"
+      },
+      "FreeFormAddress": true,
+      "SalesTermRef": {
+        "value": "1000000001",
+        "name": "Net 45"
+      },
+      "DueDate": "2027-01-17",
+      "TotalAmt": 2873.0,
+      "ApplyTaxAfterDiscount": false,
+      "PrintStatus": "NotSet",
+      "EmailStatus": "NotSet",
+      "Balance": 2873.0
+    },
+    {
+      "AllowIPNPayment": false,
+      "AllowOnlinePayment": false,
+      "AllowOnlineCreditCardPayment": false,
+      "AllowOnlineACHPayment": false,
+      "AllowOnlinePayPalPayment": false,
+      "AllowOnlineAffirmPayment": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "8271",
+      "SyncToken": "0",
+      "MetaData": {
+        "CreateTime": "2026-12-01T05:11:32-08:00",
+        "LastModifiedByRef": {
+          "value": "9341453343535402"
+        },
+        "LastUpdatedTime": "2026-12-01T05:11:32-08:00"
+      },
+      "CustomField": [],
+      "DocNumber": "1865",
+      "TxnDate": "2026-12-01",
+      "CurrencyRef": {
+        "value": "USD",
+        "name": "United States Dollar"
+      },
+      "LinkedTxn": [
+        {
+          "TxnId": "8227",
+          "TxnType": "Estimate"
+        }
+      ],
+      "Line": [
+        {
+          "Id": "1",
+          "LineNum": 1,
+          "Description": "Rainbow Guava 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8227",
+              "TxnType": "Estimate",
+              "TxnLineId": "1"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "215",
+              "name": "Packaged Goods:1g PreRoll:Rainbow Guava - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "2",
+          "LineNum": 2,
+          "Description": "Swampwater Fumez 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8227",
+              "TxnType": "Estimate",
+              "TxnLineId": "2"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "216",
+              "name": "Packaged Goods:1g PreRoll:Swampwater Fumez - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "3",
+          "LineNum": 3,
+          "Description": "*EXT - Black Maple Live Rosin - 1g (8 Per Case)",
+          "Amount": 240.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8227",
+              "TxnType": "Estimate",
+              "TxnLineId": "3"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "214",
+              "name": "Packaged Goods:Rosin:Black Maple Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 240,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "4",
+          "LineNum": 4,
+          "Description": "*EXT - Swampwater Fumez Live Rosin - 1g (8 Per Case)",
+          "Amount": 240.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8227",
+              "TxnType": "Estimate",
+              "TxnLineId": "5"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "213",
+              "name": "Packaged Goods:Rosin:Swampwater Fumez Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 240,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "5",
+          "LineNum": 5,
+          "Description": "Alien Marker Bulk Flower",
+          "Amount": 1500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8227",
+              "TxnType": "Estimate",
+              "TxnLineId": "4"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000421",
+              "name": "Bulk Flower:Bulk Flower"
+            },
+            "UnitPrice": 1500,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "166",
+              "name": "Product Sales:Bulk Sales:Bulk Flower"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Amount": 2980.0,
+          "DetailType": "SubTotalLineDetail",
+          "SubTotalLineDetail": {}
+        }
+      ],
+      "CustomerRef": {
+        "value": "463",
+        "name": "Peak Cannabis Co"
+      },
+      "CustomerMemo": {
+        "value": "Invoice reflects Net 30 terms\nCOD price: $2,682.00\n*Payment for COD must be received within 48 hours of delivery\nNet 14 price: $2,831.00\nInvoice will be updated once payments are received in agreed upon timeframes."
+      },
+      "BillAddr": {
+        "Id": "2926",
+        "Line1": "325 Stockbridge Rd",
+        "City": "Great Barrington",
+        "CountrySubDivisionCode": "MA",
+        "PostalCode": "01230"
+      },
+      "ShipAddr": {
+        "Id": "3975",
+        "Line1": "Peak Cannabis Co",
+        "Line2": "325 Stockbridge Rd",
+        "Line3": "Great Barrington, MA  01230"
+      },
+      "FreeFormAddress": true,
+      "SalesTermRef": {
+        "value": "3",
+        "name": "Net 30"
+      },
+      "DueDate": "2026-12-31",
+      "TotalAmt": 2980.0,
+      "ApplyTaxAfterDiscount": false,
+      "PrintStatus": "NotSet",
+      "EmailStatus": "NotSet",
+      "Balance": 2980.0
+    },
+    {
+      "AllowIPNPayment": false,
+      "AllowOnlinePayment": false,
+      "AllowOnlineCreditCardPayment": false,
+      "AllowOnlineACHPayment": false,
+      "AllowOnlinePayPalPayment": false,
+      "AllowOnlineAffirmPayment": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "8257",
+      "SyncToken": "1",
+      "MetaData": {
+        "CreateTime": "2026-11-30T06:16:16-08:00",
+        "LastModifiedByRef": {
+          "value": "9341453343535402"
+        },
+        "LastUpdatedTime": "2026-11-30T08:32:36-08:00"
+      },
+      "CustomField": [],
+      "DocNumber": "1863",
+      "TxnDate": "2026-11-30",
+      "CurrencyRef": {
+        "value": "USD",
+        "name": "United States Dollar"
+      },
+      "LinkedTxn": [
+        {
+          "TxnId": "8174",
+          "TxnType": "Estimate"
+        }
+      ],
+      "Line": [
+        {
+          "Id": "1",
+          "LineNum": 1,
+          "Description": "Black Maple 1g Preroll (50 per case)",
+          "Amount": 250.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "2"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "204",
+              "name": "Packaged Goods:1g PreRoll:Black Maple - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "2",
+          "LineNum": 2,
+          "Description": "Lions Breath 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "3"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000521",
+              "name": "Packaged Goods:1g PreRoll:Lions Breath - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "3",
+          "LineNum": 3,
+          "Description": "Rainbow Guava 1g Preroll (50 per case)",
+          "Amount": 250.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "4"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "215",
+              "name": "Packaged Goods:1g PreRoll:Rainbow Guava - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "4",
+          "LineNum": 4,
+          "Description": "Blue Andeze 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "5"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "147",
+              "name": "Packaged Goods:1g PreRoll:Blue Andeze - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "5",
+          "LineNum": 5,
+          "Description": "Swampwater Fumez 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "6"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "216",
+              "name": "Packaged Goods:1g PreRoll:Swampwater Fumez - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "6",
+          "LineNum": 6,
+          "Description": "Alchemy - Alien Marker Smalls 14g (9 Per Case)",
+          "Amount": 315.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "9"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "104",
+              "name": "Packaged Goods:14g Flower:Alchemy - Alien Marker Smalls 14g"
+            },
+            "UnitPrice": 315,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040001",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "7",
+          "LineNum": 7,
+          "Description": "Alchemy - Alien Marker Smalls 14g (20 Per Case)",
+          "Amount": 700.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8174",
+              "TxnType": "Estimate",
+              "TxnLineId": "8"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "104",
+              "name": "Packaged Goods:14g Flower:Alchemy - Alien Marker Smalls 14g"
+            },
+            "UnitPrice": 700,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040001",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Amount": 3015.0,
+          "DetailType": "SubTotalLineDetail",
+          "SubTotalLineDetail": {}
+        }
+      ],
+      "CustomerRef": {
+        "value": "414",
+        "name": "Resinate Northampton"
+      },
+      "CustomerMemo": {
+        "value": "Invoice reflects Net 30 terms\nCOD price: $2,713.50\n*Payment for COD must be received within 48 hours of delivery\nNet 14 price: $2,864.25\nInvoice will be updated once payments are received in agreed upon timeframes."
+      },
+      "BillAddr": {
+        "Id": "1553",
+        "Line1": "110 Pleasant St",
+        "City": "Northampton",
+        "CountrySubDivisionCode": "MA",
+        "PostalCode": "01060"
+      },
+      "ShipAddr": {
+        "Id": "3972",
+        "Line1": "Resinate Northampton",
+        "Line2": "110 Pleasant St",
+        "Line3": "Northampton, MA  01060"
+      },
+      "FreeFormAddress": true,
+      "SalesTermRef": {
+        "value": "3",
+        "name": "Net 30"
+      },
+      "DueDate": "2026-12-30",
+      "TotalAmt": 3015.0,
+      "ApplyTaxAfterDiscount": false,
+      "PrintStatus": "NotSet",
+      "EmailStatus": "NotSet",
+      "Balance": 3015.0
+    },
+    {
+      "AllowIPNPayment": false,
+      "AllowOnlinePayment": false,
+      "AllowOnlineCreditCardPayment": false,
+      "AllowOnlineACHPayment": false,
+      "AllowOnlinePayPalPayment": false,
+      "AllowOnlineAffirmPayment": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "8256",
+      "SyncToken": "0",
+      "MetaData": {
+        "CreateTime": "2026-11-30T06:15:09-08:00",
+        "LastModifiedByRef": {
+          "value": "9341453343535402"
+        },
+        "LastUpdatedTime": "2026-11-30T06:15:09-08:00"
+      },
+      "CustomField": [],
+      "DocNumber": "1862",
+      "TxnDate": "2026-11-30",
+      "CurrencyRef": {
+        "value": "USD",
+        "name": "United States Dollar"
+      },
+      "LinkedTxn": [
+        {
+          "TxnId": "8175",
+          "TxnType": "Estimate"
+        }
+      ],
+      "Line": [
+        {
+          "Id": "1",
+          "LineNum": 1,
+          "Description": "Black Maple 1g Preroll (50 per case)",
+          "Amount": 250.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "2"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "204",
+              "name": "Packaged Goods:1g PreRoll:Black Maple - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "2",
+          "LineNum": 2,
+          "Description": "Lions Breath 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "3"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000521",
+              "name": "Packaged Goods:1g PreRoll:Lions Breath - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "3",
+          "LineNum": 3,
+          "Description": "Rainbow Guava 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "4"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "215",
+              "name": "Packaged Goods:1g PreRoll:Rainbow Guava - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "4",
+          "LineNum": 4,
+          "Description": "Blue Andeze 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "5"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "147",
+              "name": "Packaged Goods:1g PreRoll:Blue Andeze - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "5",
+          "LineNum": 5,
+          "Description": "Swampwater Fumez 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "6"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "216",
+              "name": "Packaged Goods:1g PreRoll:Swampwater Fumez - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "6",
+          "LineNum": 6,
+          "Description": "Alchemy - Alien Marker Smalls 14g (20 Per Case)",
+          "Amount": 700.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8175",
+              "TxnType": "Estimate",
+              "TxnLineId": "9"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "104",
+              "name": "Packaged Goods:14g Flower:Alchemy - Alien Marker Smalls 14g"
+            },
+            "UnitPrice": 700,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040001",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Amount": 2950.0,
+          "DetailType": "SubTotalLineDetail",
+          "SubTotalLineDetail": {}
+        }
+      ],
+      "CustomerRef": {
+        "value": "415",
+        "name": "Resinate Merrimac"
+      },
+      "CustomerMemo": {
+        "value": "Invoice reflects Net 30 terms\nCOD price: $2,655.00\n*Payment for COD must be received within 48 hours of delivery\nNet 14 price: $2,802.50\nInvoice will be updated once payments are received in agreed upon timeframes."
+      },
+      "BillAddr": {
+        "Id": "1568",
+        "Line1": "17 Broad St",
+        "City": "Merrimac",
+        "CountrySubDivisionCode": "MA",
+        "PostalCode": "01860"
+      },
+      "ShipAddr": {
+        "Id": "3971",
+        "Line1": "Resinate Merrimac",
+        "Line2": "17 Broad St",
+        "Line3": "Merrimac, MA  01860"
+      },
+      "FreeFormAddress": true,
+      "SalesTermRef": {
+        "value": "3",
+        "name": "Net 30"
+      },
+      "DueDate": "2026-12-30",
+      "TotalAmt": 2950.0,
+      "ApplyTaxAfterDiscount": false,
+      "PrintStatus": "NotSet",
+      "EmailStatus": "NotSet",
+      "Balance": 2950.0
+    },
+    {
+      "AllowIPNPayment": false,
+      "AllowOnlinePayment": false,
+      "AllowOnlineCreditCardPayment": false,
+      "AllowOnlineACHPayment": false,
+      "AllowOnlinePayPalPayment": false,
+      "AllowOnlineAffirmPayment": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "8247",
+      "SyncToken": "6",
+      "MetaData": {
+        "CreateTime": "2026-11-27T12:13:24-08:00",
+        "LastModifiedByRef": {
+          "value": "9341453382031739"
+        },
+        "LastUpdatedTime": "2026-12-02T07:26:13-08:00"
+      },
+      "CustomField": [],
+      "DocNumber": "1855",
+      "TxnDate": "2026-11-30",
+      "CurrencyRef": {
+        "value": "USD",
+        "name": "United States Dollar"
+      },
+      "LinkedTxn": [
+        {
+          "TxnId": "8228",
+          "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8281",
+          "TxnType": "Payment"
+        },
+        {
+          "TxnId": "8259",
+          "TxnType": "Payment"
+        }
+      ],
+      "Line": [
+        {
+          "Id": "1",
+          "LineNum": 1,
+          "Description": "Lions Breath 3.5g (25 per case)",
+          "Amount": 425.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "2"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000101",
+              "name": "Packaged Goods:3.5g Flower:Lions Breath - 3.5g"
+            },
+            "UnitPrice": 425,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "164",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "2",
+          "LineNum": 2,
+          "Description": "Swampwater Fumez 3.5g (25 per case)",
+          "Amount": 850.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "3"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "208",
+              "name": "Packaged Goods:3.5g Flower:Swampwater Fumez - 3.5g"
+            },
+            "UnitPrice": 425,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "164",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "3",
+          "LineNum": 3,
+          "Description": "Black Maple 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "4"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "204",
+              "name": "Packaged Goods:1g PreRoll:Black Maple - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "4",
+          "LineNum": 4,
+          "Description": "Lions Breath 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "5"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000521",
+              "name": "Packaged Goods:1g PreRoll:Lions Breath - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "5",
+          "LineNum": 5,
+          "Description": "Rainbow Guava 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "6"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "215",
+              "name": "Packaged Goods:1g PreRoll:Rainbow Guava - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "6",
+          "LineNum": 6,
+          "Description": "Blue Andeze 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "7"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "147",
+              "name": "Packaged Goods:1g PreRoll:Blue Andeze - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "7",
+          "LineNum": 7,
+          "Description": "Swampwater Fumez 1g Preroll (50 per case)",
+          "Amount": 500.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "8"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "216",
+              "name": "Packaged Goods:1g PreRoll:Swampwater Fumez - Preroll"
+            },
+            "UnitPrice": 250,
+            "Qty": 2,
+            "ItemAccountRef": {
+              "value": "165",
+              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "8",
+          "LineNum": 8,
+          "Description": "*EXT - Black Maple Live Rosin - 1g (8 Per Case)",
+          "Amount": 240.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "9"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "214",
+              "name": "Packaged Goods:Rosin:Black Maple Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 240,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "9",
+          "LineNum": 9,
+          "Description": "*EXT - Rainbow Guava Live Rosin - 1g (8 Per Case)",
+          "Amount": 240.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "10"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "197",
+              "name": "Packaged Goods:Rosin:Rainbow Guava Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 240,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "10",
+          "LineNum": 10,
+          "Description": "*EXT - Swampwater Fumez Live Rosin - 1g (8 Per Case)",
+          "Amount": 240.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "11"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "213",
+              "name": "Packaged Goods:Rosin:Swampwater Fumez Live Rosin - 1g (8 Per Case)"
+            },
+            "UnitPrice": 240,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "169",
+              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "11",
+          "LineNum": 11,
+          "Description": "Alchemy - The Bodhi 7g (21 Per Case)",
+          "Amount": 336.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "12"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "211",
+              "name": "Packaged Goods:7g Flower:Alchemy - The Bodhi 7g"
+            },
+            "UnitPrice": 336,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040004",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 7g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "12",
+          "LineNum": 12,
+          "Description": "Alchemy - Cape White Shark Smalls 14g (20 Per Case)",
+          "Amount": 650.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "13"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "105",
+              "name": "Packaged Goods:14g Flower:Alchemy - Cape White Shark Smalls 14g"
+            },
+            "UnitPrice": 650,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "1150040001",
+              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Id": "13",
+          "LineNum": 13,
+          "Description": "Alien Marker Bulk Flower ",
+          "Amount": 1200.0,
+          "LinkedTxn": [
+            {
+              "TxnId": "8228",
+              "TxnType": "Estimate",
+              "TxnLineId": "14"
+            }
+          ],
+          "DetailType": "SalesItemLineDetail",
+          "SalesItemLineDetail": {
+            "ItemRef": {
+              "value": "1010000421",
+              "name": "Bulk Flower:Bulk Flower"
+            },
+            "UnitPrice": 1200,
+            "Qty": 1,
+            "ItemAccountRef": {
+              "value": "166",
+              "name": "Product Sales:Bulk Sales:Bulk Flower"
+            },
+            "TaxCodeRef": {
+              "value": "NON"
+            }
+          },
+          "CustomExtensions": []
+        },
+        {
+          "Amount": 6681.0,
+          "DetailType": "SubTotalLineDetail",
+          "SubTotalLineDetail": {}
+        },
+        {
+          "Amount": 668.1,
+          "DetailType": "DiscountLineDetail",
+          "DiscountLineDetail": {
+            "PercentBased": true,
+            "DiscountPercent": 10,
+            "DiscountAccountRef": {
+              "value": "172",
+              "name": "Product Sales:Total Discounts"
+            }
+          }
+        }
+      ],
+      "CustomerRef": {
+        "value": "316",
+        "name": "Pioneer Valley Trading Co."
+      },
+      "CustomerMemo": {
+        "value": "Invoice reflects Net 30 terms\nCOD price: $5,912.90\n*Payment for COD must be received within 48 hours of delivery\nNet 14 price: $6,346.95\nInvoice will be updated once payments are received in agreed upon timeframes."
+      },
+      "BillAddr": {
+        "Id": "1609",
+        "Line1": "475 Southampton Road",
+        "City": "Westfield",
+        "Country": "United States",
+        "CountrySubDivisionCode": "MA",
+        "PostalCode": "01085"
+      },
+      "ShipAddr": {
+        "Id": "3964",
+        "Line1": "Pioneer Valley Trading Co.",
+        "Line2": "475 Southampton Road",
+        "Line3": "Westfield, MA  01085",
+        "Line4": "United States"
+      },
+      "FreeFormAddress": true,
+      "SalesTermRef": {
+        "value": "3",
+        "name": "Net 30"
+      },
+      "DueDate": "2026-12-30",
+      "TotalAmt": 6012.9,
+      "ApplyTaxAfterDiscount": false,
+      "PrintStatus": "NotSet",
+      "EmailStatus": "NotSet",
+      "BillEmail": {
+        "Address": "Matt@pioneervalleytradingco.com"
+      },
+      "Balance": 0
+    },
+    {
+      "AllowIPNPayment": false,
+      "AllowOnlinePayment": false,
+      "AllowOnlineCreditCardPayment": false,
+      "AllowOnlineACHPayment": false,
+      "AllowOnlinePayPalPayment": false,
+      "AllowOnlineAffirmPayment": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "8253",
+      "SyncToken": "1",
       "MetaData": {
         "CreateTime": "2026-11-27T12:24:51-08:00",
         "LastModifiedByRef": {
           "value": "9341453343535402"
         },
-        "LastUpdatedTime": "2026-11-27T12:24:51-08:00"
+        "LastUpdatedTime": "2026-11-30T06:08:39-08:00"
       },
       "CustomField": [],
       "DocNumber": "1861",
@@ -363,24 +1965,17 @@
           "CustomExtensions": []
         },
         {
-          "Id": "12",
+          "Id": "13",
           "LineNum": 12,
-          "Description": "Promo Box - 12 Lions Breath 1g, 12 Purple Push Pop 1g",
-          "Amount": 0.24,
-          "LinkedTxn": [
-            {
-              "TxnId": "8134",
-              "TxnType": "Estimate",
-              "TxnLineId": "6"
-            }
-          ],
+          "Description": "Promo Box - 10 Lions Breath 1g Prerolls, 12 Purple Push Pop 1g",
+          "Amount": 0.22,
           "DetailType": "SalesItemLineDetail",
           "SalesItemLineDetail": {
             "ItemRef": {
               "value": "129",
               "name": "Packaged Goods:Promo:Promo Box"
             },
-            "UnitPrice": 0.24,
+            "UnitPrice": 0.22,
             "Qty": 1,
             "ItemAccountRef": {
               "value": "1150040010",
@@ -393,7 +1988,7 @@
           "CustomExtensions": []
         },
         {
-          "Amount": 8375.24,
+          "Amount": 8375.22,
           "DetailType": "SubTotalLineDetail",
           "SubTotalLineDetail": {}
         }
@@ -421,11 +2016,11 @@
         "name": "Net 30"
       },
       "DueDate": "2026-12-27",
-      "TotalAmt": 8375.24,
+      "TotalAmt": 8375.22,
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 8375.24
+      "Balance": 8375.22
     },
     {
       "AllowIPNPayment": false,
@@ -1943,471 +3538,6 @@
       "AllowOnlineAffirmPayment": false,
       "domain": "QBO",
       "sparse": false,
-      "Id": "8247",
-      "SyncToken": "0",
-      "MetaData": {
-        "CreateTime": "2026-11-27T12:13:24-08:00",
-        "LastModifiedByRef": {
-          "value": "9341453343535402"
-        },
-        "LastUpdatedTime": "2026-11-27T12:13:24-08:00"
-      },
-      "CustomField": [],
-      "DocNumber": "1855",
-      "TxnDate": "2026-11-27",
-      "CurrencyRef": {
-        "value": "USD",
-        "name": "United States Dollar"
-      },
-      "LinkedTxn": [
-        {
-          "TxnId": "8228",
-          "TxnType": "Estimate"
-        }
-      ],
-      "Line": [
-        {
-          "Id": "1",
-          "LineNum": 1,
-          "Description": "Lions Breath 3.5g (25 per case)",
-          "Amount": 425.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "2"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "1010000101",
-              "name": "Packaged Goods:3.5g Flower:Lions Breath - 3.5g"
-            },
-            "UnitPrice": 425,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "164",
-              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "2",
-          "LineNum": 2,
-          "Description": "Swampwater Fumez 3.5g (25 per case)",
-          "Amount": 850.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "3"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "208",
-              "name": "Packaged Goods:3.5g Flower:Swampwater Fumez - 3.5g"
-            },
-            "UnitPrice": 425,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "164",
-              "name": "Product Sales:CCGL Sales:Packaged Goods - CCGL - 3.5g"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "3",
-          "LineNum": 3,
-          "Description": "Black Maple 1g Preroll (50 per case)",
-          "Amount": 500.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "4"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "204",
-              "name": "Packaged Goods:1g PreRoll:Black Maple - Preroll"
-            },
-            "UnitPrice": 250,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "165",
-              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "4",
-          "LineNum": 4,
-          "Description": "Lions Breath 1g Preroll (50 per case)",
-          "Amount": 500.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "5"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "1010000521",
-              "name": "Packaged Goods:1g PreRoll:Lions Breath - Preroll"
-            },
-            "UnitPrice": 250,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "165",
-              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "5",
-          "LineNum": 5,
-          "Description": "Rainbow Guava 1g Preroll (50 per case)",
-          "Amount": 500.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "6"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "215",
-              "name": "Packaged Goods:1g PreRoll:Rainbow Guava - Preroll"
-            },
-            "UnitPrice": 250,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "165",
-              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "6",
-          "LineNum": 6,
-          "Description": "Blue Andeze 1g Preroll (50 per case)",
-          "Amount": 500.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "7"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "147",
-              "name": "Packaged Goods:1g PreRoll:Blue Andeze - Preroll"
-            },
-            "UnitPrice": 250,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "165",
-              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "7",
-          "LineNum": 7,
-          "Description": "Swampwater Fumez 1g Preroll (50 per case)",
-          "Amount": 500.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "8"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "216",
-              "name": "Packaged Goods:1g PreRoll:Swampwater Fumez - Preroll"
-            },
-            "UnitPrice": 250,
-            "Qty": 2,
-            "ItemAccountRef": {
-              "value": "165",
-              "name": "Product Sales:CCGL Sales:Packaged Goods -  CCGL - PreRolls"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "8",
-          "LineNum": 8,
-          "Description": "*EXT - Black Maple Live Rosin - 1g (8 Per Case)",
-          "Amount": 240.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "9"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "214",
-              "name": "Packaged Goods:Rosin:Black Maple Live Rosin - 1g (8 Per Case)"
-            },
-            "UnitPrice": 240,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "169",
-              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "9",
-          "LineNum": 9,
-          "Description": "*EXT - Rainbow Guava Live Rosin - 1g (8 Per Case)",
-          "Amount": 240.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "10"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "197",
-              "name": "Packaged Goods:Rosin:Rainbow Guava Live Rosin - 1g (8 Per Case)"
-            },
-            "UnitPrice": 240,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "169",
-              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "10",
-          "LineNum": 10,
-          "Description": "*EXT - Swampwater Fumez Live Rosin - 1g (8 Per Case)",
-          "Amount": 240.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "11"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "213",
-              "name": "Packaged Goods:Rosin:Swampwater Fumez Live Rosin - 1g (8 Per Case)"
-            },
-            "UnitPrice": 240,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "169",
-              "name": "Product Sales:CCGL Sales:Packaged Goods - Rosin"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "11",
-          "LineNum": 11,
-          "Description": "Alchemy - The Bodhi 7g (21 Per Case)",
-          "Amount": 336.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "12"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "211",
-              "name": "Packaged Goods:7g Flower:Alchemy - The Bodhi 7g"
-            },
-            "UnitPrice": 336,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "1150040004",
-              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 7g"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "12",
-          "LineNum": 12,
-          "Description": "Alchemy - Cape White Shark Smalls 14g (20 Per Case)",
-          "Amount": 650.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "13"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "105",
-              "name": "Packaged Goods:14g Flower:Alchemy - Cape White Shark Smalls 14g"
-            },
-            "UnitPrice": 650,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "1150040001",
-              "name": "Product Sales:Alchemy Sales:Packaged Goods - Alchemy - 14g"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Id": "13",
-          "LineNum": 13,
-          "Description": "Alien Marker Bulk Flower ",
-          "Amount": 1200.0,
-          "LinkedTxn": [
-            {
-              "TxnId": "8228",
-              "TxnType": "Estimate",
-              "TxnLineId": "14"
-            }
-          ],
-          "DetailType": "SalesItemLineDetail",
-          "SalesItemLineDetail": {
-            "ItemRef": {
-              "value": "1010000421",
-              "name": "Bulk Flower:Bulk Flower"
-            },
-            "UnitPrice": 1200,
-            "Qty": 1,
-            "ItemAccountRef": {
-              "value": "166",
-              "name": "Product Sales:Bulk Sales:Bulk Flower"
-            },
-            "TaxCodeRef": {
-              "value": "NON"
-            }
-          },
-          "CustomExtensions": []
-        },
-        {
-          "Amount": 6681.0,
-          "DetailType": "SubTotalLineDetail",
-          "SubTotalLineDetail": {}
-        }
-      ],
-      "CustomerRef": {
-        "value": "316",
-        "name": "Pioneer Valley Trading Co."
-      },
-      "CustomerMemo": {
-        "value": "Invoice reflects Net 30 terms\nCOD price: $6,012.90\n*Payment for COD must be received within 48 hours of delivery\nNet 14 price: $6,346.95\nInvoice will be updated once payments are received in agreed upon timeframes."
-      },
-      "BillAddr": {
-        "Id": "1609",
-        "Line1": "475 Southampton Road",
-        "City": "Westfield",
-        "Country": "United States",
-        "CountrySubDivisionCode": "MA",
-        "PostalCode": "01085"
-      },
-      "ShipAddr": {
-        "Id": "3964",
-        "Line1": "Pioneer Valley Trading Co.",
-        "Line2": "475 Southampton Road",
-        "Line3": "Westfield, MA  01085",
-        "Line4": "United States"
-      },
-      "FreeFormAddress": true,
-      "SalesTermRef": {
-        "value": "1",
-        "name": "Due on receipt"
-      },
-      "DueDate": "2026-11-27",
-      "TotalAmt": 6681.0,
-      "ApplyTaxAfterDiscount": false,
-      "PrintStatus": "NotSet",
-      "EmailStatus": "NotSet",
-      "BillEmail": {
-        "Address": "Matt@pioneervalleytradingco.com"
-      },
-      "Balance": 6681.0
-    },
-    {
-      "AllowIPNPayment": false,
-      "AllowOnlinePayment": false,
-      "AllowOnlineCreditCardPayment": false,
-      "AllowOnlineACHPayment": false,
-      "AllowOnlinePayPalPayment": false,
-      "AllowOnlineAffirmPayment": false,
-      "domain": "QBO",
-      "sparse": false,
       "Id": "8220",
       "SyncToken": "0",
       "MetaData": {
@@ -2866,13 +3996,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "8172",
-      "SyncToken": "2",
+      "SyncToken": "4",
       "MetaData": {
         "CreateTime": "2026-11-20T11:23:29-08:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-11-23T08:42:17-08:00"
+        "LastUpdatedTime": "2026-11-30T10:19:59-08:00"
       },
       "CustomField": [],
       "DocNumber": "1843",
@@ -2885,6 +4015,10 @@
         {
           "TxnId": "8132",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8262",
+          "TxnType": "Payment"
         },
         {
           "TxnId": "8186",
@@ -3136,6 +4270,18 @@
           "Amount": 4950.25,
           "DetailType": "SubTotalLineDetail",
           "SubTotalLineDetail": {}
+        },
+        {
+          "Amount": 495.03,
+          "DetailType": "DiscountLineDetail",
+          "DiscountLineDetail": {
+            "PercentBased": true,
+            "DiscountPercent": 10,
+            "DiscountAccountRef": {
+              "value": "172",
+              "name": "Product Sales:Total Discounts"
+            }
+          }
         }
       ],
       "CustomerRef": {
@@ -3163,11 +4309,11 @@
         "name": "Net 30"
       },
       "DueDate": "2026-12-24",
-      "TotalAmt": 4950.25,
+      "TotalAmt": 4455.22,
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 4559.25
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -3179,13 +4325,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "8185",
-      "SyncToken": "2",
+      "SyncToken": "3",
       "MetaData": {
         "CreateTime": "2026-11-23T07:25:14-08:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-11-24T06:59:34-08:00"
+        "LastUpdatedTime": "2026-12-02T07:25:35-08:00"
       },
       "CustomField": [],
       "DocNumber": "1851",
@@ -3198,6 +4344,10 @@
         {
           "TxnId": "8131",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8280",
+          "TxnType": "Payment"
         },
         {
           "TxnId": "8223",
@@ -3643,7 +4793,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 5142.49
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -12428,13 +13578,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "8056",
-      "SyncToken": "2",
+      "SyncToken": "3",
       "MetaData": {
         "CreateTime": "2026-11-05T11:50:39-08:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-11-19T09:30:06-08:00"
+        "LastUpdatedTime": "2026-12-04T06:33:27-08:00"
       },
       "CustomField": [],
       "DocNumber": "1818",
@@ -12447,6 +13597,10 @@
         {
           "TxnId": "7986",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8317",
+          "TxnType": "Payment"
         }
       ],
       "Line": [
@@ -12836,7 +13990,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 5787.5
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -17453,13 +18607,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "7940",
-      "SyncToken": "3",
+      "SyncToken": "4",
       "MetaData": {
         "CreateTime": "2026-10-29T09:13:35-07:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-10-30T08:49:06-07:00"
+        "LastUpdatedTime": "2026-12-02T12:37:57-08:00"
       },
       "CustomField": [],
       "DocNumber": "1797",
@@ -17472,6 +18626,10 @@
         {
           "TxnId": "7838",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8300",
+          "TxnType": "Payment"
         },
         {
           "TxnId": "7966",
@@ -17752,7 +18910,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 5179.39
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -21764,13 +22922,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "7904",
-      "SyncToken": "2",
+      "SyncToken": "3",
       "MetaData": {
         "CreateTime": "2026-10-23T08:46:28-07:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-10-23T08:47:28-07:00"
+        "LastUpdatedTime": "2026-12-02T07:24:27-08:00"
       },
       "CustomField": [],
       "DocNumber": "1782",
@@ -21783,6 +22941,10 @@
         {
           "TxnId": "7824",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8278",
+          "TxnType": "Payment"
         }
       ],
       "Line": [
@@ -22182,7 +23344,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 5987.75
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -22194,13 +23356,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "7905",
-      "SyncToken": "2",
+      "SyncToken": "3",
       "MetaData": {
         "CreateTime": "2026-10-23T08:52:45-07:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-10-27T13:41:25-07:00"
+        "LastUpdatedTime": "2026-12-02T07:25:12-08:00"
       },
       "CustomField": [],
       "DocNumber": "1783",
@@ -22213,6 +23375,10 @@
         {
           "TxnId": "7825",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8279",
+          "TxnType": "Payment"
         }
       ],
       "Line": [
@@ -22653,7 +23819,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 6437.75
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -29121,13 +30287,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "7675",
-      "SyncToken": "1",
+      "SyncToken": "2",
       "MetaData": {
         "CreateTime": "2026-09-29T09:05:07-07:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-09-29T12:47:54-07:00"
+        "LastUpdatedTime": "2026-12-03T09:59:32-08:00"
       },
       "CustomField": [],
       "DocNumber": "1760",
@@ -29140,6 +30306,10 @@
         {
           "TxnId": "7665",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8310",
+          "TxnType": "Payment"
         }
       ],
       "Line": [
@@ -29509,7 +30679,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 6880.25
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -29521,13 +30691,13 @@
       "domain": "QBO",
       "sparse": false,
       "Id": "7673",
-      "SyncToken": "1",
+      "SyncToken": "2",
       "MetaData": {
         "CreateTime": "2026-09-29T08:54:19-07:00",
         "LastModifiedByRef": {
-          "value": "9341453343535402"
+          "value": "9341453382031739"
         },
-        "LastUpdatedTime": "2026-09-29T08:55:01-07:00"
+        "LastUpdatedTime": "2026-11-30T05:36:25-08:00"
       },
       "CustomField": [],
       "DocNumber": "1758",
@@ -29540,6 +30710,10 @@
         {
           "TxnId": "7635",
           "TxnType": "Estimate"
+        },
+        {
+          "TxnId": "8255",
+          "TxnType": "Payment"
         }
       ],
       "Line": [
@@ -29819,7 +30993,7 @@
       "ApplyTaxAfterDiscount": false,
       "PrintStatus": "NotSet",
       "EmailStatus": "NotSet",
-      "Balance": 3640.0
+      "Balance": 0
     },
     {
       "AllowIPNPayment": false,
@@ -133802,6 +134976,6 @@
     }
   ],
   "startPosition": 1,
-  "maxResults": 414,
-  "totalCount": 414
+  "maxResults": 418,
+  "totalCount": 418
 }
