@@ -15537,5 +15537,16 @@
   "source": "CRM (Matt)",
   "primary": false,
   "created": "2026-12-07"
+ },
+ {
+  "id": "Cmxdoutvcwz74",
+  "account_id": "A0254",
+  "name": "Adam Freed",
+  "role": "Buyer",
+  "email": "purchasing@primitiv@highstreetboston.com",
+  "phone": "(617) 304-7152",
+  "source": "CRM (Matt)",
+  "primary": false,
+  "created": "2026-12-07"
  }
 ]
