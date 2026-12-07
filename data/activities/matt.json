@@ -1128,5 +1128,14 @@
   "type": "Stage",
   "note": "Active → Prospect — Dormant — stopped ordering",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxdoqcmcri17",
+  "ts": "2026-12-07T19:50:27.684Z",
+  "account_id": "A0254",
+  "type": "Email",
+  "note": "Sent menu + 1st time buyers promo",
+  "date": "2026-11-30",
+  "contact_id": null
  }
 ]
