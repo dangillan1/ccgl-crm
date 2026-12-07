@@ -6001,9 +6001,7 @@
   "standing_requests": "",
   "license_number": "",
   "tags": [],
-  "flags": [
-   "unassigned"
-  ],
+  "flags": [],
   "created": "2026-09-25",
   "name": "Indica Cannabis",
   "town": "Adams",
@@ -6011,11 +6009,12 @@
   "license_type": "Dispensary",
   "status": "Prospect",
   "grade": "B",
-  "owner": "Unassigned",
+  "owner": "Matt",
   "last_contact": "",
   "next_contact": "1900-01-14",
   "notes": "",
-  "sheet_row": 179
+  "sheet_row": 179,
+  "crm_edits": {}
  },
  {
   "id": "A0179",
