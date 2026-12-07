@@ -11269,7 +11269,7 @@
   "town": "Groton",
   "address": "489 Main St A",
   "license_type": "Dispensary",
-  "status": "Current",
+  "status": "Prospect",
   "grade": "B",
   "owner": "Matt",
   "last_contact": "2026-07-27",
@@ -11277,10 +11277,22 @@
   "notes": "",
   "sheet_row": 344,
   "in_customer_tracker": true,
-  "crm_edits": {},
+  "crm_edits": {
+   "status": "2026-12-07"
+  },
   "next_step": "Confirm contacts — first add: Finance / AP, Intake",
   "next_step_due": "2026-12-07",
-  "next_step_owner": "matt"
+  "next_step_owner": "matt",
+  "reverted": {
+   "date": "2026-12-07",
+   "by": "matt",
+   "reason": "Dormant — stopped ordering",
+   "note": "",
+   "had_orders": false,
+   "last_order": "",
+   "orders": 0,
+   "lifetime": 0
+  }
  },
  {
   "id": "A0344",
