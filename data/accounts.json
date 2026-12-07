@@ -5704,7 +5704,7 @@
   "town": "Rutland MA",
   "address": "80 Main St",
   "license_type": "Dispensary",
-  "status": "Current",
+  "status": "Prospect",
   "grade": "C",
   "owner": "Matt",
   "last_contact": "",
@@ -5712,7 +5712,9 @@
   "notes": "",
   "sheet_row": 170,
   "in_customer_tracker": true,
-  "crm_edits": {},
+  "crm_edits": {
+   "status": "2026-12-07"
+  },
   "contacts_confirmed": {
    "at": "2026-11-06",
    "by": "joey",
@@ -5722,6 +5724,16 @@
     "Eric B.|eric@highhawkfarm.com||Buyer, Intake, Inventory",
     "Meg P.|meg@highhawkfarm.com|Phone:(978) 257-3586|Buyer, Intake, Inventory"
    ]
+  },
+  "reverted": {
+   "date": "2026-12-07",
+   "by": "matt",
+   "reason": "Dormant — stopped ordering",
+   "note": "",
+   "had_orders": true,
+   "last_order": "2025-04-04",
+   "orders": 1,
+   "lifetime": 1301
   }
  },
  {
