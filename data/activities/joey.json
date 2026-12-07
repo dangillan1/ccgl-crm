@@ -5391,5 +5391,13 @@
   "type": "Order",
   "note": "Order updated: Planned · Dec 7, 26",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxdr7yvqtvv9",
+  "ts": "2026-12-07T21:00:08.918Z",
+  "account_id": "A0320",
+  "type": "Order",
+  "note": "Pending order $5,950 · Finished Goods · $5k December offer",
+  "date": "2026-12-07"
  }
 ]
