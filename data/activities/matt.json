@@ -1227,5 +1227,13 @@
   "type": "Task",
   "note": "Next step: Call Weds (due Dec 9, 26)",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxdsac8jj44i",
+  "ts": "2026-12-07T21:29:59.155Z",
+  "account_id": "A0192",
+  "type": "Stage",
+  "note": "Active → Prospect — Dormant — stopped ordering",
+  "date": "2026-12-07"
  }
 ]
