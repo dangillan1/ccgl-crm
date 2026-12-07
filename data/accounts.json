@@ -6436,7 +6436,7 @@
   "town": "Marlboro",
   "address": "505 Boston Post Rd W",
   "license_type": "Dispensary",
-  "status": "Current",
+  "status": "Prospect",
   "grade": "B",
   "owner": "Matt",
   "last_contact": "2026-07-27",
@@ -6444,7 +6444,9 @@
   "notes": "Hot lead - draft sent 9/5/2025",
   "sheet_row": 193,
   "in_customer_tracker": true,
-  "crm_edits": {},
+  "crm_edits": {
+   "status": "2026-12-07"
+  },
   "contacts_confirmed": {
    "at": "2026-11-07",
    "by": "joey",
@@ -6453,6 +6455,16 @@
     "|tom@kosa.com||Inventory Manager",
     "Jigar Patel|jigar@kosa.co|774-777-0202|Buyer, Finance / AP, Intake"
    ]
+  },
+  "reverted": {
+   "date": "2026-12-07",
+   "by": "matt",
+   "reason": "Dormant — stopped ordering",
+   "note": "",
+   "had_orders": true,
+   "last_order": "2025-12-17",
+   "orders": 1,
+   "lifetime": 5239
   }
  },
  {
