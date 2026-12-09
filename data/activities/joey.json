@@ -5471,5 +5471,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $3,575 · Dec 2, 26",
   "date": "2026-12-02"
+ },
+ {
+  "id": "Xmxgg2tml3fvy",
+  "ts": "2026-12-09T18:11:31.581Z",
+  "account_id": "A0283",
+  "type": "Order",
+  "note": "Planned order $7,680 · Bulk & FG · $7k December offer",
+  "date": "2026-12-09"
  }
 ]
