@@ -21438,5 +21438,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxgin0tbmltd",
+  "date": "2026-12-09",
+  "account_id": "A0189",
+  "account_raw": "Joint Operations",
+  "license": "MR283689",
+  "status": "Planned",
+  "contact_name": "Jill Roberts",
+  "contact_email": "jillroberts@jointoperations.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
