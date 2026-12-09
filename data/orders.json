@@ -21459,5 +21459,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxgkyva1kms0",
+  "date": "2026-12-09",
+  "account_id": "A0017",
+  "account_raw": "Ascend Wellness",
+  "license": "MR282077",
+  "status": "Planned",
+  "contact_name": "Roger Williamson",
+  "contact_email": "rwilliamson@awholdings.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
