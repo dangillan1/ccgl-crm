@@ -21495,5 +21495,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxgonxez8zh9",
+  "date": "2026-12-09",
+  "account_id": "Amvl1fzydti30",
+  "account_raw": "Capeway Cannabis",
+  "license": "MR285074",
+  "status": "Planned",
+  "contact_name": "",
+  "contact_email": "",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
