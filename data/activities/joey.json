@@ -5495,5 +5495,13 @@
   "type": "Order",
   "note": "Planned order · Finished Goods",
   "date": "2026-12-09"
+ },
+ {
+  "id": "Xmxgiow37f7ts",
+  "ts": "2026-12-09T19:24:40.435Z",
+  "account_id": "A0283",
+  "type": "Order",
+  "note": "Order updated: Pending $9,460 · Dec 9, 26",
+  "date": "2026-12-09"
  }
 ]
