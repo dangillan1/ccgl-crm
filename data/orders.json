@@ -21477,5 +21477,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxgmvrnd1pl1",
+  "date": "2026-12-09",
+  "account_id": "A0071",
+  "account_raw": "Capeway Cannabis",
+  "license": "MR282446",
+  "status": "Planned",
+  "contact_name": "Elliot Hough",
+  "contact_email": "ehough@capewaycannabis.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
