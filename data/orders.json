@@ -20558,11 +20558,11 @@
   "account_id": "A0268",
   "account_raw": "Reverie 73",
   "license": "MR282952",
-  "status": "Planned",
+  "status": "Confirmed",
   "contact_name": "Corey Kennedy",
   "contact_email": "ckennedy@reverie73.com",
-  "delivery_date": "",
-  "total": null,
+  "delivery_date": "2026-12-11",
+  "total": 4350,
   "owner": "Joey",
   "mix": "Finished Goods",
   "special": "",
@@ -20571,7 +20571,7 @@
   "created_by": "joey",
   "edited_in_crm": true,
   "edited_by": "joey",
-  "edited_at": "2026-12-02"
+  "edited_at": "2026-12-09"
  },
  {
   "id": "Omwauxme280r5",
