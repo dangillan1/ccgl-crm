@@ -5567,5 +5567,13 @@
   "type": "Order",
   "note": "Planned order · Finished Goods",
   "date": "2026-12-09"
+ },
+ {
+  "id": "Xmxgkz5sdk4a3",
+  "ts": "2026-12-09T20:28:38.797Z",
+  "account_id": "A0016",
+  "type": "Order",
+  "note": "Order updated: Planned · Dec 9, 26",
+  "date": "2026-12-09"
  }
 ]
