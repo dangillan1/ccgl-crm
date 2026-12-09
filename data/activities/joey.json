@@ -5479,5 +5479,13 @@
   "type": "Order",
   "note": "Planned order $7,680 · Bulk & FG · $7k December offer",
   "date": "2026-12-09"
+ },
+ {
+  "id": "Xmxgimt0nydh7",
+  "ts": "2026-12-09T19:23:03.143Z",
+  "account_id": "A0187",
+  "type": "Order",
+  "note": "Planned order · Finished Goods",
+  "date": "2026-12-09"
  }
 ]
