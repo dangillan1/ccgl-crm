@@ -21402,5 +21402,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxgg2rvlw4c6",
+  "date": "2026-12-09",
+  "account_id": "A0283",
+  "account_raw": "Seaside",
+  "license": "MR284549",
+  "status": "Planned",
+  "contact_name": "Brianna Cassidy",
+  "contact_email": "brianna@seasidecannabis.com",
+  "delivery_date": "",
+  "total": 7680,
+  "owner": "Joey",
+  "mix": "Bulk & FG",
+  "special": "$7k December offer",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
