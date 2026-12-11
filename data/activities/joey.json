@@ -5607,5 +5607,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $3,025 · Dec 7, 26",
   "date": "2026-12-07"
+ },
+ {
+  "id": "Xmxj54t0mw2vk",
+  "ts": "2026-12-11T15:28:26.854Z",
+  "account_id": "A0040",
+  "type": "Order",
+  "note": "Planned order · Finished Goods · $5k December offer",
+  "date": "2026-12-11"
  }
 ]
