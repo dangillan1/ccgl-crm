@@ -5615,5 +5615,13 @@
   "type": "Order",
   "note": "Planned order · Finished Goods · $5k December offer",
   "date": "2026-12-11"
+ },
+ {
+  "id": "Xmxj55mwca5x7",
+  "ts": "2026-12-11T15:29:05.580Z",
+  "account_id": "A0041",
+  "type": "Order",
+  "note": "Planned order · Finished Goods",
+  "date": "2026-12-11"
  }
 ]
