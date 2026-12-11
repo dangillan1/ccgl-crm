@@ -5623,5 +5623,13 @@
   "type": "Order",
   "note": "Planned order · Finished Goods",
   "date": "2026-12-11"
+ },
+ {
+  "id": "Xmxjfq4ulyoqj",
+  "ts": "2026-12-11T20:24:58.125Z",
+  "account_id": "A0283",
+  "type": "Order",
+  "note": "Order updated: Confirmed $9,460 · Dec 9, 26",
+  "date": "2026-12-09"
  }
 ]
