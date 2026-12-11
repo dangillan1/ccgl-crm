@@ -21519,5 +21519,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxj54rc7952i",
+  "date": "2026-12-11",
+  "account_id": "A0040",
+  "account_raw": "Botera",
+  "license": "MR282669",
+  "status": "Planned",
+  "contact_name": "Matthew B",
+  "contact_email": "mbehymer@boterama.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "$5k December offer",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
