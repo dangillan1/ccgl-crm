@@ -1253,5 +1253,13 @@
   "note": "Called shop - no answer",
   "date": "2026-12-07",
   "contact_id": null
+ },
+ {
+  "id": "Xmxj5105412we",
+  "ts": "2026-12-11T15:25:29.464Z",
+  "account_id": "A0129",
+  "type": "Note",
+  "note": "Contacts confirmed — 1 person (Buyer, Finance / AP, Intake) · next step cleared",
+  "date": "2026-12-11"
  }
 ]
