@@ -5756,9 +5756,9 @@
    "orders": 1,
    "lifetime": 1301
   },
-  "next_step": "Call Weds",
-  "next_step_due": "2026-12-09",
-  "next_step_owner": "matt"
+  "next_step": "",
+  "next_step_due": "",
+  "next_step_owner": ""
  },
  {
   "id": "A0170",
