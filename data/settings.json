@@ -1127,6 +1127,15 @@
    "source": "Random Data 31826",
    "removed_by": "matt",
    "removed_at": "2026-11-25"
+  },
+  {
+   "id": "Cffd44a67",
+   "account_id": "A0275",
+   "email": "cbartley@roadtripdispensary.com",
+   "name": "",
+   "source": "Customer Tracker",
+   "removed_by": "joey",
+   "removed_at": "2026-12-14"
   }
  ]
 }
