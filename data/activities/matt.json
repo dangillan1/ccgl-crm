@@ -1285,5 +1285,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $3,150 · Dec 11, 26",
   "date": "2026-12-11"
+ },
+ {
+  "id": "Xmxnkij045vok",
+  "ts": "2026-12-14T17:50:06.004Z",
+  "account_id": "A0055",
+  "type": "Stage",
+  "note": "Active → Prospect — Dormant — stopped ordering: Looking for bulk $750-$900 - will bring on FGs if they can purchase bulk",
+  "date": "2026-12-14"
  }
 ]
