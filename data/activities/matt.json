@@ -1313,5 +1313,13 @@
   "type": "Task",
   "note": "Next step: Connect w/ Chris and Mike (due Dec 15, 26)",
   "date": "2026-12-14"
+ },
+ {
+  "id": "Xmxnmsxi6rt36",
+  "ts": "2026-12-14T18:54:10.590Z",
+  "account_id": "A0001",
+  "type": "Task",
+  "note": "Done: Confirm contacts (Buyer / Finance / Intake)",
+  "date": "2026-12-14"
  }
 ]
