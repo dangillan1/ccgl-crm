@@ -1321,5 +1321,13 @@
   "type": "Task",
   "note": "Done: Confirm contacts (Buyer / Finance / Intake)",
   "date": "2026-12-14"
+ },
+ {
+  "id": "Xmxnmtuarnpk3",
+  "ts": "2026-12-14T18:54:53.091Z",
+  "account_id": "A0169",
+  "type": "Task",
+  "note": "Done: Call Weds",
+  "date": "2026-12-14"
  }
 ]
