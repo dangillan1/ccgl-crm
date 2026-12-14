@@ -32,7 +32,7 @@
  {
   "id": "528",
   "name": "Ascend Wellness Boston",
-  "balance": 2430.0
+  "balance": 0.0
  },
  {
   "id": "529",
@@ -92,7 +92,7 @@
  {
   "id": "438",
   "name": "Bountiful Rowley",
-  "balance": 0.0
+  "balance": 5893.8
  },
  {
   "id": "520",
@@ -142,7 +142,7 @@
  {
   "id": "416",
   "name": "CannaBarn",
-  "balance": 3650.0
+  "balance": 7225.0
  },
  {
   "id": "508",
@@ -282,7 +282,7 @@
  {
   "id": "483",
   "name": "Firehouse",
-  "balance": 0.0
+  "balance": 4275.12
  },
  {
   "id": "353",
@@ -507,12 +507,12 @@
  {
   "id": "515",
   "name": "Lazy River Dracut",
-  "balance": 0.0
+  "balance": 2950.0
  },
  {
   "id": "516",
   "name": "Lazy River Tewksbury",
-  "balance": -134.8
+  "balance": 2940.2
  },
  {
   "id": "402",
@@ -580,19 +580,24 @@
   "balance": 0.0
  },
  {
+  "id": "551",
+  "name": "Middlesex Integrative Medicine",
+  "balance": 0.0
+ },
+ {
   "id": "100000051",
   "name": "Native Sun Hudson",
-  "balance": 2748.62
+  "balance": 0.0
  },
  {
   "id": "100000041",
   "name": "Native Sun North Attleboro",
-  "balance": 3792.98
+  "balance": 0.0
  },
  {
   "id": "100000061",
   "name": "Native Sun South Boston",
-  "balance": 1861.62
+  "balance": 0.0
  },
  {
   "id": "347",
@@ -717,12 +722,12 @@
  {
   "id": "376",
   "name": "Reverie 73 Beverly",
-  "balance": 0.0
+  "balance": 4350.0
  },
  {
   "id": "375",
   "name": "Reverie 73 Gloucester",
-  "balance": 0.0
+  "balance": 3100.0
  },
  {
   "id": "359",
@@ -732,12 +737,12 @@
  {
   "id": "354",
   "name": "Reverie 73 Lowell",
-  "balance": 0.0
+  "balance": 4340.0
  },
  {
   "id": "494",
   "name": "Roadtrip",
-  "balance": 0.0
+  "balance": 4845.0
  },
  {
   "id": "311",
@@ -787,12 +792,12 @@
  {
   "id": "511",
   "name": "Stories Cannabis",
-  "balance": 5115.0
+  "balance": 5315.0
  },
  {
   "id": "293",
   "name": "Sublime Cannabis Co.",
-  "balance": 0.0
+  "balance": 4845.62
  },
  {
   "id": "100000011",
@@ -802,7 +807,7 @@
  {
   "id": "491",
   "name": "Surfs Up",
-  "balance": 5631.9
+  "balance": -53.1
  },
  {
   "id": "407",
