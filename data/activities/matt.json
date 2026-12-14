@@ -1293,5 +1293,14 @@
   "type": "Stage",
   "note": "Active → Prospect — Dormant — stopped ordering: Looking for bulk $750-$900 - will bring on FGs if they can purchase bulk",
   "date": "2026-12-14"
+ },
+ {
+  "id": "Xmxnm3klshyp3",
+  "ts": "2026-12-14T18:34:27.472Z",
+  "account_id": "A0342",
+  "type": "Call",
+  "note": "Spoke w/ Chris - call scheduled for 12/15 w/ Mike Spengler and Chris",
+  "date": "2026-12-14",
+  "contact_id": "C438578a9"
  }
 ]
