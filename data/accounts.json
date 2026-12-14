@@ -1871,7 +1871,7 @@
   "town": "Fairhaven",
   "address": "240 Bridge St.",
   "license_type": "Dispensary",
-  "status": "Current",
+  "status": "Prospect",
   "grade": "A",
   "owner": "Joey",
   "last_contact": "2026-07-27",
@@ -1891,6 +1891,19 @@
     "CANA Purchasing|purchasing@canacraftcannabis.com||Purchasing / Buyer",
     "Jordan Brassard|jordan@canacraftcannabis.com|413-896-5538|Buyer, Intake"
    ]
+  },
+  "crm_edits": {
+   "status": "2026-12-14"
+  },
+  "reverted": {
+   "date": "2026-12-14",
+   "by": "matt",
+   "reason": "Dormant — stopped ordering",
+   "note": "Looking for bulk $750-$900 - will bring on FGs if they can purchase bulk",
+   "had_orders": false,
+   "last_order": "",
+   "orders": 0,
+   "lifetime": 0
   }
  },
  {
