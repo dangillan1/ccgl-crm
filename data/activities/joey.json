@@ -5703,5 +5703,13 @@
   "type": "Order",
   "note": "Order updated: Planned · Dec 15, 26",
   "date": "2026-12-15"
+ },
+ {
+  "id": "Xmxp61afh3w9t",
+  "ts": "2026-12-15T20:40:19.469Z",
+  "account_id": "A0009",
+  "type": "Note",
+  "note": "Order deleted: Dec 7, 26 (Planned)",
+  "date": "2026-12-15"
  }
 ]
