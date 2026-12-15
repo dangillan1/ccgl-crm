@@ -21670,5 +21670,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxoqudjh9534",
+  "date": "2026-12-15",
+  "account_id": "A0304",
+  "account_raw": "Surf's Up",
+  "license": "MR285057",
+  "status": "Planned",
+  "contact_name": "Nathan Schaeffer",
+  "contact_email": "nschaeffer@surfsupcannabis.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
