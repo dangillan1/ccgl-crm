@@ -21646,5 +21646,23 @@
   "edited_in_crm": true,
   "edited_by": "matt",
   "edited_at": "2026-12-14"
+ },
+ {
+  "id": "Omxoqt7vs911r",
+  "date": "2026-12-14",
+  "account_id": "A0042",
+  "account_raw": "Botera",
+  "license": "MR282958",
+  "status": "Planned",
+  "contact_name": "Matthew B",
+  "contact_email": "mbehymer@boterama.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
