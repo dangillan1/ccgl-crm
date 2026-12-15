@@ -327,13 +327,21 @@
   "in_customer_tracker": true,
   "in_qbo": true,
   "terms": {
-   "plan": "tbd",
+   "plan": "cod",
    "step": null,
    "label": "",
-   "since": "2026-11-02",
-   "reason": "Keep an eye on them - good lately after regrouping in 2026 but keep an eye on them",
+   "since": "2026-12-15",
+   "reason": "6 emails no response 44 and 18 days overdue after past collection activity",
    "set_by": "dan",
    "history": [
+    {
+     "date": "2026-12-15",
+     "by": "dan",
+     "plan": "cod",
+     "step": null,
+     "label": "COD",
+     "reason": "6 emails no response 44 and 18 days overdue after past collection activity"
+    },
     {
      "date": "2026-11-02",
      "by": "dan",
