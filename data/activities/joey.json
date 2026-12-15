@@ -5695,5 +5695,13 @@
   "type": "Order",
   "note": "Pending order · Finished Goods",
   "date": "2026-12-15"
+ },
+ {
+  "id": "Xmxp588rw4azr",
+  "ts": "2026-12-15T20:17:44.300Z",
+  "account_id": "A0215",
+  "type": "Order",
+  "note": "Order updated: Planned · Dec 15, 26",
+  "date": "2026-12-15"
  }
 ]
