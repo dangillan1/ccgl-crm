@@ -21688,5 +21688,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxp57xmtky9k",
+  "date": "2026-12-15",
+  "account_id": "A0215",
+  "account_raw": "Mellow Fellow d/b/a Mello Cannabis",
+  "license": "MRN285096",
+  "status": "Pending",
+  "contact_name": "Antonio Rozzi",
+  "contact_email": "antonio@mellowfellowsco.com",
+  "delivery_date": "",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
