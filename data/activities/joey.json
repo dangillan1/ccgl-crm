@@ -5655,5 +5655,13 @@
   "type": "Edit",
   "note": "Removed cbartley@roadtripdispensary.com (Intake) · cbartley@roadtripdispensary.com",
   "date": "2026-12-14"
+ },
+ {
+  "id": "Xmxoqt9rayt83",
+  "ts": "2026-12-15T13:34:11.110Z",
+  "account_id": "A0042",
+  "type": "Order",
+  "note": "Planned order · Finished Goods",
+  "date": "2026-12-14"
  }
 ]
