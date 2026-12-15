@@ -21695,7 +21695,7 @@
   "account_id": "A0215",
   "account_raw": "Mellow Fellow d/b/a Mello Cannabis",
   "license": "MRN285096",
-  "status": "Pending",
+  "status": "Planned",
   "contact_name": "Antonio Rozzi",
   "contact_email": "antonio@mellowfellowsco.com",
   "delivery_date": "",
@@ -21705,6 +21705,9 @@
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-15"
  }
 ]
