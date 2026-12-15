@@ -21613,7 +21613,7 @@
  },
  {
   "id": "Omxj55ks88tti",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "account_id": "A0041",
   "account_raw": "Botera",
   "license": "MR282766",
@@ -21627,7 +21627,10 @@
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-15"
  },
  {
   "id": "Omxjch9ahbhgk",
