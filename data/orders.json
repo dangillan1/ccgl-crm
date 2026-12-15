@@ -21592,7 +21592,7 @@
  },
  {
   "id": "Omxj54rc7952i",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "account_id": "A0040",
   "account_raw": "Botera",
   "license": "MR282669",
@@ -21606,7 +21606,10 @@
   "special": "$5k December offer",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-15"
  },
  {
   "id": "Omxj55ks88tti",
