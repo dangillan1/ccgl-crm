@@ -1145,6 +1145,15 @@
    "source": "Customer Tracker",
    "removed_by": "joey",
    "removed_at": "2026-12-17"
+  },
+  {
+   "id": "C09fceca8",
+   "account_id": "A0320",
+   "email": "brie-ann.cintron@thevaultma.com",
+   "name": "",
+   "source": "Customer Tracker",
+   "removed_by": "joey",
+   "removed_at": "2026-12-17"
   }
  ]
 }
