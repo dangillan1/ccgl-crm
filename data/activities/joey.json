@@ -5759,5 +5759,13 @@
   "type": "Order",
   "note": "Confirmed order $8,200 · Finished Goods",
   "date": "2026-12-17"
+ },
+ {
+  "id": "Xmxrzjxk0wa53",
+  "ts": "2026-12-17T20:02:10.464Z",
+  "account_id": "A0321",
+  "type": "Note",
+  "note": "Contacts confirmed — 7 people (Buyer, Finance / AP, Intake)",
+  "date": "2026-12-17"
  }
 ]
