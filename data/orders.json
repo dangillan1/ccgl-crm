@@ -21591,11 +21591,11 @@
   "account_id": "A0041",
   "account_raw": "Botera",
   "license": "MR282766",
-  "status": "Planned",
+  "status": "Confirmed",
   "contact_name": "Matthew B",
   "contact_email": "mbehymer@boterama.com",
-  "delivery_date": "",
-  "total": null,
+  "delivery_date": "2026-12-18",
+  "total": 4515,
   "owner": "Joey",
   "mix": "Finished Goods",
   "special": "",
@@ -21604,7 +21604,7 @@
   "created_by": "joey",
   "edited_in_crm": true,
   "edited_by": "joey",
-  "edited_at": "2026-12-15"
+  "edited_at": "2026-12-17"
  },
  {
   "id": "Omxjch9ahbhgk",
