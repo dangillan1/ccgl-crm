@@ -1136,6 +1136,15 @@
    "source": "Customer Tracker",
    "removed_by": "joey",
    "removed_at": "2026-12-14"
+  },
+  {
+   "id": "C4cedef9f",
+   "account_id": "A0320",
+   "email": "philip.canty@thevaultma.com",
+   "name": "",
+   "source": "Customer Tracker",
+   "removed_by": "joey",
+   "removed_at": "2026-12-17"
   }
  ]
 }
