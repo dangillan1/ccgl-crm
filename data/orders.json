@@ -21689,5 +21689,28 @@
   "edited_in_crm": true,
   "edited_by": "joey",
   "edited_at": "2026-12-15"
+ },
+ {
+  "id": "Omxrohm98uf6t",
+  "date": "2026-12-17",
+  "account_id": "A0146",
+  "account_raw": "GreenSoul Organics",
+  "license": "MR284855",
+  "status": "Pending",
+  "contact_name": "Emmanuel \"Puerto Rico\" Villabos",
+  "contact_email": "emanuel@smokegreensoul.com",
+  "delivery_date": "",
+  "total": 5125,
+  "owner": "Joey",
+  "mix": "Bulk & FG",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey",
+  "terms": {
+   "plan": "makeup",
+   "step": 2,
+   "label": "Make-up 2/3 · 50 / 50"
+  }
  }
 ]
