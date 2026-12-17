@@ -1347,5 +1347,13 @@
   "note": "Only wants new drops",
   "date": "2026-12-14",
   "contact_id": "C42a52cf4"
+ },
+ {
+  "id": "Xmxrsvpdsw1nn",
+  "ts": "2026-12-17T16:55:22.433Z",
+  "account_id": "A0339",
+  "type": "Order",
+  "note": "Confirmed order · Finished Goods",
+  "date": "2026-12-17"
  }
 ]
