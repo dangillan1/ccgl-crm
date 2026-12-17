@@ -21730,5 +21730,23 @@
   "samples": true,
   "source": "CRM",
   "created_by": "matt"
+ },
+ {
+  "id": "Omxrul4ob20lg",
+  "date": "2026-12-17",
+  "account_id": "A0098",
+  "account_raw": "Eastern Cannabis Co.",
+  "license": "MR282696",
+  "status": "Confirmed",
+  "contact_name": "Phil Mateescu",
+  "contact_email": "pmateescu@easterncannabisco.com",
+  "delivery_date": "2026-12-22",
+  "total": 8200,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
