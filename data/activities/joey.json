@@ -5775,5 +5775,13 @@
   "type": "Note",
   "note": "Contacts confirmed — 8 people (Buyer, Finance / AP, Intake)",
   "date": "2026-12-17"
+ },
+ {
+  "id": "Xmxrzkzpahzh2",
+  "ts": "2026-12-17T20:02:59.902Z",
+  "account_id": "A0320",
+  "type": "Edit",
+  "note": "Removed philip.canty@thevaultma.com · philip.canty@thevaultma.com",
+  "date": "2026-12-17"
  }
 ]
