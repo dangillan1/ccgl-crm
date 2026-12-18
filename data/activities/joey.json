@@ -5807,5 +5807,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $5,125 · Dec 17, 26",
   "date": "2026-12-17"
+ },
+ {
+  "id": "Xmxtl3034cr0z",
+  "ts": "2026-12-18T22:52:38.320Z",
+  "account_id": "A0262",
+  "type": "Stage",
+  "note": "Prospect → Active",
+  "date": "2026-12-18"
  }
 ]
