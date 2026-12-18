@@ -8782,6 +8782,15 @@
   "sheet_row": 264,
   "crm_edits": {
    "status": "2026-12-18"
+  },
+  "contacts_confirmed": {
+   "at": "2026-12-18",
+   "by": "joey",
+   "n": 2,
+   "people": [
+    "Giavanna Fratus|giavannaf@releafma.com|774-996-0677|Buyer, Finance / AP, Intake",
+    "Julia Brito|juliab@releafma.com||"
+   ]
   }
  },
  {
