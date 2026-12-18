@@ -8733,8 +8733,8 @@
   "sheet_key": "releafalternative|mansfield",
   "source": "Master",
   "parent": "ReLeaf Alternative",
-  "stage": "New",
-  "stage_entered": "2026-09-25",
+  "stage": "Customer",
+  "stage_entered": "2026-12-18",
   "delivery_notes": "",
   "standing_requests": "",
   "license_number": "",
@@ -8745,13 +8745,16 @@
   "town": "Mansfield",
   "address": "321 School St",
   "license_type": "Dispensary",
-  "status": "Prospect",
+  "status": "Current",
   "grade": "A",
   "owner": "Joey",
   "last_contact": "2026-01-05",
   "next_contact": "2026-01-19",
   "notes": "Spoke with Julia Dec. 2025 - hopeful to get us in 2026",
-  "sheet_row": 263
+  "sheet_row": 263,
+  "crm_edits": {
+   "status": "2026-12-18"
+  }
  },
  {
   "id": "A0263",
