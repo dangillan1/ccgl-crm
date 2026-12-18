@@ -15529,5 +15529,16 @@
   "source": "CRM (Matt)",
   "primary": true,
   "created": "2026-12-11"
+ },
+ {
+  "id": "Cmxtl91m1puzs",
+  "account_id": "A0263",
+  "name": "Giavanna Fratus",
+  "role": "Buyer, Finance / AP, Intake",
+  "email": "giavannaf@releafma.com",
+  "phone": "774-996-0677",
+  "source": "CRM (Joey)",
+  "primary": false,
+  "created": "2026-12-18"
  }
 ]
