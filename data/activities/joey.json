@@ -5815,5 +5815,13 @@
   "type": "Stage",
   "note": "Prospect → Active",
   "date": "2026-12-18"
+ },
+ {
+  "id": "Xmxtl365spriq",
+  "ts": "2026-12-18T22:52:46.192Z",
+  "account_id": "A0263",
+  "type": "Stage",
+  "note": "Prospect → Active",
+  "date": "2026-12-18"
  }
 ]
