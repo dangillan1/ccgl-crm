@@ -21754,5 +21754,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxtl665t44hl",
+  "date": "2026-12-18",
+  "account_id": "A0262",
+  "account_raw": "ReLeaf Alternative",
+  "license": "",
+  "status": "Confirmed",
+  "contact_name": "Giavannaf",
+  "contact_email": "giavannaf@releafma.com",
+  "delivery_date": "2026-12-21",
+  "total": 5515,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
