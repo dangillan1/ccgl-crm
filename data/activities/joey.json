@@ -5799,5 +5799,13 @@
   "type": "Note",
   "note": "Contacts confirmed — 7 people (Buyer, Finance / AP, Intake)",
   "date": "2026-12-17"
+ },
+ {
+  "id": "Xmxtdpho6qub5",
+  "ts": "2026-12-18T19:26:10.614Z",
+  "account_id": "A0146",
+  "type": "Order",
+  "note": "Order updated: Confirmed $5,125 · Dec 17, 26",
+  "date": "2026-12-17"
  }
 ]
