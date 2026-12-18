@@ -5823,5 +5823,13 @@
   "type": "Stage",
   "note": "Prospect → Active",
   "date": "2026-12-18"
+ },
+ {
+  "id": "Xmxtl67nbusix",
+  "ts": "2026-12-18T22:55:08.087Z",
+  "account_id": "A0262",
+  "type": "Order",
+  "note": "Confirmed order $5,515 · Finished Goods",
+  "date": "2026-12-18"
  }
 ]
