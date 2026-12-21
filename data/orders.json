@@ -21943,16 +21943,19 @@
   "account_id": "A0046",
   "account_raw": "Bud Barn",
   "license": "MR281735",
-  "status": "Pending",
+  "status": "Confirmed",
   "contact_name": "Samantha Howard",
   "contact_email": "showard@budbarnma.com",
-  "delivery_date": "",
-  "total": 4450,
+  "delivery_date": "2026-12-23",
+  "total": 5380,
   "owner": "Joey",
   "mix": "Finished Goods",
-  "special": "",
+  "special": "$5k December offer",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-21"
  }
 ]
