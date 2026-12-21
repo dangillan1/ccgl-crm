@@ -67,17 +67,17 @@
  {
   "id": "489",
   "name": "Botera Brockton",
-  "balance": 0.0
+  "balance": 4405.0
  },
  {
   "id": "488",
   "name": "Botera Franklin",
-  "balance": 9698.67
+  "balance": 14213.67
  },
  {
   "id": "490",
   "name": "Botera Taunton",
-  "balance": -67.56
+  "balance": 5682.44
  },
  {
   "id": "446",
@@ -147,7 +147,7 @@
  {
   "id": "508",
   "name": "Cannabis Connection",
-  "balance": 0.0
+  "balance": -55.63
  },
  {
   "id": "509",
@@ -167,17 +167,17 @@
  {
   "id": "533",
   "name": "Capeway Cannabis - Bourne",
-  "balance": 5287.5
+  "balance": 8332.5
  },
  {
   "id": "352",
   "name": "Capeway Cannabis, LLC",
-  "balance": 3870.0
+  "balance": 6395.0
  },
  {
   "id": "100000131",
   "name": "Chief Cannabis",
-  "balance": 5659.12
+  "balance": 0.0
  },
  {
   "id": "386",
@@ -227,7 +227,7 @@
  {
   "id": "484",
   "name": "Elysian",
-  "balance": 12262.75
+  "balance": 6585.0
  },
  {
   "id": "272",
@@ -357,7 +357,7 @@
  {
   "id": "379",
   "name": "Greensoul Organics",
-  "balance": 3425.0
+  "balance": 8550.0
  },
  {
   "id": "395",
@@ -462,17 +462,17 @@
  {
   "id": "100000101",
   "name": "Joint Ops Gardner",
-  "balance": 3421.25
+  "balance": 0.0
  },
  {
   "id": "100000091",
   "name": "Joint Ops Mendon",
-  "balance": 2358.75
+  "balance": 0.0
  },
  {
   "id": "100000081",
   "name": "Joint Ops Rowley",
-  "balance": 1721.37
+  "balance": 0.0
  },
  {
   "id": "440",
@@ -507,12 +507,12 @@
  {
   "id": "515",
   "name": "Lazy River Dracut",
-  "balance": 2950.0
+  "balance": 0.0
  },
  {
   "id": "516",
   "name": "Lazy River Tewksbury",
-  "balance": 2940.2
+  "balance": 0.0
  },
  {
   "id": "402",
@@ -600,6 +600,16 @@
   "balance": 0.0
  },
  {
+  "id": "100000191",
+  "name": "Natures Remedy Millbury",
+  "balance": 0.0
+ },
+ {
+  "id": "100000181",
+  "name": "Natures Remedy Tynsborough",
+  "balance": 0.0
+ },
+ {
   "id": "347",
   "name": "New Dia",
   "balance": 0.0
@@ -632,7 +642,7 @@
  {
   "id": "463",
   "name": "Peak Cannabis Co",
-  "balance": 7159.83
+  "balance": 2909.83
  },
  {
   "id": "476",
@@ -722,12 +732,12 @@
  {
   "id": "376",
   "name": "Reverie 73 Beverly",
-  "balance": 4350.0
+  "balance": 4280.0
  },
  {
   "id": "375",
   "name": "Reverie 73 Gloucester",
-  "balance": 3100.0
+  "balance": 3071.0
  },
  {
   "id": "359",
@@ -737,12 +747,12 @@
  {
   "id": "354",
   "name": "Reverie 73 Lowell",
-  "balance": 4340.0
+  "balance": 4287.5
  },
  {
   "id": "494",
   "name": "Roadtrip",
-  "balance": 4845.0
+  "balance": 0.0
  },
  {
   "id": "311",
@@ -757,7 +767,7 @@
  {
   "id": "279",
   "name": "Seaside Joint Ventures Inc.",
-  "balance": 6941.25
+  "balance": 8533.6
  },
  {
   "id": "455",
@@ -797,7 +807,7 @@
  {
   "id": "293",
   "name": "Sublime Cannabis Co.",
-  "balance": 4845.62
+  "balance": 0.0
  },
  {
   "id": "100000011",
@@ -807,7 +817,7 @@
  {
   "id": "491",
   "name": "Surfs Up",
-  "balance": -53.1
+  "balance": 4846.52
  },
  {
   "id": "407",
@@ -837,12 +847,12 @@
  {
   "id": "280",
   "name": "The Goods",
-  "balance": 4570.12
+  "balance": 4510.12
  },
  {
   "id": "403",
   "name": "The Grateful Mind",
-  "balance": 0.0
+  "balance": 2964.0
  },
  {
   "id": "396",
@@ -872,12 +882,12 @@
  {
   "id": "526",
   "name": "The Vault - Webster",
-  "balance": 0.0
+  "balance": 5652.5
  },
  {
   "id": "527",
   "name": "The Vault - Worcester",
-  "balance": 0.0
+  "balance": 3025.0
  },
  {
   "id": "467",
@@ -907,7 +917,7 @@
  {
   "id": "519",
   "name": "Uma Flowers - Waltham",
-  "balance": 0.0
+  "balance": 4115.0
  },
  {
   "id": "315",
@@ -927,7 +937,7 @@
  {
   "id": "434",
   "name": "Zen Leaf",
-  "balance": 5212.5
+  "balance": 175.0
  },
  {
   "id": "435",
@@ -937,6 +947,11 @@
  {
   "id": "100000031",
   "name": "reLeaf Alternative Mansfield",
-  "balance": 0.0
+  "balance": 5515.0
+ },
+ {
+  "id": "100000171",
+  "name": "reLeaf Natick",
+  "balance": 3075.0
  }
 ]

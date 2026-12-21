@@ -1,35 +1,260 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "invoices": [
   {
-   "id": "8389",
-   "doc": "1877",
-   "date": "2026-12-11",
-   "due": "2027-01-10",
+   "id": "8472",
+   "doc": "1897",
+   "date": "2026-12-21",
+   "due": "2027-01-20",
    "total": 3075.0,
    "balance": 3075.0,
-   "customer": "Lazy River Tewksbury",
-   "ship_town": "Tewksbury",
-   "account_id": "A0196",
+   "customer": "reLeaf Natick",
+   "ship_town": "Natick",
+   "account_id": "A0263",
    "share": 1.0,
    "split": false,
    "amount": 3075.0,
    "open": 3075.0
   },
   {
+   "id": "8471",
+   "doc": "1896",
+   "date": "2026-12-21",
+   "due": "2026-12-21",
+   "total": 5515.0,
+   "balance": 5515.0,
+   "customer": "reLeaf Alternative Mansfield",
+   "ship_town": "Mansfield",
+   "account_id": "A0262",
+   "share": 1.0,
+   "split": false,
+   "amount": 5515.0,
+   "open": 5515.0
+  },
+  {
+   "id": "8470",
+   "doc": "1895",
+   "date": "2026-12-21",
+   "due": "2027-01-20",
+   "total": 4899.62,
+   "balance": 4899.62,
+   "customer": "Surfs Up",
+   "ship_town": "Dorchester",
+   "account_id": "A0304",
+   "share": 1.0,
+   "split": false,
+   "amount": 4899.62,
+   "open": 4899.62
+  },
+  {
+   "id": "8469",
+   "doc": "1894",
+   "date": "2026-12-21",
+   "due": "2027-01-20",
+   "total": 5125.0,
+   "balance": 5125.0,
+   "customer": "Greensoul Organics",
+   "ship_town": "Cambridge",
+   "account_id": "A0146",
+   "share": 1.0,
+   "split": false,
+   "amount": 5125.0,
+   "open": 5125.0
+  },
+  {
+   "id": "8468",
+   "doc": "1893",
+   "date": "2026-12-21",
+   "due": "2027-01-20",
+   "total": 4115.0,
+   "balance": 4115.0,
+   "customer": "Uma Flowers - Waltham",
+   "ship_town": "Waltham",
+   "account_id": "A0339",
+   "share": 1.0,
+   "split": false,
+   "amount": 4115.0,
+   "open": 4115.0
+  },
+  {
+   "id": "8453",
+   "doc": "1888",
+   "date": "2026-12-18",
+   "due": "2027-01-17",
+   "total": 5750.0,
+   "balance": 5750.0,
+   "customer": "Botera Taunton",
+   "ship_town": "Taunton",
+   "account_id": "A0042",
+   "share": 1.0,
+   "split": false,
+   "amount": 5750.0,
+   "open": 5750.0
+  },
+  {
+   "id": "8452",
+   "doc": "1887",
+   "date": "2026-12-18",
+   "due": "2027-01-17",
+   "total": 4515.0,
+   "balance": 4515.0,
+   "customer": "Botera Franklin",
+   "ship_town": "Franklin",
+   "account_id": "A0041",
+   "share": 1.0,
+   "split": false,
+   "amount": 4515.0,
+   "open": 4515.0
+  },
+  {
+   "id": "8451",
+   "doc": "1886",
+   "date": "2026-12-18",
+   "due": "2027-01-17",
+   "total": 4405.0,
+   "balance": 4405.0,
+   "customer": "Botera Brockton",
+   "ship_town": "Brockton",
+   "account_id": "A0040",
+   "share": 1.0,
+   "split": false,
+   "amount": 4405.0,
+   "open": 4405.0
+  },
+  {
+   "id": "8433",
+   "doc": "1884",
+   "date": "2026-12-17",
+   "due": "2027-01-16",
+   "total": 2964.0,
+   "balance": 2964.0,
+   "customer": "The Grateful Mind",
+   "ship_town": "Wellfleet",
+   "account_id": "A0129",
+   "share": 1.0,
+   "split": false,
+   "amount": 2964.0,
+   "open": 2964.0
+  },
+  {
+   "id": "8432",
+   "doc": "1883",
+   "date": "2026-12-17",
+   "due": "2027-01-16",
+   "total": 3025.0,
+   "balance": 3025.0,
+   "customer": "The Vault - Worcester",
+   "ship_town": "Worcester",
+   "account_id": "A0321",
+   "share": 1.0,
+   "split": false,
+   "amount": 3025.0,
+   "open": 3025.0
+  },
+  {
+   "id": "8431",
+   "doc": "1882",
+   "date": "2026-12-17",
+   "due": "2027-01-16",
+   "total": 5652.5,
+   "balance": 5652.5,
+   "customer": "The Vault - Webster",
+   "ship_town": "Webster",
+   "account_id": "A0320",
+   "share": 1.0,
+   "split": false,
+   "amount": 5652.5,
+   "open": 5652.5
+  },
+  {
+   "id": "8421",
+   "doc": "1881",
+   "date": "2026-12-17",
+   "due": "2027-01-16",
+   "total": 2525.0,
+   "balance": 2525.0,
+   "customer": "Capeway Cannabis, LLC",
+   "ship_town": "Carver",
+   "account_id": "A0071",
+   "share": 1.0,
+   "split": false,
+   "amount": 2525.0,
+   "open": 2525.0
+  },
+  {
+   "id": "8420",
+   "doc": "1880",
+   "date": "2026-12-17",
+   "due": "2027-01-16",
+   "total": 3045.0,
+   "balance": 3045.0,
+   "customer": "Capeway Cannabis - Bourne",
+   "ship_town": "Bourne",
+   "account_id": "Amvl1fzydti30",
+   "share": 1.0,
+   "split": false,
+   "amount": 3045.0,
+   "open": 3045.0
+  },
+  {
+   "id": "8397",
+   "doc": "1878",
+   "date": "2026-12-14",
+   "due": "2027-01-13",
+   "total": 8608.6,
+   "balance": 8608.6,
+   "customer": "Seaside Joint Ventures Inc.",
+   "ship_town": "Orleans",
+   "account_id": "A0283",
+   "share": 1.0,
+   "split": false,
+   "amount": 8608.6,
+   "open": 8608.6
+  },
+  {
+   "id": "8347",
+   "doc": "1868",
+   "date": "2026-12-14",
+   "due": "2027-01-13",
+   "total": 4590.0,
+   "balance": 0,
+   "customer": "Roadtrip",
+   "ship_town": "Salisbury",
+   "account_id": "A0275",
+   "share": 1.0,
+   "split": false,
+   "amount": 4590.0,
+   "open": 0.0
+  },
+  {
+   "id": "8389",
+   "doc": "1877",
+   "date": "2026-12-11",
+   "due": "2027-01-10",
+   "total": 2767.5,
+   "balance": 0,
+   "customer": "Lazy River Tewksbury",
+   "ship_town": "Tewksbury",
+   "account_id": "A0196",
+   "share": 1.0,
+   "split": false,
+   "amount": 2767.5,
+   "open": 0.0
+  },
+  {
    "id": "8388",
    "doc": "1876",
    "date": "2026-12-11",
    "due": "2027-01-10",
-   "total": 2950.0,
-   "balance": 2950.0,
+   "total": 2655.0,
+   "balance": 0,
    "customer": "Lazy River Dracut",
    "ship_town": "Dracut",
    "account_id": "A0195",
    "share": 1.0,
    "split": false,
-   "amount": 2950.0,
-   "open": 2950.0
+   "amount": 2655.0,
+   "open": 0.0
   },
   {
    "id": "8376",
@@ -122,34 +347,19 @@
    "open": 4275.12
   },
   {
-   "id": "8347",
-   "doc": "1868",
-   "date": "2026-12-10",
-   "due": "2027-01-09",
-   "total": 4845.0,
-   "balance": 4845.0,
-   "customer": "Roadtrip",
-   "ship_town": "Salisbury",
-   "account_id": "A0275",
-   "share": 1.0,
-   "split": false,
-   "amount": 4845.0,
-   "open": 4845.0
-  },
-  {
    "id": "8346",
    "doc": "1867",
    "date": "2026-12-10",
    "due": "2027-01-09",
-   "total": 4975.0,
-   "balance": 4845.62,
+   "total": 4477.5,
+   "balance": 0,
    "customer": "Sublime Cannabis Co.",
    "ship_town": "Mashpee",
    "account_id": "A0297",
    "share": 1.0,
    "split": false,
-   "amount": 4975.0,
-   "open": 4845.62
+   "amount": 4477.5,
+   "open": 0.0
   },
   {
    "id": "8311",
@@ -502,14 +712,14 @@
    "date": "2026-11-19",
    "due": "2026-12-20",
    "total": 7016.25,
-   "balance": 7016.25,
+   "balance": 0,
    "customer": "Seaside Joint Ventures Inc.",
    "ship_town": "Orleans",
    "account_id": "A0283",
    "share": 1.0,
    "split": false,
    "amount": 7016.25,
-   "open": 7016.25
+   "open": 0.0
   },
   {
    "id": "8111",
@@ -562,14 +772,14 @@
    "date": "2026-11-16",
    "due": "2026-12-19",
    "total": 5212.5,
-   "balance": 5212.5,
+   "balance": 175.0,
    "customer": "Zen Leaf",
    "ship_town": "Sharon",
    "account_id": "A0357",
    "share": 1.0,
    "split": false,
    "amount": 5212.5,
-   "open": 5212.5
+   "open": 175.0
   },
   {
    "id": "8101",
@@ -652,14 +862,14 @@
    "date": "2026-11-09",
    "due": "2026-12-09",
    "total": 4250.0,
-   "balance": 4250.0,
+   "balance": 0,
    "customer": "Peak Cannabis Co",
    "ship_town": "Great Barrington",
    "account_id": "A0514",
    "share": 1.0,
    "split": false,
    "amount": 4250.0,
-   "open": 4250.0
+   "open": 0.0
   },
   {
    "id": "8063",
@@ -667,14 +877,14 @@
    "date": "2026-11-09",
    "due": "2026-12-09",
    "total": 5659.12,
-   "balance": 5659.12,
+   "balance": 0,
    "customer": "Chief Cannabis",
    "ship_town": "Bourne",
    "account_id": "Amw2j9ctmcs0f",
    "share": 1.0,
    "split": false,
    "amount": 5659.12,
-   "open": 5659.12
+   "open": 0.0
   },
   {
    "id": "8062",
@@ -1027,14 +1237,14 @@
    "date": "2026-10-28",
    "due": "2026-11-27",
    "total": 5677.75,
-   "balance": 5677.75,
+   "balance": 0,
    "customer": "Elysian",
    "ship_town": "Quincy",
    "account_id": "A0101",
    "share": 1.0,
    "split": false,
    "amount": 5677.75,
-   "open": 5677.75
+   "open": 0.0
   },
   {
    "id": "7919",
@@ -6423,10 +6633,220 @@
   }
  ],
  "accounts": {
-  "A0196": {
-   "invoiced_2026": 13897.02,
-   "n": 5.0,
+  "A0263": {
+   "invoiced_2026": 3075.0,
+   "n": 1.0,
    "open": 3075.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-21",
+   "first_invoice": "2026-12-21",
+   "split_share": 0.0,
+   "customers": [
+    "reLeaf Natick"
+   ],
+   "open_alltime": 3075.0
+  },
+  "A0262": {
+   "invoiced_2026": 5515.0,
+   "n": 1.0,
+   "open": 5515.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-21",
+   "first_invoice": "2026-12-21",
+   "split_share": 0.0,
+   "customers": [
+    "reLeaf Alternative Mansfield"
+   ],
+   "open_alltime": 5515.0
+  },
+  "A0304": {
+   "invoiced_2026": 44955.11,
+   "n": 10.0,
+   "open": 4899.62,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-21",
+   "first_invoice": "2026-03-06",
+   "split_share": 0.0,
+   "customers": [
+    "Surfs Up"
+   ],
+   "open_alltime": 4846.52
+  },
+  "A0146": {
+   "invoiced_2026": 12885.0,
+   "n": 3.0,
+   "open": 8550.0,
+   "past_due": 3425.0,
+   "oldest_due_days": 19,
+   "last_invoice": "2026-12-21",
+   "first_invoice": "2026-09-23",
+   "split_share": 0.0,
+   "customers": [
+    "Greensoul Organics"
+   ],
+   "open_alltime": 8550.0
+  },
+  "A0339": {
+   "invoiced_2026": 12508.3,
+   "n": 3.0,
+   "open": 4115.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-21",
+   "first_invoice": "2026-05-14",
+   "split_share": 0.0,
+   "customers": [
+    "Uma Flowers - Waltham"
+   ],
+   "open_alltime": 4115.0
+  },
+  "A0042": {
+   "invoiced_2026": 23972.78,
+   "n": 7.0,
+   "open": 5750.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-18",
+   "first_invoice": "2026-03-09",
+   "split_share": 0.0,
+   "customers": [
+    "Botera Taunton"
+   ],
+   "open_alltime": 5682.44
+  },
+  "A0041": {
+   "invoiced_2026": 33110.61,
+   "n": 9.0,
+   "open": 14213.67,
+   "past_due": 9698.67,
+   "oldest_due_days": 50,
+   "last_invoice": "2026-12-18",
+   "first_invoice": "2026-03-09",
+   "split_share": 0.0,
+   "customers": [
+    "Botera Franklin"
+   ],
+   "open_alltime": 14213.67
+  },
+  "A0040": {
+   "invoiced_2026": 30866.55,
+   "n": 8.0,
+   "open": 4405.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-18",
+   "first_invoice": "2026-03-09",
+   "split_share": 0.0,
+   "customers": [
+    "Botera Brockton"
+   ],
+   "open_alltime": 4405.0
+  },
+  "A0129": {
+   "invoiced_2026": 2964.0,
+   "n": 1.0,
+   "open": 2964.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-17",
+   "first_invoice": "2026-12-17",
+   "split_share": 0.0,
+   "customers": [
+    "The Grateful Mind"
+   ],
+   "open_alltime": 2964.0
+  },
+  "A0321": {
+   "invoiced_2026": 20927.78,
+   "n": 5.0,
+   "open": 3025.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-17",
+   "first_invoice": "2026-05-28",
+   "split_share": 0.0,
+   "customers": [
+    "The Vault - Worcester"
+   ],
+   "open_alltime": 3025.0
+  },
+  "A0320": {
+   "invoiced_2026": 26514.78,
+   "n": 5.0,
+   "open": 5652.5,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-17",
+   "first_invoice": "2026-05-28",
+   "split_share": 0.0,
+   "customers": [
+    "The Vault - Webster"
+   ],
+   "open_alltime": 5652.5
+  },
+  "A0071": {
+   "invoiced_2026": 28922.25,
+   "n": 8.0,
+   "open": 6395.0,
+   "past_due": 3870.0,
+   "oldest_due_days": 19,
+   "last_invoice": "2026-12-17",
+   "first_invoice": "2026-01-07",
+   "split_share": 0.0,
+   "customers": [
+    "Capeway Cannabis, LLC"
+   ],
+   "open_alltime": 6395.0
+  },
+  "Amvl1fzydti30": {
+   "invoiced_2026": 19647.5,
+   "n": 4.0,
+   "open": 8332.5,
+   "past_due": 5287.5,
+   "oldest_due_days": 19,
+   "last_invoice": "2026-12-17",
+   "first_invoice": "2026-07-30",
+   "split_share": 0.0,
+   "customers": [
+    "Capeway Cannabis - Bourne"
+   ],
+   "open_alltime": 8332.5
+  },
+  "A0283": {
+   "invoiced_2026": 69439.35,
+   "n": 11.0,
+   "open": 8608.6,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-14",
+   "first_invoice": "2026-01-29",
+   "split_share": 0.0,
+   "customers": [
+    "Seaside Joint Ventures Inc."
+   ],
+   "open_alltime": 8533.6
+  },
+  "A0275": {
+   "invoiced_2026": 29678.66,
+   "n": 7.0,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-14",
+   "first_invoice": "2026-03-13",
+   "split_share": 0.0,
+   "customers": [
+    "Roadtrip"
+   ],
+   "open_alltime": 0.0
+  },
+  "A0196": {
+   "invoiced_2026": 13589.52,
+   "n": 5.0,
+   "open": 0.0,
    "past_due": 0.0,
    "oldest_due_days": 0,
    "last_invoice": "2026-12-11",
@@ -6435,12 +6855,12 @@
    "customers": [
     "Lazy River Tewksbury"
    ],
-   "open_alltime": 2940.2
+   "open_alltime": 0.0
   },
   "A0195": {
-   "invoiced_2026": 19174.13,
+   "invoiced_2026": 18879.13,
    "n": 6.0,
-   "open": 2950.0,
+   "open": 0.0,
    "past_due": 0.0,
    "oldest_due_days": 0,
    "last_invoice": "2026-12-11",
@@ -6449,7 +6869,7 @@
    "customers": [
     "Lazy River Dracut"
    ],
-   "open_alltime": 2950.0
+   "open_alltime": 0.0
   },
   "A0044": {
    "invoiced_2026": 14504.22,
@@ -6477,7 +6897,7 @@
    "customers": [
     "Reverie 73 Beverly"
    ],
-   "open_alltime": 4350.0
+   "open_alltime": 4280.0
   },
   "A0269": {
    "invoiced_2026": 32336.72,
@@ -6491,7 +6911,7 @@
    "customers": [
     "Reverie 73 Gloucester"
    ],
-   "open_alltime": 3100.0
+   "open_alltime": 3071.0
   },
   "A0270": {
    "invoiced_2026": 41245.45,
@@ -6505,14 +6925,14 @@
    "customers": [
     "Reverie 73 Lowell"
    ],
-   "open_alltime": 4340.0
+   "open_alltime": 4287.5
   },
   "A0061": {
    "invoiced_2026": 20275.06,
    "n": 6.0,
    "open": 7225.0,
    "past_due": 3650.0,
-   "oldest_due_days": 5,
+   "oldest_due_days": 12,
    "last_invoice": "2026-12-10",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
@@ -6535,24 +6955,10 @@
    ],
    "open_alltime": 4275.12
   },
-  "A0275": {
-   "invoiced_2026": 29933.66,
-   "n": 7.0,
-   "open": 4845.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-12-10",
-   "first_invoice": "2026-03-13",
-   "split_share": 0.0,
-   "customers": [
-    "Roadtrip"
-   ],
-   "open_alltime": 4845.0
-  },
   "A0297": {
-   "invoiced_2026": 86721.38,
+   "invoiced_2026": 86223.88,
    "n": 16.0,
-   "open": 4845.62,
+   "open": 0.0,
    "past_due": 0.0,
    "oldest_due_days": 0,
    "last_invoice": "2026-12-10",
@@ -6561,7 +6967,7 @@
    "customers": [
     "Sublime Cannabis Co."
    ],
-   "open_alltime": 4845.62
+   "open_alltime": 0.0
   },
   "Amuh9w8nbbe0a": {
    "invoiced_2026": 2873.0,
@@ -6580,16 +6986,16 @@
   "A0514": {
    "invoiced_2026": 13432.5,
    "n": 4.0,
-   "open": 7230.0,
-   "past_due": 4250.0,
-   "oldest_due_days": 5,
+   "open": 2980.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-12-01",
    "first_invoice": "2026-03-31",
    "split_share": 0.0,
    "customers": [
     "Peak Cannabis Co"
    ],
-   "open_alltime": 7159.83
+   "open_alltime": 2909.83
   },
   "A0265": {
    "invoiced_2026": 6892.5,
@@ -6703,7 +7109,7 @@
     "1 Connection",
     "Cannabis Connection"
    ],
-   "open_alltime": 0.0
+   "open_alltime": -55.63
   },
   "A0109": {
    "invoiced_2026": 2515.0,
@@ -6829,56 +7235,28 @@
    "customers": [
     "The Goods"
    ],
-   "open_alltime": 4570.12
+   "open_alltime": 4510.12
   },
   "A0101": {
    "invoiced_2026": 31385.18,
    "n": 6.0,
-   "open": 12262.75,
-   "past_due": 5677.75,
-   "oldest_due_days": 17,
+   "open": 6585.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
    "customers": [
     "Elysian"
    ],
-   "open_alltime": 12262.75
-  },
-  "A0304": {
-   "invoiced_2026": 40055.49,
-   "n": 9.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-11-23",
-   "first_invoice": "2026-03-06",
-   "split_share": 0.0,
-   "customers": [
-    "Surfs Up"
-   ],
-   "open_alltime": -53.1
-  },
-  "A0283": {
-   "invoiced_2026": 60830.75,
-   "n": 10.0,
-   "open": 7016.25,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-11-19",
-   "first_invoice": "2026-01-29",
-   "split_share": 0.0,
-   "customers": [
-    "Seaside Joint Ventures Inc."
-   ],
-   "open_alltime": 6941.25
+   "open_alltime": 6585.0
   },
   "A0077": {
    "invoiced_2026": 9672.5,
    "n": 2.0,
    "open": 5745.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 5745.0,
+   "oldest_due_days": 4,
    "last_invoice": "2026-11-17",
    "first_invoice": "2026-02-23",
    "split_share": 0.0,
@@ -6891,8 +7269,8 @@
    "invoiced_2026": 9031.04,
    "n": 2.0,
    "open": 4292.62,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 4292.62,
+   "oldest_due_days": 4,
    "last_invoice": "2026-11-17",
    "first_invoice": "2026-05-28",
    "split_share": 0.0,
@@ -6918,23 +7296,23 @@
   "A0357": {
    "invoiced_2026": 28147.75,
    "n": 5.0,
-   "open": 5212.5,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "open": 175.0,
+   "past_due": 175.0,
+   "oldest_due_days": 2,
    "last_invoice": "2026-11-16",
    "first_invoice": "2026-03-11",
    "split_share": 0.0,
    "customers": [
     "Zen Leaf"
    ],
-   "open_alltime": 5212.5
+   "open_alltime": 175.0
   },
   "A0296": {
    "invoiced_2026": 13333.85,
    "n": 3.0,
    "open": 5315.0,
    "past_due": 5315.0,
-   "oldest_due_days": 1,
+   "oldest_due_days": 8,
    "last_invoice": "2026-11-13",
    "first_invoice": "2026-04-28",
    "split_share": 0.0,
@@ -6948,7 +7326,7 @@
    "n": 2.0,
    "open": 5115.12,
    "past_due": 5115.12,
-   "oldest_due_days": 1,
+   "oldest_due_days": 8,
    "last_invoice": "2026-11-13",
    "first_invoice": "2026-04-28",
    "split_share": 0.0,
@@ -6962,7 +7340,7 @@
    "n": 1.0,
    "open": 2082.74,
    "past_due": 2082.74,
-   "oldest_due_days": 4,
+   "oldest_due_days": 11,
    "last_invoice": "2026-11-10",
    "first_invoice": "2026-11-10",
    "split_share": 0.0,
@@ -6976,7 +7354,7 @@
    "n": 4.0,
    "open": 5712.5,
    "past_due": 5712.5,
-   "oldest_due_days": 4,
+   "oldest_due_days": 11,
    "last_invoice": "2026-11-10",
    "first_invoice": "2026-04-21",
    "split_share": 0.0,
@@ -6990,23 +7368,23 @@
   "Amw2j9ctmcs0f": {
    "invoiced_2026": 5659.12,
    "n": 1.0,
-   "open": 5659.12,
-   "past_due": 5659.12,
-   "oldest_due_days": 5,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-11-09",
    "split_share": 0.0,
    "customers": [
     "Chief Cannabis"
    ],
-   "open_alltime": 5659.12
+   "open_alltime": 0.0
   },
   "A0435": {
    "invoiced_2026": 5165.0,
    "n": 2.0,
    "open": 2077.5,
    "past_due": 2077.5,
-   "oldest_due_days": 5,
+   "oldest_due_days": 12,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-03-25",
    "split_share": 0.0,
@@ -7048,7 +7426,7 @@
    "n": 2.0,
    "open": 5787.5,
    "past_due": 5787.5,
-   "oldest_due_days": 5,
+   "oldest_due_days": 12,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-08-31",
    "split_share": 0.0,
@@ -7062,7 +7440,7 @@
    "n": 2.0,
    "open": 5252.5,
    "past_due": 5252.5,
-   "oldest_due_days": 5,
+   "oldest_due_days": 12,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-08-31",
    "split_share": 0.0,
@@ -7076,7 +7454,7 @@
    "n": 5.0,
    "open": 3287.0,
    "past_due": 3287.0,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-10-30",
    "first_invoice": "2026-01-28",
    "split_share": 0.0,
@@ -7085,26 +7463,12 @@
    ],
    "open_alltime": 3177.36
   },
-  "A0146": {
-   "invoiced_2026": 7760.0,
-   "n": 2.0,
-   "open": 3425.0,
-   "past_due": 3425.0,
-   "oldest_due_days": 12,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-09-23",
-   "split_share": 0.0,
-   "customers": [
-    "Greensoul Organics"
-   ],
-   "open_alltime": 3425.0
-  },
   "A0108": {
    "invoiced_2026": 18455.46,
    "n": 5.0,
    "open": 3152.5,
    "past_due": 3152.5,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-10-29",
    "first_invoice": "2026-01-07",
    "split_share": 0.0,
@@ -7112,62 +7476,6 @@
     "Enlite Northampton"
    ],
    "open_alltime": 3152.5
-  },
-  "A0071": {
-   "invoiced_2026": 26397.25,
-   "n": 7.0,
-   "open": 3870.0,
-   "past_due": 3870.0,
-   "oldest_due_days": 12,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-01-07",
-   "split_share": 0.0,
-   "customers": [
-    "Capeway Cannabis, LLC"
-   ],
-   "open_alltime": 3870.0
-  },
-  "Amvl1fzydti30": {
-   "invoiced_2026": 16602.5,
-   "n": 3.0,
-   "open": 5287.5,
-   "past_due": 5287.5,
-   "oldest_due_days": 12,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-07-30",
-   "split_share": 0.0,
-   "customers": [
-    "Capeway Cannabis - Bourne"
-   ],
-   "open_alltime": 5287.5
-  },
-  "A0041": {
-   "invoiced_2026": 28595.61,
-   "n": 8.0,
-   "open": 9698.67,
-   "past_due": 9698.67,
-   "oldest_due_days": 43,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-03-09",
-   "split_share": 0.0,
-   "customers": [
-    "Botera Franklin"
-   ],
-   "open_alltime": 9698.67
-  },
-  "A0040": {
-   "invoiced_2026": 26461.55,
-   "n": 7.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-03-09",
-   "split_share": 0.0,
-   "customers": [
-    "Botera Brockton"
-   ],
-   "open_alltime": 0.0
   },
   "Amvr4a0jdq24k": {
    "invoiced_2026": 9651.83,
@@ -7202,7 +7510,7 @@
    "n": 7.0,
    "open": 8830.0,
    "past_due": 8830.0,
-   "oldest_due_days": 43,
+   "oldest_due_days": 50,
    "last_invoice": "2026-10-28",
    "first_invoice": "2026-01-07",
    "split_share": 0.0,
@@ -7210,34 +7518,6 @@
     "Apex Noire"
    ],
    "open_alltime": 8830.0
-  },
-  "A0320": {
-   "invoiced_2026": 20862.28,
-   "n": 4.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-10-27",
-   "first_invoice": "2026-05-28",
-   "split_share": 0.0,
-   "customers": [
-    "The Vault - Webster"
-   ],
-   "open_alltime": 0.0
-  },
-  "A0321": {
-   "invoiced_2026": 17902.78,
-   "n": 4.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-10-23",
-   "first_invoice": "2026-05-28",
-   "split_share": 0.0,
-   "customers": [
-    "The Vault - Worcester"
-   ],
-   "open_alltime": 0.0
   },
   "A0221": {
    "invoiced_2026": 1861.62,
@@ -7323,20 +7603,6 @@
     "Fresh Connection Cambridge"
    ],
    "open_alltime": 0.0
-  },
-  "A0042": {
-   "invoiced_2026": 18222.78,
-   "n": 6.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-09-30",
-   "first_invoice": "2026-03-09",
-   "split_share": 0.0,
-   "customers": [
-    "Botera Taunton"
-   ],
-   "open_alltime": -67.56
   },
   "A0247": {
    "invoiced_2026": 17641.25,
@@ -7428,7 +7694,7 @@
    "n": 7.0,
    "open": 4400.0,
    "past_due": 4400.0,
-   "oldest_due_days": 45,
+   "oldest_due_days": 52,
    "last_invoice": "2026-09-23",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
@@ -7560,20 +7826,6 @@
    "split_share": 0.0,
    "customers": [
     "Healing Center"
-   ],
-   "open_alltime": 0.0
-  },
-  "A0339": {
-   "invoiced_2026": 8393.3,
-   "n": 2.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-08-13",
-   "first_invoice": "2026-05-14",
-   "split_share": 0.0,
-   "customers": [
-    "Uma Flowers - Waltham"
    ],
    "open_alltime": 0.0
   },
@@ -8056,7 +8308,7 @@
    "customer": "Joint Ops Gardner",
    "n": 1,
    "total": 3421.25,
-   "open": 3421.25,
+   "open": 0.0,
    "ship_towns": [
     "Gardner"
    ]
@@ -8065,7 +8317,7 @@
    "customer": "Joint Ops Mendon",
    "n": 1,
    "total": 2358.75,
-   "open": 2358.75,
+   "open": 0.0,
    "ship_towns": [
     "Mendon"
    ]
@@ -8074,14 +8326,14 @@
    "customer": "Joint Ops Rowley",
    "n": 1,
    "total": 1721.37,
-   "open": 1721.37,
+   "open": 0.0,
    "ship_towns": [
     "Rowley"
    ]
   }
  ],
  "recon": {
-  "matched": 424,
+  "matched": 438,
   "orders_without_invoice": [
    {
     "order_id": "Omvvbal4rka1a",
@@ -8114,22 +8366,10 @@
     "total": 4135.37
    },
    {
-    "order_id": "Omxdr7wtuobtd",
-    "account_id": "A0320",
-    "date": "2026-12-07",
-    "total": 5950
-   },
-   {
-    "order_id": "Omxdr8jdqxcro",
-    "account_id": "A0321",
-    "date": "2026-12-07",
-    "total": 3025
-   },
-   {
-    "order_id": "Omxgg2rvlw4c6",
-    "account_id": "A0283",
-    "date": "2026-12-09",
-    "total": 9460
+    "order_id": "Omxrul4ob20lg",
+    "account_id": "A0098",
+    "date": "2026-12-17",
+    "total": 8200
    }
   ],
   "invoices_without_order": [],
@@ -8138,12 +8378,12 @@
   "chain_pairs": []
  },
  "totals": {
-  "invoiced_2026": 1997300.57,
-  "open": 238964.25,
-  "past_due": 92530.4,
-  "invoices": 428,
-  "customers": 122,
-  "mapped_customers": 119,
+  "invoiced_2026": 2059165.29,
+  "open": 251326.36,
+  "past_due": 87156.15,
+  "invoices": 442,
+  "customers": 125,
+  "mapped_customers": 122,
   "unmapped_customers": 3
  }
 }
