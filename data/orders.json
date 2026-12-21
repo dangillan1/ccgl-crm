@@ -20100,11 +20100,11 @@
   "account_id": "A0018",
   "account_raw": "Ascend Wellness",
   "license": "MR283075",
-  "status": "Planned",
+  "status": "Confirmed",
   "contact_name": "Roger Williamson",
   "contact_email": "rwilliamson@awholdings.com",
-  "delivery_date": "",
-  "total": null,
+  "delivery_date": "2026-12-24",
+  "total": 3700,
   "owner": "Joey",
   "mix": "Bulk & FG",
   "special": "",
@@ -20113,7 +20113,7 @@
   "created_by": "joey",
   "edited_in_crm": true,
   "edited_by": "joey",
-  "edited_at": "2026-12-09"
+  "edited_at": "2026-12-21"
  },
  {
   "id": "Omw2fn38tzwgk",
