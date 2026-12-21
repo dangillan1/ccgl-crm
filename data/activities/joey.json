@@ -5887,5 +5887,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $5,380 · Dec 21, 26",
   "date": "2026-12-21"
+ },
+ {
+  "id": "Xmxxq81ntmkyd",
+  "ts": "2026-12-21T20:27:36.425Z",
+  "account_id": "A0071",
+  "type": "Note",
+  "note": "Order deleted: Dec 9, 26 (Planned)",
+  "date": "2026-12-21"
  }
 ]
