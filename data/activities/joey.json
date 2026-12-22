@@ -5935,5 +5935,13 @@
   "type": "Order",
   "note": "Confirmed order $5,305 · Finished Goods · COD planned",
   "date": "2026-12-22"
+ },
+ {
+  "id": "Xmxz78c54oi55",
+  "ts": "2026-12-22T21:11:29.656Z",
+  "account_id": "A0205",
+  "type": "Order",
+  "note": "Pending order · Finished Goods · terms: Terms TBD",
+  "date": "2026-12-22"
  }
 ]
