@@ -21942,5 +21942,28 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omxz789rey41x",
+  "date": "2026-12-22",
+  "account_id": "A0205",
+  "account_raw": "LowKey",
+  "license": "MR284730",
+  "status": "Pending",
+  "contact_name": "Darius Monteiro",
+  "contact_email": "darius@lowkeydispensary.com",
+  "delivery_date": "2026-12-24",
+  "total": null,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey",
+  "terms": {
+   "plan": "tbd",
+   "step": null,
+   "label": "Terms TBD"
+  }
  }
 ]
