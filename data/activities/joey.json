@@ -5927,5 +5927,13 @@
   "type": "Order",
   "note": "Order updated: Confirmed $3,150 · Dec 9, 26",
   "date": "2026-12-09"
+ },
+ {
+  "id": "Xmxz2cu1dioho",
+  "ts": "2026-12-22T18:55:01.393Z",
+  "account_id": "A0297",
+  "type": "Order",
+  "note": "Confirmed order $5,305 · Finished Goods · COD planned",
+  "date": "2026-12-22"
  }
 ]
