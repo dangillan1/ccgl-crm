@@ -1561,6 +1561,18 @@
    "uploaded_at": "2026-12-22",
    "expires": "2027-09-10",
    "history": []
+  },
+  "st4": {
+   "file": {
+    "path": "accounts/A0226/st4/2026-12-22_mxzea1v4gzsh.pdf",
+    "sha": "ffa335aeec390d5bd4398e4313fe815949306259",
+    "name": "ST-4 - Nature's Remedy (Tyngsboro).pdf",
+    "size": 223264,
+    "type": "application/pdf"
+   },
+   "uploaded_by": "matt",
+   "uploaded_at": "2026-12-22",
+   "history": []
   }
  }
 }
