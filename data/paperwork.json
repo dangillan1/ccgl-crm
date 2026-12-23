@@ -1573,6 +1573,18 @@
    "uploaded_by": "matt",
    "uploaded_at": "2026-12-22",
    "history": []
+  },
+  "w9": {
+   "file": {
+    "path": "accounts/A0226/w9/2026-12-22_mxzeac44sck6.pdf",
+    "sha": "645c84e7137826108df3bb8c1b08af25149b33b8",
+    "name": "W-9 - Nature's Remedy (Tyngsboro).pdf",
+    "size": 1268933,
+    "type": "application/pdf"
+   },
+   "uploaded_by": "matt",
+   "uploaded_at": "2026-12-22",
+   "history": []
   }
  }
 }
