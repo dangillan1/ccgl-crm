@@ -7616,7 +7616,16 @@
   "last_contact": "2026-01-05",
   "next_contact": "2026-01-19",
   "notes": "",
-  "sheet_row": 227
+  "sheet_row": 227,
+  "contacts_confirmed": {
+   "at": "2026-12-23",
+   "by": "matt",
+   "n": 2,
+   "people": [
+    "MA AP|maap@fss-jhi.com||Finance / AP",
+    "SHamus Gorman|sgorman@jushico.com||Buyer, Intake"
+   ]
+  }
  },
  {
   "id": "A0227",
