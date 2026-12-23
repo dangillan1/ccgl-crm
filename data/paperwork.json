@@ -1547,5 +1547,20 @@
    "expires": "2027-04-17",
    "history": []
   }
+ },
+ "A0226": {
+  "ccc": {
+   "file": {
+    "path": "accounts/A0226/ccc/2026-12-22_mxze9p4srfl5.pdf",
+    "sha": "4672158211e3679d30488a1c230e6d0e256bb5b2",
+    "name": "CCC License - Nature's Remedy (Tyngsboro).pdf",
+    "size": 3905583,
+    "type": "application/pdf"
+   },
+   "uploaded_by": "matt",
+   "uploaded_at": "2026-12-22",
+   "expires": "2027-09-10",
+   "history": []
+  }
  }
 }
