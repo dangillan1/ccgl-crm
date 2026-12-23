@@ -15540,5 +15540,16 @@
   "source": "CRM (Joey)",
   "primary": false,
   "created": "2026-12-18"
+ },
+ {
+  "id": "Cmxze8gj5qcdk",
+  "account_id": "A0226",
+  "name": "SHamus Gorman",
+  "role": "Buyer",
+  "email": "sgorman@jushico.com",
+  "phone": "",
+  "source": "CRM (Matt)",
+  "primary": false,
+  "created": "2026-12-23"
  }
 ]
