@@ -22057,5 +22057,23 @@
   "samples": false,
   "source": "CRM",
   "created_by": "joey"
+ },
+ {
+  "id": "Omy7m6i3kanvb",
+  "date": "2026-12-28",
+  "account_id": "A0268",
+  "account_raw": "Reverie 73",
+  "license": "MR282952",
+  "status": "Pending",
+  "contact_name": "Corey Kennedy",
+  "contact_email": "ckennedy@reverie73.com",
+  "delivery_date": "",
+  "total": 6590,
+  "owner": "Joey",
+  "mix": "Finished Goods",
+  "special": "$6k december offer",
+  "samples": false,
+  "source": "CRM",
+  "created_by": "joey"
  }
 ]
