@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "invoices": [
+  {
+   "id": "8515",
+   "doc": "1905",
+   "date": "2026-12-24",
+   "due": "2027-01-23",
+   "total": 2000.0,
+   "balance": 2000.0,
+   "customer": "Ascend Wellness",
+   "ship_town": "Newton",
+   "account_id": "A0016",
+   "share": 1.0,
+   "split": false,
+   "amount": 2000.0,
+   "open": 2000.0
+  },
+  {
+   "id": "8514",
+   "doc": "1904",
+   "date": "2026-12-24",
+   "due": "2027-01-23",
+   "total": 3700.0,
+   "balance": 3700.0,
+   "customer": "Ascend Wellness New Bedford",
+   "ship_town": "New Bedford",
+   "account_id": "A0018",
+   "share": 1.0,
+   "split": false,
+   "amount": 3700.0,
+   "open": 3700.0
+  },
+  {
+   "id": "8503",
+   "doc": "1903",
+   "date": "2026-12-23",
+   "due": "2027-01-22",
+   "total": 3150.0,
+   "balance": 3150.0,
+   "customer": "Ascend Wellness Boston",
+   "ship_town": "Boston",
+   "account_id": "A0017",
+   "share": 1.0,
+   "split": false,
+   "amount": 3150.0,
+   "open": 3150.0
+  },
+  {
+   "id": "8502",
+   "doc": "1902",
+   "date": "2026-12-23",
+   "due": "2027-01-22",
+   "total": 5111.0,
+   "balance": 0,
+   "customer": "Bud Barn",
+   "ship_town": "Winchendon",
+   "account_id": "A0046",
+   "share": 1.0,
+   "split": false,
+   "amount": 5111.0,
+   "open": 0.0
+  },
+  {
+   "id": "8499",
+   "doc": "1899",
+   "date": "2026-12-23",
+   "due": "2027-01-22",
+   "total": 13885.5,
+   "balance": 13885.5,
+   "customer": "Harbor House Collective LLC",
+   "ship_town": "Chelsea",
+   "account_id": "A0148",
+   "share": 1.0,
+   "split": false,
+   "amount": 13885.5,
+   "open": 13885.5
+  },
+  {
+   "id": "8482",
+   "doc": "1898",
+   "date": "2026-12-22",
+   "due": "2027-01-21",
+   "total": 7599.8,
+   "balance": 7599.8,
+   "customer": "Eastern Cannabis Co.",
+   "ship_town": "Malden",
+   "account_id": "A0098",
+   "share": 1.0,
+   "split": false,
+   "amount": 7599.8,
+   "open": 7599.8
+  },
   {
    "id": "8472",
    "doc": "1897",
@@ -20,7 +110,7 @@
    "id": "8471",
    "doc": "1896",
    "date": "2026-12-21",
-   "due": "2026-12-21",
+   "due": "2027-01-20",
    "total": 5515.0,
    "balance": 5515.0,
    "customer": "reLeaf Alternative Mansfield",
@@ -487,14 +577,14 @@
    "date": "2026-11-27",
    "due": "2026-12-27",
    "total": 4135.37,
-   "balance": 4135.37,
+   "balance": 0,
    "customer": "1 Connection",
    "ship_town": "North Dighton",
    "account_id": "A0062",
    "share": 0.5,
    "split": true,
    "amount": 2067.68,
-   "open": 2067.68
+   "open": 0.0
   },
   {
    "id": "8250",
@@ -502,14 +592,14 @@
    "date": "2026-11-27",
    "due": "2026-12-27",
    "total": 4135.37,
-   "balance": 4135.37,
+   "balance": 0,
    "customer": "1 Connection",
    "ship_town": "North Dighton",
    "account_id": "A0063",
    "share": 0.5,
    "split": true,
    "amount": 2067.68,
-   "open": 2067.68
+   "open": 0.0
   },
   {
    "id": "8249",
@@ -727,14 +817,14 @@
    "date": "2026-11-17",
    "due": "2026-12-17",
    "total": 5745.0,
-   "balance": 5745.0,
+   "balance": 0,
    "customer": "CNA Amesbury",
    "ship_town": "Amesbury",
    "account_id": "A0077",
    "share": 1.0,
    "split": false,
    "amount": 5745.0,
-   "open": 5745.0
+   "open": 0.0
   },
   {
    "id": "8110",
@@ -802,29 +892,29 @@
    "date": "2026-11-13",
    "due": "2026-12-13",
    "total": 5115.12,
-   "balance": 5115.12,
+   "balance": 0,
    "customer": "Uma Flowers",
    "ship_town": "Pepperell",
    "account_id": "A0338",
    "share": 1.0,
    "split": false,
    "amount": 5115.12,
-   "open": 5115.12
+   "open": 0.0
   },
   {
    "id": "8096",
    "doc": "1829",
    "date": "2026-11-10",
    "due": "2026-12-10",
-   "total": 2082.74,
-   "balance": 2082.74,
+   "total": 2082.5,
+   "balance": 0,
    "customer": "Hidden Wonders",
    "ship_town": "Plymouth",
    "account_id": "A0163",
    "share": 1.0,
    "split": false,
-   "amount": 2082.74,
-   "open": 2082.74
+   "amount": 2082.5,
+   "open": 0.0
   },
   {
    "id": "8095",
@@ -1027,14 +1117,14 @@
    "date": "2026-10-29",
    "due": "2026-12-02",
    "total": 3425.0,
-   "balance": 3425.0,
+   "balance": 0,
    "customer": "Greensoul Organics",
    "ship_town": "Cambridge",
    "account_id": "A0146",
    "share": 1.0,
    "split": false,
    "amount": 3425.0,
-   "open": 3425.0
+   "open": 0.0
   },
   {
    "id": "7946",
@@ -1626,15 +1716,15 @@
    "doc": "1763",
    "date": "2026-09-30",
    "due": "2026-11-01",
-   "total": 4430.0,
-   "balance": 4430.0,
+   "total": 2800.0,
+   "balance": 2800.0,
    "customer": "Botera Franklin",
    "ship_town": "Franklin",
    "account_id": "A0041",
    "share": 1.0,
    "split": false,
-   "amount": 4430.0,
-   "open": 4430.0
+   "amount": 2800.0,
+   "open": 2800.0
   },
   {
    "id": "7684",
@@ -6633,6 +6723,90 @@
   }
  ],
  "accounts": {
+  "A0016": {
+   "invoiced_2026": 19641.44,
+   "n": 6.0,
+   "open": 2000.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-24",
+   "first_invoice": "2026-03-03",
+   "split_share": 0.0,
+   "customers": [
+    "Ascend Wellness"
+   ],
+   "open_alltime": 2000.0
+  },
+  "A0018": {
+   "invoiced_2026": 10933.85,
+   "n": 3.0,
+   "open": 3700.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-24",
+   "first_invoice": "2026-08-13",
+   "split_share": 0.0,
+   "customers": [
+    "Ascend Wellness New Bedford"
+   ],
+   "open_alltime": 3700.0
+  },
+  "A0017": {
+   "invoiced_2026": 15683.75,
+   "n": 5.0,
+   "open": 3150.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-23",
+   "first_invoice": "2026-06-12",
+   "split_share": 0.0,
+   "customers": [
+    "Ascend Wellness Boston"
+   ],
+   "open_alltime": 3150.0
+  },
+  "A0046": {
+   "invoiced_2026": 23077.11,
+   "n": 5.0,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-23",
+   "first_invoice": "2026-05-28",
+   "split_share": 0.0,
+   "customers": [
+    "Bud Barn"
+   ],
+   "open_alltime": 0.0
+  },
+  "A0148": {
+   "invoiced_2026": 47927.0,
+   "n": 5.0,
+   "open": 13885.5,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
+   "last_invoice": "2026-12-23",
+   "first_invoice": "2026-05-28",
+   "split_share": 0.0,
+   "customers": [
+    "Harbor House Collective LLC"
+   ],
+   "open_alltime": 13885.5
+  },
+  "A0098": {
+   "invoiced_2026": 98296.85,
+   "n": 13.0,
+   "open": 15975.02,
+   "past_due": 8375.22,
+   "oldest_due_days": 1,
+   "last_invoice": "2026-12-22",
+   "first_invoice": "2026-01-20",
+   "split_share": 0.0,
+   "customers": [
+    "Eastern Cannabis Co."
+   ],
+   "open_alltime": 15975.02
+  },
   "A0263": {
    "invoiced_2026": 3075.0,
    "n": 1.0,
@@ -6678,16 +6852,16 @@
   "A0146": {
    "invoiced_2026": 12885.0,
    "n": 3.0,
-   "open": 8550.0,
-   "past_due": 3425.0,
-   "oldest_due_days": 19,
+   "open": 5125.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-12-21",
    "first_invoice": "2026-09-23",
    "split_share": 0.0,
    "customers": [
     "Greensoul Organics"
    ],
-   "open_alltime": 8550.0
+   "open_alltime": 5125.0
   },
   "A0339": {
    "invoiced_2026": 12508.3,
@@ -6718,18 +6892,18 @@
    "open_alltime": 5682.44
   },
   "A0041": {
-   "invoiced_2026": 33110.61,
+   "invoiced_2026": 31480.61,
    "n": 9.0,
-   "open": 14213.67,
-   "past_due": 9698.67,
-   "oldest_due_days": 50,
+   "open": 12583.67,
+   "past_due": 8068.67,
+   "oldest_due_days": 57,
    "last_invoice": "2026-12-18",
    "first_invoice": "2026-03-09",
    "split_share": 0.0,
    "customers": [
     "Botera Franklin"
    ],
-   "open_alltime": 14213.67
+   "open_alltime": 12583.67
   },
   "A0040": {
    "invoiced_2026": 30866.55,
@@ -6792,7 +6966,7 @@
    "n": 8.0,
    "open": 6395.0,
    "past_due": 3870.0,
-   "oldest_due_days": 19,
+   "oldest_due_days": 26,
    "last_invoice": "2026-12-17",
    "first_invoice": "2026-01-07",
    "split_share": 0.0,
@@ -6806,7 +6980,7 @@
    "n": 4.0,
    "open": 8332.5,
    "past_due": 5287.5,
-   "oldest_due_days": 19,
+   "oldest_due_days": 26,
    "last_invoice": "2026-12-17",
    "first_invoice": "2026-07-30",
    "split_share": 0.0,
@@ -6932,7 +7106,7 @@
    "n": 6.0,
    "open": 7225.0,
    "past_due": 3650.0,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-12-10",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
@@ -7039,26 +7213,12 @@
    ],
    "open_alltime": 0.0
   },
-  "A0098": {
-   "invoiced_2026": 90697.05,
-   "n": 12.0,
-   "open": 8375.22,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-11-27",
-   "first_invoice": "2026-01-20",
-   "split_share": 0.0,
-   "customers": [
-    "Eastern Cannabis Co."
-   ],
-   "open_alltime": 8375.22
-  },
   "A0515": {
    "invoiced_2026": 100226.25,
    "n": 9.0,
    "open": 7447.5,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 7447.5,
+   "oldest_due_days": 1,
    "last_invoice": "2026-11-27",
    "first_invoice": "2026-01-28",
    "split_share": 0.0,
@@ -7071,8 +7231,8 @@
    "invoiced_2026": 40658.47,
    "n": 10.0,
    "open": 3800.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 3800.0,
+   "oldest_due_days": 1,
    "last_invoice": "2026-11-27",
    "first_invoice": "2026-01-28",
    "split_share": 0.0,
@@ -7084,7 +7244,7 @@
   "A0062": {
    "invoiced_2026": 14507.82,
    "n": 3.5,
-   "open": 2067.68,
+   "open": 0.0,
    "past_due": 0.0,
    "oldest_due_days": 0,
    "last_invoice": "2026-11-27",
@@ -7099,7 +7259,7 @@
   "A0063": {
    "invoiced_2026": 13980.21,
    "n": 3.5,
-   "open": 2067.68,
+   "open": 0.0,
    "past_due": 0.0,
    "oldest_due_days": 0,
    "last_invoice": "2026-11-27",
@@ -7115,8 +7275,8 @@
    "invoiced_2026": 2515.0,
    "n": 1.0,
    "open": 2515.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 2515.0,
+   "oldest_due_days": 1,
    "last_invoice": "2026-11-27",
    "first_invoice": "2026-11-27",
    "split_share": 0.0,
@@ -7129,8 +7289,8 @@
    "invoiced_2026": 2515.0,
    "n": 1.0,
    "open": 2515.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 2515.0,
+   "oldest_due_days": 1,
    "last_invoice": "2026-11-27",
    "first_invoice": "2026-11-27",
    "split_share": 0.0,
@@ -7143,8 +7303,8 @@
    "invoiced_2026": 15977.5,
    "n": 4.0,
    "open": 4945.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 4945.0,
+   "oldest_due_days": 4,
    "last_invoice": "2026-11-24",
    "first_invoice": "2026-02-27",
    "split_share": 0.0,
@@ -7171,8 +7331,8 @@
    "invoiced_2026": 2997.75,
    "n": 1.0,
    "open": 2997.75,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 2997.75,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-11-23",
    "split_share": 0.0,
@@ -7185,8 +7345,8 @@
    "invoiced_2026": 55155.62,
    "n": 5.0,
    "open": 6227.03,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 6227.03,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-01-20",
    "split_share": 0.0,
@@ -7199,8 +7359,8 @@
    "invoiced_2026": 55802.5,
    "n": 7.0,
    "open": 6194.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 6194.0,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-01-20",
    "split_share": 0.0,
@@ -7213,8 +7373,8 @@
    "invoiced_2026": 21205.0,
    "n": 5.0,
    "open": 3291.58,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 3291.58,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-01-20",
    "split_share": 0.0,
@@ -7227,8 +7387,8 @@
    "invoiced_2026": 4570.12,
    "n": 1.0,
    "open": 4570.12,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 4570.12,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-11-23",
    "split_share": 0.0,
@@ -7241,8 +7401,8 @@
    "invoiced_2026": 31385.18,
    "n": 6.0,
    "open": 6585.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
+   "past_due": 6585.0,
+   "oldest_due_days": 5,
    "last_invoice": "2026-11-23",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
@@ -7254,23 +7414,23 @@
   "A0077": {
    "invoiced_2026": 9672.5,
    "n": 2.0,
-   "open": 5745.0,
-   "past_due": 5745.0,
-   "oldest_due_days": 4,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-11-17",
    "first_invoice": "2026-02-23",
    "split_share": 0.0,
    "customers": [
     "CNA Amesbury"
    ],
-   "open_alltime": 5267.5
+   "open_alltime": -477.5
   },
   "A0052": {
    "invoiced_2026": 9031.04,
    "n": 2.0,
    "open": 4292.62,
    "past_due": 4292.62,
-   "oldest_due_days": 4,
+   "oldest_due_days": 11,
    "last_invoice": "2026-11-17",
    "first_invoice": "2026-05-28",
    "split_share": 0.0,
@@ -7298,7 +7458,7 @@
    "n": 5.0,
    "open": 175.0,
    "past_due": 175.0,
-   "oldest_due_days": 2,
+   "oldest_due_days": 9,
    "last_invoice": "2026-11-16",
    "first_invoice": "2026-03-11",
    "split_share": 0.0,
@@ -7312,7 +7472,7 @@
    "n": 3.0,
    "open": 5315.0,
    "past_due": 5315.0,
-   "oldest_due_days": 8,
+   "oldest_due_days": 15,
    "last_invoice": "2026-11-13",
    "first_invoice": "2026-04-28",
    "split_share": 0.0,
@@ -7324,37 +7484,37 @@
   "A0338": {
    "invoiced_2026": 11060.44,
    "n": 2.0,
-   "open": 5115.12,
-   "past_due": 5115.12,
-   "oldest_due_days": 8,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-11-13",
    "first_invoice": "2026-04-28",
    "split_share": 0.0,
    "customers": [
     "Uma Flowers"
    ],
-   "open_alltime": 5115.12
+   "open_alltime": 0.0
   },
   "A0163": {
-   "invoiced_2026": 2082.74,
+   "invoiced_2026": 2082.5,
    "n": 1.0,
-   "open": 2082.74,
-   "past_due": 2082.74,
-   "oldest_due_days": 11,
+   "open": 0.0,
+   "past_due": 0.0,
+   "oldest_due_days": 0,
    "last_invoice": "2026-11-10",
    "first_invoice": "2026-11-10",
    "split_share": 0.0,
    "customers": [
     "Hidden Wonders"
    ],
-   "open_alltime": 2082.74
+   "open_alltime": 0.0
   },
   "A0205": {
    "invoiced_2026": 19665.05,
    "n": 4.0,
    "open": 5712.5,
    "past_due": 5712.5,
-   "oldest_due_days": 11,
+   "oldest_due_days": 18,
    "last_invoice": "2026-11-10",
    "first_invoice": "2026-04-21",
    "split_share": 0.0,
@@ -7384,7 +7544,7 @@
    "n": 2.0,
    "open": 2077.5,
    "past_due": 2077.5,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-03-25",
    "split_share": 0.0,
@@ -7426,7 +7586,7 @@
    "n": 2.0,
    "open": 5787.5,
    "past_due": 5787.5,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-08-31",
    "split_share": 0.0,
@@ -7440,7 +7600,7 @@
    "n": 2.0,
    "open": 5252.5,
    "past_due": 5252.5,
-   "oldest_due_days": 12,
+   "oldest_due_days": 19,
    "last_invoice": "2026-11-09",
    "first_invoice": "2026-08-31",
    "split_share": 0.0,
@@ -7454,7 +7614,7 @@
    "n": 5.0,
    "open": 3287.0,
    "past_due": 3287.0,
-   "oldest_due_days": 19,
+   "oldest_due_days": 26,
    "last_invoice": "2026-10-30",
    "first_invoice": "2026-01-28",
    "split_share": 0.0,
@@ -7468,7 +7628,7 @@
    "n": 5.0,
    "open": 3152.5,
    "past_due": 3152.5,
-   "oldest_due_days": 19,
+   "oldest_due_days": 26,
    "last_invoice": "2026-10-29",
    "first_invoice": "2026-01-07",
    "split_share": 0.0,
@@ -7491,26 +7651,12 @@
    ],
    "open_alltime": 0.0
   },
-  "A0017": {
-   "invoiced_2026": 12533.75,
-   "n": 4.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-10-29",
-   "first_invoice": "2026-06-12",
-   "split_share": 0.0,
-   "customers": [
-    "Ascend Wellness Boston"
-   ],
-   "open_alltime": 0.0
-  },
   "A0009": {
    "invoiced_2026": 36413.0,
    "n": 7.0,
    "open": 8830.0,
    "past_due": 8830.0,
-   "oldest_due_days": 50,
+   "oldest_due_days": 57,
    "last_invoice": "2026-10-28",
    "first_invoice": "2026-01-07",
    "split_share": 0.0,
@@ -7694,7 +7840,7 @@
    "n": 7.0,
    "open": 4400.0,
    "past_due": 4400.0,
-   "oldest_due_days": 52,
+   "oldest_due_days": 59,
    "last_invoice": "2026-09-23",
    "first_invoice": "2026-01-30",
    "split_share": 0.0,
@@ -7742,62 +7888,6 @@
    "split_share": 0.0,
    "customers": [
     "Flower & Soul, Inc."
-   ],
-   "open_alltime": 0.0
-  },
-  "A0148": {
-   "invoiced_2026": 34041.5,
-   "n": 4.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-09-02",
-   "first_invoice": "2026-05-28",
-   "split_share": 0.0,
-   "customers": [
-    "Harbor House Collective LLC"
-   ],
-   "open_alltime": 0.0
-  },
-  "A0046": {
-   "invoiced_2026": 17966.11,
-   "n": 4.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-08-31",
-   "first_invoice": "2026-05-28",
-   "split_share": 0.0,
-   "customers": [
-    "Bud Barn"
-   ],
-   "open_alltime": 0.0
-  },
-  "A0016": {
-   "invoiced_2026": 17641.44,
-   "n": 5.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-08-31",
-   "first_invoice": "2026-03-03",
-   "split_share": 0.0,
-   "customers": [
-    "Ascend Wellness"
-   ],
-   "open_alltime": 0.0
-  },
-  "A0018": {
-   "invoiced_2026": 7233.85,
-   "n": 2.0,
-   "open": 0.0,
-   "past_due": 0.0,
-   "oldest_due_days": 0,
-   "last_invoice": "2026-08-31",
-   "first_invoice": "2026-08-13",
-   "split_share": 0.0,
-   "customers": [
-    "Ascend Wellness New Bedford"
    ],
    "open_alltime": 0.0
   },
@@ -8330,10 +8420,28 @@
    "ship_towns": [
     "Rowley"
    ]
+  },
+  {
+   "customer": "Natures Remedy Millbury",
+   "n": 1,
+   "total": 2925.0,
+   "open": 2925.0,
+   "ship_towns": [
+    "Millbury"
+   ]
+  },
+  {
+   "customer": "Natures Remedy Tynsborough",
+   "n": 1,
+   "total": 4175.0,
+   "open": 4175.0,
+   "ship_towns": [
+    "Tynsborough"
+   ]
   }
  ],
  "recon": {
-  "matched": 438,
+  "matched": 444,
   "orders_without_invoice": [
    {
     "order_id": "Omvvbal4rka1a",
@@ -8366,10 +8474,10 @@
     "total": 4135.37
    },
    {
-    "order_id": "Omxrul4ob20lg",
-    "account_id": "A0098",
-    "date": "2026-12-17",
-    "total": 8200
+    "order_id": "Omxz2csel5z2e",
+    "account_id": "A0297",
+    "date": "2026-12-22",
+    "total": 5305
    }
   ],
   "invoices_without_order": [],
@@ -8378,12 +8486,12 @@
   "chain_pairs": []
  },
  "totals": {
-  "invoiced_2026": 2059165.29,
-  "open": 251326.36,
-  "past_due": 87156.15,
-  "invoices": 442,
-  "customers": 125,
+  "invoiced_2026": 2100081.35,
+  "open": 266628.43,
+  "past_due": 128621.49,
+  "invoices": 450,
+  "customers": 127,
   "mapped_customers": 122,
-  "unmapped_customers": 3
+  "unmapped_customers": 5
  }
 }

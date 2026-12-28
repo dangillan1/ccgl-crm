@@ -2,7 +2,7 @@
  {
   "id": "100000161",
   "name": "1 Connection",
-  "balance": 4135.37
+  "balance": 0.0
  },
  {
   "id": "400",
@@ -27,17 +27,17 @@
  {
   "id": "487",
   "name": "Ascend Wellness",
-  "balance": 0.0
+  "balance": 2000.0
  },
  {
   "id": "528",
   "name": "Ascend Wellness Boston",
-  "balance": 0.0
+  "balance": 3150.0
  },
  {
   "id": "529",
   "name": "Ascend Wellness New Bedford",
-  "balance": 0.0
+  "balance": 3700.0
  },
  {
   "id": "444",
@@ -72,7 +72,7 @@
  {
   "id": "488",
   "name": "Botera Franklin",
-  "balance": 14213.67
+  "balance": 12583.67
  },
  {
   "id": "490",
@@ -122,7 +122,7 @@
  {
   "id": "389",
   "name": "CNA Amesbury",
-  "balance": 5267.5
+  "balance": -477.5
  },
  {
   "id": "390",
@@ -137,6 +137,26 @@
  {
   "id": "332",
   "name": "Calyx Peak of MA, Inc.",
+  "balance": 0.0
+ },
+ {
+  "id": "100000231",
+  "name": "Can Do Cans",
+  "balance": 0.0
+ },
+ {
+  "id": "100000221",
+  "name": "Cana Craft Cannabis New Bedford",
+  "balance": 0.0
+ },
+ {
+  "id": "100000241",
+  "name": "Cana Craft Cannabis Norton",
+  "balance": 0.0
+ },
+ {
+  "id": "100000211",
+  "name": "Cana Fairhaven",
   "balance": 0.0
  },
  {
@@ -217,7 +237,7 @@
  {
   "id": "358",
   "name": "Eastern Cannabis Co.",
-  "balance": 8375.22
+  "balance": 15975.02
  },
  {
   "id": "100000071",
@@ -228,6 +248,11 @@
   "id": "484",
   "name": "Elysian",
   "balance": 6585.0
+ },
+ {
+  "id": "100000201",
+  "name": "Ember Gardens Boston",
+  "balance": 0.0
  },
  {
   "id": "272",
@@ -357,7 +382,7 @@
  {
   "id": "379",
   "name": "Greensoul Organics",
-  "balance": 8550.0
+  "balance": 5125.0
  },
  {
   "id": "395",
@@ -367,7 +392,7 @@
  {
   "id": "328",
   "name": "Harbor House Collective LLC",
-  "balance": 0.0
+  "balance": 13885.5
  },
  {
   "id": "398",
@@ -412,7 +437,7 @@
  {
   "id": "100000111",
   "name": "Hidden Wonders",
-  "balance": 2082.74
+  "balance": 0.0
  },
  {
   "id": "392",
@@ -602,12 +627,12 @@
  {
   "id": "100000191",
   "name": "Natures Remedy Millbury",
-  "balance": 0.0
+  "balance": 2925.0
  },
  {
   "id": "100000181",
   "name": "Natures Remedy Tynsborough",
-  "balance": 0.0
+  "balance": 4175.0
  },
  {
   "id": "347",
@@ -912,7 +937,7 @@
  {
   "id": "510",
   "name": "Uma Flowers",
-  "balance": 5115.12
+  "balance": 0.0
  },
  {
   "id": "519",
