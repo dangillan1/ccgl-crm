@@ -5999,5 +5999,13 @@
   "type": "Order",
   "note": "Pending order $5,090 · Finished Goods · $5k December offer",
   "date": "2026-12-28"
+ },
+ {
+  "id": "Xmy7m9gl14g5p",
+  "ts": "2026-12-28T18:34:25.717Z",
+  "account_id": "A0268",
+  "type": "Order",
+  "note": "Order updated: Confirmed $6,590 · Dec 28, 26",
+  "date": "2026-12-28"
  }
 ]
