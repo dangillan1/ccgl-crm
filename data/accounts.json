@@ -27,17 +27,17 @@
    "license_number": "2026-11-18"
   },
   "contacts_confirmed": {
-   "at": "2026-11-25",
+   "at": "2026-12-28",
    "by": "matt",
    "n": 2,
    "people": [
     "Jeffrey Motta|jmotta@1connectionllc.com||Buyer, Intake",
-    "Michelle Fonseca|mmfonesca@1connectionllc.com||Finance / AP, AR / Accounting"
+    "Michelle Fonseca|mmfonseca@1connectionllc.com||Finance / AP, AR / Accounting"
    ]
   },
-  "next_step": "Confirm contacts (Buyer / Finance / Intake)",
-  "next_step_due": "2026-12-28",
-  "next_step_owner": "matt"
+  "next_step": "",
+  "next_step_due": "",
+  "next_step_owner": ""
  },
  {
   "id": "A0002",
