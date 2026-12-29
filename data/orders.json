@@ -22046,7 +22046,7 @@
   "account_id": "A0117",
   "account_raw": "Flower & Soul",
   "license": "MR284326",
-  "status": "Pending",
+  "status": "Confirmed",
   "contact_name": "Devin Lightman",
   "contact_email": "dlightman@myflowersoul.com",
   "delivery_date": "2026-12-30",
@@ -22056,7 +22056,10 @@
   "special": "",
   "samples": false,
   "source": "CRM",
-  "created_by": "joey"
+  "created_by": "joey",
+  "edited_in_crm": true,
+  "edited_by": "joey",
+  "edited_at": "2026-12-29"
  },
  {
   "id": "Omy7m6i3kanvb",
